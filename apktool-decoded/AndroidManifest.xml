@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" package="com.venomx00e.droidtouch" platformBuildVersionCode="36" platformBuildVersionName="16">
+    <uses-feature android:name="android.hardware.telephony" android:required="false"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.HIGH_SAMPLING_RATE_SENSORS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER"/>
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.NFC"/>
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS"/>
+    <uses-permission android:maxSdkVersion="30" android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:maxSdkVersion="30" android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.LAUNCHER"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.CREATE_SHORTCUT"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+        </intent>
+    </queries>
+    <queries>
+        <package android:name="com.lightsourcelabs.calmscreen"/>
+        <package android:name="com.lightsourcelabs.calmscreen.debug"/>
+        <package android:name="com.lightsourcelabs.drift"/>
+        <package android:name="com.lightsourcelabs.drift.debug"/>
+        <intent>
+            <action android:name="com.calmscreen.ACTION_TOGGLE"/>
+        </intent>
+        <intent>
+            <action android:name="com.calmscreen.ACTION_CYCLE_MODE"/>
+        </intent>
+        <intent>
+            <action android:name="com.calmscreen.ACTION_SET_MODE"/>
+        </intent>
+        <intent>
+            <action android:name="com.calmscreen.ACTION_STOP"/>
+        </intent>
+        <intent>
+            <action android:name="com.calmscreen.ACTION_SET_INTENSITY"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.LAUNCHER"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.CREATE_SHORTCUT"/>
+        </intent>
+        <intent>
+            <action android:name="org.adw.launcher.THEMES"/>
+        </intent>
+        <intent>
+            <action android:name="com.novalauncher.THEME"/>
+        </intent>
+        <intent>
+            <action android:name="com.teslacoilsw.launcher.THEME"/>
+        </intent>
+        <intent>
+            <action android:name="com.gau.go.launcherex.theme"/>
+        </intent>
+        <intent>
+            <action android:name="com.fede.launcher.THEME_ICONPACK"/>
+        </intent>
+        <intent>
+            <action android:name="com.anddoes.launcher.THEME"/>
+        </intent>
+        <intent>
+            <action android:name="com.dlto.atom.launcher.THEME"/>
+        </intent>
+        <intent>
+            <action android:name="com.actionlauncher.THEME"/>
+        </intent>
+    </queries>
+    <permission android:name="com.venomx00e.droidtouch.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.venomx00e.droidtouch.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="false" android:icon="@mipmap/launcher_icon" android:label="DroidTouch" android:name="com.pairip.application.Application" android:usesCleartextTraffic="true">
+        <receiver android:enabled="true" android:exported="true" android:name="com.lightsourcelabs.droidlab.receiver.BootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.QUICKBOOT_POWERON"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:name="com.lightsourcelabs.droidlab.receiver.UnlockReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.USER_PRESENT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="false" android:name="com.lightsourcelabs.droidlab.receiver.RestartReceiver"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="true" android:hardwareAccelerated="true" android:launchMode="singleTop" android:name="com.lightsourcelabs.droidlab.MainActivity" android:taskAffinity="" android:theme="@style/LaunchTheme" android:windowSoftInputMode="adjustResize">
+            <meta-data android:name="io.flutter.embedding.android.NormalTheme" android:resource="@style/NormalTheme"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:name="com.lightsourcelabs.droidlab.GestureDetectionService">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="This foreground service continuously processes low-power accelerometer and gyroscope sensor telemetry using DSP filtering to reliably detect physical chassis double-tap gestures to launch user-customized shortcuts (such as the camera, assistant, flashlight, and app launches) in a highly energy-efficient background execution loop."/>
+        </service>
+        <service android:exported="true" android:label="@string/kinetic_glass_wallpaper_name" android:name="com.lightsourcelabs.droidlab.kineticglass.KineticGlassWallpaperService" android:permission="android.permission.BIND_WALLPAPER">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService"/>
+            </intent-filter>
+            <meta-data android:name="android.service.wallpaper" android:resource="@xml/kinetic_glass_wallpaper"/>
+        </service>
+        <service android:exported="true" android:label="DroidLab &#128072;" android:name="com.lightsourcelabs.droidlab.TapAccessibilityService" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService"/>
+            </intent-filter>
+            <meta-data android:name="android.accessibilityservice" android:resource="@xml/accessibility_service_config"/>
+        </service>
+        <service android:exported="true" android:label="DroidLab Notification Glow" android:name="com.lightsourcelabs.droidlab.SidetapNotificationListener" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:icon="@mipmap/launcher_icon" android:label="DroidLab Engine" android:name="com.lightsourcelabs.droidlab.DroidLabTileService" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+        </service>
+        <activity android:exported="false" android:launchMode="singleInstance" android:name="com.lightsourcelabs.droidlab.ambient.StandByActivity" android:screenOrientation="unspecified" android:showOnLockScreen="true" android:showWhenLocked="true" android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen" android:turnScreenOn="true"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleInstance" android:name="com.lightsourcelabs.droidlab.ambient.EdgeLightingActivity" android:showOnLockScreen="true" android:showWhenLocked="true" android:theme="@style/Theme.Translucent.LockScreen" android:turnScreenOn="true"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleInstance" android:name="com.lightsourcelabs.droidlab.ambient.SnapTextRefineActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar" android:windowSoftInputMode="adjustResize"/>
+        <activity android:allowEmbedded="true" android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize|density" android:documentLaunchMode="always" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.lightsourcelabs.droidlab.ambient.AppBubbleHostActivity" android:resizeableActivity="true" android:showWhenLocked="true" android:taskAffinity="" android:theme="@style/Theme.DroidLab.BubbleHost" android:turnScreenOn="true"/>
+        <receiver android:enabled="true" android:exported="true" android:name="com.lightsourcelabs.droidlab.widget.HomescreenWidgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+                <action android:name="com.lightsourcelabs.droidlab.HOMESCREEN_WIDGET_ITEM_CLICK"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/homescreen_widget_info"/>
+        </receiver>
+        <activity android:exported="true" android:name="com.lightsourcelabs.droidlab.widget.HomescreenWidgetConfigureActivity">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenLayout|screenSize|density" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="com.lightsourcelabs.droidlab.ActionShortcutActivity" android:noHistory="true" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.CREATE_SHORTCUT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.lightsourcelabs.droidlab.EXECUTE_ACTION"/>
+                <action android:name="com.lightsourcelabs.droidlab.action.EXECUTE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="execute" android:scheme="droidlab"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:exported="true" android:icon="@mipmap/launcher_icon" android:label="Toggle Taskbar" android:name="com.lightsourcelabs.droidlab.TaskbarActivity" android:targetActivity="com.lightsourcelabs.droidlab.ActionShortcutActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.lightsourcelabs.droidlab.ACTION_TOGGLE_TASKBAR"/>
+                <action android:name="com.lightsourcelabs.droidlab.ACTION_TASKBAR"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:exported="true" android:icon="@mipmap/launcher_icon" android:label="Toggle Taskbar" android:name="com.lightsourcelabs.droidlab.ToggleTaskbarActivity" android:targetActivity="com.lightsourcelabs.droidlab.ActionShortcutActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.lightsourcelabs.droidlab.ACTION_TOGGLE_TASKBAR"/>
+                <action android:name="com.lightsourcelabs.droidlab.ACTION_TASKBAR"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:exported="true" android:icon="@mipmap/launcher_icon" android:label="Multi-Finger Swipe Area" android:name="com.lightsourcelabs.droidlab.MultiFingerSwipeActivity" android:targetActivity="com.lightsourcelabs.droidlab.ActionShortcutActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.lightsourcelabs.droidlab.ACTION_MULTI_FINGER_SWIPE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:exported="true" android:icon="@mipmap/launcher_icon" android:label="OmniSearch (Spotlight Search)" android:name="com.lightsourcelabs.droidlab.OmniSearchActivity" android:targetActivity="com.lightsourcelabs.droidlab.ActionShortcutActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.lightsourcelabs.droidlab.ACTION_OMNI_SEARCH"/>
+                <action android:name="com.lightsourcelabs.droidlab.ACTION_SPOTLIGHT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:exported="true" android:icon="@mipmap/launcher_icon" android:label="Screen Off FX (Nexus 4 Lock)" android:name="com.lightsourcelabs.droidlab.ScreenOffFxActivity" android:targetActivity="com.lightsourcelabs.droidlab.ActionShortcutActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.lightsourcelabs.droidlab.ACTION_SCREEN_OFF_FX"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias> This is used by the Flutter tool to generate GeneratedPluginRegistrant.java --&gt; 
+        <meta-data android:name="flutterEmbedding" android:value="2"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <provider android:authorities="com.venomx00e.droidtouch.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <activity android:exported="false" android:name="com.pairip.licensecheck.LicenseActivity"/>
+    </application>
+    <uses-permission android:name="com.android.vending.CHECK_LICENSE"/>
+</manifest>

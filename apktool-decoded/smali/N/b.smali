@@ -1,0 +1,90 @@
+.class public final LN/b;
+.super Lj3/h;
+.source "SourceFile"
+
+# interfaces
+.implements LK/b;
+
+
+# static fields
+.field public static final l:LN/b;
+
+
+# instance fields
+.field public final i:Ljava/lang/Object;
+
+.field public final j:Ljava/lang/Object;
+
+.field public final k:LM/c;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, LN/b;
+
+    sget-object v1, LO/b;->a:LO/b;
+
+    sget-object v2, LM/c;->k:LM/c;
+
+    invoke-direct {v0, v1, v1, v2}, LN/b;-><init>(Ljava/lang/Object;Ljava/lang/Object;LM/c;)V
+
+    sput-object v0, LN/b;->l:LN/b;
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/Object;Ljava/lang/Object;LM/c;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LN/b;->i:Ljava/lang/Object;
+
+    iput-object p2, p0, LN/b;->j:Ljava/lang/Object;
+
+    iput-object p3, p0, LN/b;->k:LM/c;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final b()I
+    .locals 1
+
+    iget-object v0, p0, LN/b;->k:LM/c;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iget v0, v0, LM/c;->j:I
+
+    return v0
+.end method
+
+.method public final contains(Ljava/lang/Object;)Z
+    .locals 1
+
+    iget-object v0, p0, LN/b;->k:LM/c;
+
+    invoke-virtual {v0, p1}, LM/c;->containsKey(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public final iterator()Ljava/util/Iterator;
+    .locals 3
+
+    new-instance v0, LD3/e;
+
+    iget-object v1, p0, LN/b;->i:Ljava/lang/Object;
+
+    iget-object v2, p0, LN/b;->k:LM/c;
+
+    invoke-direct {v0, v1, v2}, LD3/e;-><init>(Ljava/lang/Object;Ljava/util/Map;)V
+
+    return-object v0
+.end method

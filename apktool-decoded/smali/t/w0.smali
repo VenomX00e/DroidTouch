@@ -1,0 +1,37 @@
+.class public final Lt/w0;
+.super Lo3/c;
+.source "SourceFile"
+
+
+# instance fields
+.field public l:Lk0/t;
+
+.field public m:Lk0/h;
+
+.field public synthetic n:Ljava/lang/Object;
+
+.field public o:I
+
+
+# virtual methods
+.method public final n(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    iput-object p1, p0, Lt/w0;->n:Ljava/lang/Object;
+
+    iget p1, p0, Lt/w0;->o:I
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, Lt/w0;->o:I
+
+    const/4 p1, 0x0
+
+    invoke-static {p1, p1, p0}, Lt/x0;->c(Lk0/t;Lk0/h;Lo3/a;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method

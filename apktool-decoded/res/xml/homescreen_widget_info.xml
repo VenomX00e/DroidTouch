@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:minWidth="140.0dp" android:minHeight="140.0dp" android:updatePeriodMillis="0" android:initialLayout="@layout/widget_homescreen_root" android:configure="com.lightsourcelabs.droidlab.widget.HomescreenWidgetConfigureActivity" android:previewImage="@mipmap/launcher_icon" android:resizeMode="horizontal|vertical" android:minResizeWidth="40.0dp" android:minResizeHeight="40.0dp" android:widgetCategory="home_screen" android:widgetFeatures="reconfigurable" android:maxResizeWidth="500.0dp" android:maxResizeHeight="500.0dp" android:targetCellWidth="2" android:targetCellHeight="2"
+  xmlns:android="http://schemas.android.com/apk/res/android" />
