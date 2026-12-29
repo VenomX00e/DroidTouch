@@ -2122,7 +2122,7 @@
 
     :cond_3a
     :try_start_1b
-    invoke-virtual {v2}, Landroid/accessibilityservice/AccessibilityService;->getWindows()Ljava/util/List;
+    invoke-static {v2}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->getWindows(Landroid/accessibilityservice/AccessibilityService;)Ljava/util/List;
 
     move-result-object v2
 

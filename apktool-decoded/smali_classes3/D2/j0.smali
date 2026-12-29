@@ -75,7 +75,7 @@
 
     const/16 v3, 0x8
 
-    invoke-virtual {v2, v3}, Landroid/accessibilityservice/AccessibilityService;->performGlobalAction(I)Z
+    invoke-static {v2, v3}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->performGlobalAction(Landroid/accessibilityservice/AccessibilityService;I)Z
 
     goto :goto_1
 

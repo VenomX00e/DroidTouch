@@ -195,7 +195,7 @@
 
     .line 2
     .line 3
-    const-string v1, "/eu.toneiv.ubktouch.service.NotificationListener"
+    const-string v1, "/com.lightsourcelabs.droidlab.SidetapNotificationListener"
 
     .line 4
     .line 5

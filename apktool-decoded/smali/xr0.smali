@@ -800,7 +800,7 @@
     move-result v0
 
     .line 270
-    const-string v2, "/eu.toneiv.ubktouch.service.NotificationListener"
+    const-string v2, "/com.lightsourcelabs.droidlab.SidetapNotificationListener"
 
     .line 271
     .line 272

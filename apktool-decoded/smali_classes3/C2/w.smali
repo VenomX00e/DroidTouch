@@ -1216,7 +1216,7 @@
     :cond_33
     :goto_17
     :try_start_6
-    invoke-virtual {v6}, Landroid/accessibilityservice/AccessibilityService;->getWindows()Ljava/util/List;
+    invoke-static {v6}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->getWindows(Landroid/accessibilityservice/AccessibilityService;)Ljava/util/List;
 
     move-result-object v2
 
@@ -1504,7 +1504,7 @@
     if-nez v2, :cond_48
 
     :try_start_11
-    invoke-virtual {v6}, Landroid/accessibilityservice/AccessibilityService;->getWindows()Ljava/util/List;
+    invoke-static {v6}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->getWindows(Landroid/accessibilityservice/AccessibilityService;)Ljava/util/List;
 
     move-result-object v0
 
@@ -2045,7 +2045,7 @@
 
     :goto_35
     :try_start_1d
-    invoke-virtual {v2}, Landroid/accessibilityservice/AccessibilityService;->getWindows()Ljava/util/List;
+    invoke-static {v2}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->getWindows(Landroid/accessibilityservice/AccessibilityService;)Ljava/util/List;
 
     move-result-object v3
 

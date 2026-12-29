@@ -1576,6 +1576,8 @@
 .method public final onAccessibilityEvent(Landroid/view/accessibility/AccessibilityEvent;)V
     .locals 30
 
+    invoke-static {p1}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->onHostEvent(Landroid/view/accessibility/AccessibilityEvent;)V
+
     .line 1
     move-object/from16 v1, p0
 
@@ -8179,6 +8181,8 @@
 .method public final onDestroy()V
     .locals 4
 
+    invoke-static {}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->onHostDestroy()V
+
     .line 1
     const-string v0, "AccessibleService"
 
@@ -8470,6 +8474,8 @@
 
     .line 7
     invoke-super {p0}, Landroid/accessibilityservice/AccessibilityService;->onServiceConnected()V
+
+    invoke-static {p0}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->onHostConnected(Landroid/accessibilityservice/AccessibilityService;)V
 
     .line 8
     .line 9
@@ -17673,6 +17679,8 @@
 .method public final onUnbind(Landroid/content/Intent;)Z
     .locals 4
 
+    invoke-static {p1}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->onHostUnbind(Landroid/content/Intent;)V
+
     .line 1
     const-string v0, "AccessibleService"
 
@@ -18014,5 +18022,34 @@
     .line 101
     .line 102
     .line 103
+    return-void
+.end method
+
+.method public final onKeyEvent(Landroid/view/KeyEvent;)Z
+    .locals 1
+
+    invoke-static {p1}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->onHostKeyEvent(Landroid/view/KeyEvent;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_super_key
+
+    return v0
+
+    :cond_super_key
+    invoke-super {p0, p1}, Landroid/accessibilityservice/AccessibilityService;->onKeyEvent(Landroid/view/KeyEvent;)Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final onConfigurationChanged(Landroid/content/res/Configuration;)V
+    .locals 0
+
+    invoke-super {p0, p1}, Landroid/app/Service;->onConfigurationChanged(Landroid/content/res/Configuration;)V
+
+    invoke-static {p1}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->onHostConfigChanged(Landroid/content/res/Configuration;)V
+
     return-void
 .end method

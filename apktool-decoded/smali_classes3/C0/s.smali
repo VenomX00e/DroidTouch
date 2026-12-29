@@ -1944,7 +1944,7 @@
 
     const/4 p2, 0x0
 
-    invoke-virtual {v1, p1, v3, p2}, Landroid/accessibilityservice/AccessibilityService;->dispatchGesture(Landroid/accessibilityservice/GestureDescription;Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;Landroid/os/Handler;)Z
+    invoke-static {v1, p1, v3, p2}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->dispatchGesture(Landroid/accessibilityservice/AccessibilityService;Landroid/accessibilityservice/GestureDescription;Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;Landroid/os/Handler;)Z
 
     move-result p1
     :try_end_0
@@ -2786,7 +2786,7 @@
 
     :cond_0
     :try_start_0
-    invoke-virtual {v0}, Landroid/accessibilityservice/AccessibilityService;->getWindows()Ljava/util/List;
+    invoke-static {v0}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->getWindows(Landroid/accessibilityservice/AccessibilityService;)Ljava/util/List;
 
     move-result-object v3
     :try_end_0

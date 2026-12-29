@@ -15920,7 +15920,7 @@
 .end method
 
 .method public final onCreate(Landroid/os/Bundle;)V
-    .locals 3
+    .locals 4
 
     const-string v0, "FlutterSharedPreferences"
 
@@ -15948,6 +15948,30 @@
 
     move-result-object v0
 
+    const-string v2, "flutter.droidlab_has_rated"
+
+    invoke-interface {v0, v2, v1}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    const-string v2, "droidlab_has_rated"
+
+    invoke-interface {v0, v2, v1}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    const-string v2, "flutter.droidlab_more_apps_shown_premium"
+
+    invoke-interface {v0, v2, v1}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    const-string v2, "droidlab_more_apps_shown_premium"
+
+    invoke-interface {v0, v2, v1}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
     const-string v2, "flutter.is_trial_expired"
 
     const/4 v1, 0x0
@@ -15956,9 +15980,25 @@
 
     move-result-object v0
 
+    const-wide/16 v2, 0x0
+
+    const-string v1, "flutter.droidlab_open_count"
+
+    invoke-interface {v0, v1, v2, v3}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    const-string v1, "flutter.droidlab_more_apps_open_count"
+
+    invoke-interface {v0, v1, v2, v3}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
     invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
     const-string v0, "droidlab_prefs"
+
+    const/4 v1, 0x0
 
     invoke-virtual {p0, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
 
@@ -15976,11 +16016,37 @@
 
     move-result-object v0
 
+    const-string v2, "droidlab_has_rated"
+
+    invoke-interface {v0, v2, v1}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    const-string v2, "droidlab_more_apps_shown_premium"
+
+    invoke-interface {v0, v2, v1}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
     const-string v2, "is_trial_expired"
 
     const/4 v1, 0x0
 
     invoke-interface {v0, v2, v1}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    const-wide/16 v2, 0x0
+
+    const-string v1, "droidlab_open_count"
+
+    invoke-interface {v0, v1, v2, v3}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    const-string v1, "droidlab_more_apps_open_count"
+
+    invoke-interface {v0, v1, v2, v3}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
 
     move-result-object v0
 
@@ -16572,7 +16638,7 @@
     const/4 v2, 0x0
 
     :goto_1
-    const-class v3, Lcom/lightsourcelabs/droidlab/TapAccessibilityService;
+    const-class v3, Leu/toneiv/ubktouch/service/AccessibleService;
 
     if-eqz v2, :cond_4
 

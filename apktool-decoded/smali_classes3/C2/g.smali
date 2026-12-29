@@ -7200,7 +7200,7 @@
 
     :cond_1
     :try_start_0
-    invoke-virtual {p0}, Landroid/accessibilityservice/AccessibilityService;->getWindows()Ljava/util/List;
+    invoke-static {p0}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->getWindows(Landroid/accessibilityservice/AccessibilityService;)Ljava/util/List;
 
     move-result-object p0
 
@@ -7545,7 +7545,7 @@
 
     const/16 v1, 0x8
 
-    invoke-virtual {v0, v1}, Landroid/accessibilityservice/AccessibilityService;->performGlobalAction(I)Z
+    invoke-static {v0, v1}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->performGlobalAction(Landroid/accessibilityservice/AccessibilityService;I)Z
 
     return-void
 
@@ -8183,7 +8183,7 @@
 
     const/4 v0, 0x5
 
-    invoke-virtual {v1, v0}, Landroid/accessibilityservice/AccessibilityService;->performGlobalAction(I)Z
+    invoke-static {v1, v0}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->performGlobalAction(Landroid/accessibilityservice/AccessibilityService;I)Z
 
     return-void
 
@@ -8273,7 +8273,7 @@
 
     const/4 v2, 0x3
 
-    invoke-virtual {v0, v2}, Landroid/accessibilityservice/AccessibilityService;->performGlobalAction(I)Z
+    invoke-static {v0, v2}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->performGlobalAction(Landroid/accessibilityservice/AccessibilityService;I)Z
 
     move-result v0
 
@@ -8507,7 +8507,7 @@
 
     :cond_9
     :try_start_2
-    invoke-virtual {v0}, Landroid/accessibilityservice/AccessibilityService;->getWindows()Ljava/util/List;
+    invoke-static {v0}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->getWindows(Landroid/accessibilityservice/AccessibilityService;)Ljava/util/List;
 
     move-result-object v0
 
@@ -8845,7 +8845,7 @@
     if-nez v2, :cond_3
 
     :try_start_2
-    invoke-virtual {v0}, Landroid/accessibilityservice/AccessibilityService;->getWindows()Ljava/util/List;
+    invoke-static {v0}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->getWindows(Landroid/accessibilityservice/AccessibilityService;)Ljava/util/List;
 
     move-result-object v2
 
@@ -10366,7 +10366,7 @@
 
     const/4 v1, 0x3
 
-    invoke-virtual {v0, v1}, Landroid/accessibilityservice/AccessibilityService;->performGlobalAction(I)Z
+    invoke-static {v0, v1}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->performGlobalAction(Landroid/accessibilityservice/AccessibilityService;I)Z
 
     :cond_0
     return-void
@@ -10455,7 +10455,7 @@
 
     const/4 v1, 0x3
 
-    invoke-virtual {v0, v1}, Landroid/accessibilityservice/AccessibilityService;->performGlobalAction(I)Z
+    invoke-static {v0, v1}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->performGlobalAction(Landroid/accessibilityservice/AccessibilityService;I)Z
 
     :cond_1
     return-void
@@ -10483,7 +10483,7 @@
 
     const/16 v1, 0x9
 
-    invoke-virtual {v0, v1}, Landroid/accessibilityservice/AccessibilityService;->performGlobalAction(I)Z
+    invoke-static {v0, v1}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->performGlobalAction(Landroid/accessibilityservice/AccessibilityService;I)Z
 
     return-void
 
@@ -10896,7 +10896,7 @@
     if-nez v3, :cond_2
 
     :try_start_1
-    invoke-virtual {v0}, Landroid/accessibilityservice/AccessibilityService;->getWindows()Ljava/util/List;
+    invoke-static {v0}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->getWindows(Landroid/accessibilityservice/AccessibilityService;)Ljava/util/List;
 
     move-result-object v3
 
@@ -12062,7 +12062,7 @@
     if-eqz v0, :cond_1
 
     :try_start_0
-    invoke-virtual {v0}, Landroid/accessibilityservice/AccessibilityService;->getMagnificationController()Landroid/accessibilityservice/AccessibilityService$MagnificationController;
+    invoke-static {v0}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->getMagnificationController(Landroid/accessibilityservice/AccessibilityService;)Landroid/accessibilityservice/AccessibilityService$MagnificationController;
 
     move-result-object v4
 
@@ -13122,7 +13122,7 @@
 
     const/4 v2, 0x6
 
-    invoke-virtual {v0, v2}, Landroid/accessibilityservice/AccessibilityService;->performGlobalAction(I)Z
+    invoke-static {v0, v2}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->performGlobalAction(Landroid/accessibilityservice/AccessibilityService;I)Z
 
     move-result v0
 
@@ -13934,7 +13934,7 @@
 
     const/4 v3, 0x7
 
-    invoke-virtual {v0, v3}, Landroid/accessibilityservice/AccessibilityService;->performGlobalAction(I)Z
+    invoke-static {v0, v3}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->performGlobalAction(Landroid/accessibilityservice/AccessibilityService;I)Z
 
     move-result v3
 
@@ -13942,7 +13942,7 @@
 
     const/4 v3, 0x3
 
-    invoke-virtual {v0, v3}, Landroid/accessibilityservice/AccessibilityService;->performGlobalAction(I)Z
+    invoke-static {v0, v3}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->performGlobalAction(Landroid/accessibilityservice/AccessibilityService;I)Z
 
     move-result v0
 
@@ -14017,7 +14017,7 @@
 
     const/4 v0, 0x4
 
-    invoke-virtual {v1, v0}, Landroid/accessibilityservice/AccessibilityService;->performGlobalAction(I)Z
+    invoke-static {v1, v0}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->performGlobalAction(Landroid/accessibilityservice/AccessibilityService;I)Z
 
     return-void
 
@@ -14390,7 +14390,7 @@
 
     const/4 v1, 0x1
 
-    invoke-virtual {v0, v1}, Landroid/accessibilityservice/AccessibilityService;->performGlobalAction(I)Z
+    invoke-static {v0, v1}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->performGlobalAction(Landroid/accessibilityservice/AccessibilityService;I)Z
 
     return-void
 
@@ -14531,7 +14531,7 @@
 
     const/4 v1, 0x2
 
-    invoke-virtual {v0, v1}, Landroid/accessibilityservice/AccessibilityService;->performGlobalAction(I)Z
+    invoke-static {v0, v1}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->performGlobalAction(Landroid/accessibilityservice/AccessibilityService;I)Z
 
     return-void
 

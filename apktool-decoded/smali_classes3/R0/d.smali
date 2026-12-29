@@ -2800,7 +2800,7 @@
     if-eqz p0, :cond_0
 
     :try_start_0
-    invoke-virtual {p0}, Landroid/accessibilityservice/AccessibilityService;->getRootInActiveWindow()Landroid/view/accessibility/AccessibilityNodeInfo;
+    invoke-static {p0}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->getRootInActiveWindow(Landroid/accessibilityservice/AccessibilityService;)Landroid/view/accessibility/AccessibilityNodeInfo;
 
     move-result-object p0
     :try_end_0

@@ -659,7 +659,7 @@
 
     :cond_0
     :try_start_0
-    invoke-virtual {v1}, Landroid/accessibilityservice/AccessibilityService;->getWindows()Ljava/util/List;
+    invoke-static {v1}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->getWindows(Landroid/accessibilityservice/AccessibilityService;)Ljava/util/List;
 
     move-result-object v1
 
@@ -3701,7 +3701,7 @@
 
     const/4 p2, 0x0
 
-    invoke-virtual {p0, p1, p2, p2}, Landroid/accessibilityservice/AccessibilityService;->dispatchGesture(Landroid/accessibilityservice/GestureDescription;Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;Landroid/os/Handler;)Z
+    invoke-static {p0, p1, p2, p2}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->dispatchGesture(Landroid/accessibilityservice/AccessibilityService;Landroid/accessibilityservice/GestureDescription;Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;Landroid/os/Handler;)Z
 
     return-void
 .end method
@@ -3739,7 +3739,7 @@
 
     const/4 p2, 0x0
 
-    invoke-virtual {p0, p1, p2, p2}, Landroid/accessibilityservice/AccessibilityService;->dispatchGesture(Landroid/accessibilityservice/GestureDescription;Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;Landroid/os/Handler;)Z
+    invoke-static {p0, p1, p2, p2}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->dispatchGesture(Landroid/accessibilityservice/AccessibilityService;Landroid/accessibilityservice/GestureDescription;Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;Landroid/os/Handler;)Z
 
     move-result p1
 
@@ -6765,7 +6765,7 @@
     .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_0
 
     :try_start_6
-    invoke-virtual {v1}, Landroid/accessibilityservice/AccessibilityService;->getWindows()Ljava/util/List;
+    invoke-static {v1}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->getWindows(Landroid/accessibilityservice/AccessibilityService;)Ljava/util/List;
 
     move-result-object v0
     :try_end_6
@@ -7194,7 +7194,7 @@
     .locals 8
 
     :try_start_0
-    invoke-virtual {p0}, Landroid/accessibilityservice/AccessibilityService;->getRootInActiveWindow()Landroid/view/accessibility/AccessibilityNodeInfo;
+    invoke-static {p0}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->getRootInActiveWindow(Landroid/accessibilityservice/AccessibilityService;)Landroid/view/accessibility/AccessibilityNodeInfo;
 
     move-result-object v0
     :try_end_0
@@ -7582,7 +7582,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0, p1, v0, v0}, Landroid/accessibilityservice/AccessibilityService;->dispatchGesture(Landroid/accessibilityservice/GestureDescription;Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;Landroid/os/Handler;)Z
+    invoke-static {p0, p1, v0, v0}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->dispatchGesture(Landroid/accessibilityservice/AccessibilityService;Landroid/accessibilityservice/GestureDescription;Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;Landroid/os/Handler;)Z
 
     return v4
 
@@ -7688,7 +7688,7 @@
     const-string v0, "TapAccessibilityService"
 
     :try_start_0
-    invoke-virtual {p0}, Landroid/accessibilityservice/AccessibilityService;->getServiceInfo()Landroid/accessibilityservice/AccessibilityServiceInfo;
+    invoke-static {p0}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->getServiceInfo(Landroid/accessibilityservice/AccessibilityService;)Landroid/accessibilityservice/AccessibilityServiceInfo;
 
     move-result-object v1
 
@@ -7720,7 +7720,7 @@
 
     iput v2, v1, Landroid/accessibilityservice/AccessibilityServiceInfo;->flags:I
 
-    invoke-virtual {p0, v1}, Landroid/accessibilityservice/AccessibilityService;->setServiceInfo(Landroid/accessibilityservice/AccessibilityServiceInfo;)V
+    invoke-static {p0, v1}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->setServiceInfo(Landroid/accessibilityservice/AccessibilityService;Landroid/accessibilityservice/AccessibilityServiceInfo;)V
 
     const-string v1, "FLAG_REQUEST_FILTER_KEY_EVENTS dynamically set on serviceInfo"
 
@@ -10650,7 +10650,7 @@
     .locals 8
 
     :try_start_0
-    invoke-virtual {p0}, Landroid/accessibilityservice/AccessibilityService;->getWindows()Ljava/util/List;
+    invoke-static {p0}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->getWindows(Landroid/accessibilityservice/AccessibilityService;)Ljava/util/List;
 
     move-result-object v0
     :try_end_0

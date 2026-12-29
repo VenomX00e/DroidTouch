@@ -2734,7 +2734,7 @@
 
     :cond_2
     :try_start_0
-    invoke-virtual {v6}, Landroid/accessibilityservice/AccessibilityService;->getWindows()Ljava/util/List;
+    invoke-static {v6}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->getWindows(Landroid/accessibilityservice/AccessibilityService;)Ljava/util/List;
 
     move-result-object v6
     :try_end_0

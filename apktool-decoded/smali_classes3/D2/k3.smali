@@ -1722,7 +1722,7 @@
 
     move-result-object v2
 
-    const-class v4, Lcom/lightsourcelabs/droidlab/TapAccessibilityService;
+    const-class v4, Leu/toneiv/ubktouch/service/AccessibleService;
 
     invoke-virtual {v4}, Ljava/lang/Class;->getName()Ljava/lang/String;
 

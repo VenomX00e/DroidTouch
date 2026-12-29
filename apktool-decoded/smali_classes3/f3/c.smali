@@ -391,6 +391,42 @@
 
     move-result-wide v4
 
+    const-string v6, "flutter.droidlab_open_count"
+
+    invoke-virtual {v3, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_zero_cnt
+
+    const-string v6, "droidlab_open_count"
+
+    invoke-virtual {v3, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_zero_cnt
+
+    const-string v6, "flutter.droidlab_more_apps_open_count"
+
+    invoke-virtual {v3, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_zero_cnt
+
+    const-string v6, "droidlab_more_apps_open_count"
+
+    invoke-virtual {v3, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_put_long
+
+    :cond_zero_cnt
+    const-wide/16 v4, 0x0
+
+    :cond_put_long
     invoke-interface {v0, v3, v4, v5}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
 
     move-result-object p1
@@ -514,6 +550,38 @@
     if-nez v4, :cond_pro_true
 
     const-string v4, "droidlab_is_premium"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_pro_true
+
+    const-string v4, "flutter.droidlab_has_rated"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_pro_true
+
+    const-string v4, "droidlab_has_rated"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_pro_true
+
+    const-string v4, "flutter.droidlab_more_apps_shown_premium"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_pro_true
+
+    const-string v4, "droidlab_more_apps_shown_premium"
 
     invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
