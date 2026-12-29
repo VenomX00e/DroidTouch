@@ -16,6 +16,12 @@ import android.view.KeyEvent
 import android.widget.Toast
 import com.venomx00e.droidtouch.model.ActionType
 import com.venomx00e.droidtouch.model.DroidTouchPrefs
+import com.venomx00e.droidtouch.overlay.OmniSearchOverlay
+import com.venomx00e.droidtouch.overlay.ScreenOffFxOverlay
+import com.venomx00e.droidtouch.ui.AppBubbleHostActivity
+import com.venomx00e.droidtouch.ui.EdgeLightingActivity
+import com.venomx00e.droidtouch.ui.SnapTextRefineActivity
+import com.venomx00e.droidtouch.ui.StandByActivity
 
 /**
  * Central action dispatcher for DroidTouch.
@@ -31,7 +37,9 @@ object ActionExecutor {
         context: Context,
         action: ActionType,
         prefs: DroidTouchPrefs = DroidTouchPrefs(context),
-        onOpenPieMenu: (() -> Unit)? = null
+        onOpenPieMenu: (() -> Unit)? = null,
+        onOpenSideDeck: (() -> Unit)? = null,
+        onOpenMultiFingerPad: (() -> Unit)? = null
     ) {
         if (action == ActionType.NONE) return
 
@@ -72,6 +80,14 @@ object ActionExecutor {
             ActionType.VOLUME_MUTE -> adjustVolume(context, AudioManager.ADJUST_TOGGLE_MUTE)
 
             ActionType.OPEN_PIE_MENU -> onOpenPieMenu?.invoke()
+            ActionType.OPEN_SIDE_DECK -> onOpenSideDeck?.invoke()
+            ActionType.OPEN_OMNI_SEARCH -> OmniSearchOverlay(context).show()
+            ActionType.OPEN_STANDBY -> StandByActivity.launch(context)
+            ActionType.OPEN_SNAP_TEXT -> SnapTextRefineActivity.launch(context)
+            ActionType.OPEN_APP_BUBBLE -> AppBubbleHostActivity.launch(context)
+            ActionType.OPEN_MULTI_FINGER_PAD -> onOpenMultiFingerPad?.invoke()
+            ActionType.SCREEN_OFF_FX -> ScreenOffFxOverlay(context).playAndLock()
+            ActionType.EDGE_LIGHTING -> EdgeLightingActivity.launch(context)
 
             ActionType.LAUNCH_APP -> {
                 val pkg = prefs.doubleTapAppPackage

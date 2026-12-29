@@ -13,13 +13,14 @@ import android.os.IBinder
 import androidx.core.app.NotificationCompat
 import com.venomx00e.droidtouch.model.ActionType
 import com.venomx00e.droidtouch.model.DroidTouchPrefs
+import com.venomx00e.droidtouch.overlay.MultiFingerSwipeOverlay
+import com.venomx00e.droidtouch.overlay.SmartSidebarOverlay
 import com.venomx00e.droidtouch.ui.MainActivity
 
 /**
  * Foreground service running the unified DroidTouch gesture engine:
- * - DroidLab Back/Chassis Tap DSP detector
- * - UbikiTouch Edge Swipe Triggers
- * - UbikiTouch Pie / Sweep Floating Menu
+ * - DroidLab Back/Chassis Tap DSP detector & Side Deck
+ * - UbikiTouch Edge Swipe Triggers & Pie / Sweep Floating Menu
  */
 class GestureDetectionService : Service() {
 
@@ -27,6 +28,8 @@ class GestureDetectionService : Service() {
     private lateinit var backTapDetector: BackTapDetector
     private lateinit var edgeManager: EdgeTriggerOverlayManager
     private lateinit var pieOverlay: PieSweepOverlay
+    private lateinit var sidebarOverlay: SmartSidebarOverlay
+    private lateinit var multiFingerOverlay: MultiFingerSwipeOverlay
 
     override fun onCreate() {
         super.onCreate()
@@ -34,18 +37,26 @@ class GestureDetectionService : Service() {
         prefs = DroidTouchPrefs(this)
 
         pieOverlay = PieSweepOverlay(this, prefs) { action ->
-            dispatchAction(action)
+            triggerAction(action)
+        }
+
+        sidebarOverlay = SmartSidebarOverlay(this, prefs) { action ->
+            triggerAction(action)
+        }
+
+        multiFingerOverlay = MultiFingerSwipeOverlay(this, prefs) { action ->
+            triggerAction(action)
         }
 
         edgeManager = EdgeTriggerOverlayManager(this, prefs) { action ->
-            dispatchAction(action)
+            triggerAction(action)
         }
 
         backTapDetector = BackTapDetector(
             context = this,
             sensitivityProvider = { prefs.backTapSensitivity },
-            onDoubleTap = { dispatchAction(prefs.doubleTapAction) },
-            onTripleTap = { dispatchAction(prefs.tripleTapAction) }
+            onDoubleTap = { triggerAction(prefs.doubleTapAction) },
+            onTripleTap = { triggerAction(prefs.tripleTapAction) }
         )
 
         ensureNotificationChannel()
@@ -79,14 +90,17 @@ class GestureDetectionService : Service() {
             backTapDetector.stop()
         }
         edgeManager.refresh()
+        sidebarOverlay.refreshHandle()
     }
 
-    private fun dispatchAction(action: ActionType) {
+    fun triggerAction(action: ActionType) {
         ActionExecutor.execute(
             context = this,
             action = action,
             prefs = prefs,
-            onOpenPieMenu = { pieOverlay.show() }
+            onOpenPieMenu = { pieOverlay.show() },
+            onOpenSideDeck = { sidebarOverlay.showPanel() },
+            onOpenMultiFingerPad = { multiFingerOverlay.show() }
         )
     }
 
@@ -94,6 +108,8 @@ class GestureDetectionService : Service() {
         backTapDetector.stop()
         edgeManager.removeAll()
         pieOverlay.dismiss()
+        sidebarOverlay.removeAll()
+        multiFingerOverlay.dismiss()
         if (instance === this) {
             instance = null
         }

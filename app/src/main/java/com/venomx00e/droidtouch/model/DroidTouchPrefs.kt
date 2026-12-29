@@ -122,6 +122,27 @@ class DroidTouchPrefs(context: Context) {
         get() = prefs.getBoolean("haptic_feedback", true)
         set(value) = prefs.edit().putBoolean("haptic_feedback", value).apply()
 
+    // --- DroidLab Features ---
+    var sideDeckEnabled: Boolean
+        get() = prefs.getBoolean("side_deck_enabled", true)
+        set(value) = prefs.edit().putBoolean("side_deck_enabled", value).apply()
+
+    var edgeLightingEnabled: Boolean
+        get() = prefs.getBoolean("edge_lighting_enabled", false)
+        set(value) = prefs.edit().putBoolean("edge_lighting_enabled", value).apply()
+
+    var edgeLightingColor: Int
+        get() = prefs.getInt("edge_lighting_color", 0xFF6EA8FE.toInt())
+        set(value) = prefs.edit().putInt("edge_lighting_color", value).apply()
+
+    var twoFingerSwipeAction: ActionType
+        get() = ActionType.fromId(prefs.getString("two_finger_action", ActionType.RECENTS.id))
+        set(value) = prefs.edit().putString("two_finger_action", value.id).apply()
+
+    var threeFingerSwipeAction: ActionType
+        get() = ActionType.fromId(prefs.getString("three_finger_action", ActionType.SCREENSHOT.id))
+        set(value) = prefs.edit().putString("three_finger_action", value.id).apply()
+
     companion object {
         private const val PREFS_NAME = "droidtouch_prefs"
     }

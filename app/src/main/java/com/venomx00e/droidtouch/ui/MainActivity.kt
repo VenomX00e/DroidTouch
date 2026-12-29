@@ -21,6 +21,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.Build
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Swipe
@@ -61,9 +62,14 @@ import androidx.core.content.ContextCompat
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
+import android.app.WallpaperManager
+import android.content.ComponentName
 import com.venomx00e.droidtouch.model.ActionType
 import com.venomx00e.droidtouch.model.DroidTouchPrefs
+import com.venomx00e.droidtouch.service.ActionExecutor
 import com.venomx00e.droidtouch.service.GestureDetectionService
+import com.venomx00e.droidtouch.service.KineticGlassWallpaperService
+import com.venomx00e.droidtouch.service.NotificationGlowListener
 import com.venomx00e.droidtouch.service.TouchAccessibilityService
 
 class MainActivity : ComponentActivity() {
@@ -142,6 +148,12 @@ fun DroidTouchApp(prefs: DroidTouchPrefs) {
                 NavigationBarItem(
                     selected = selectedTab == 3,
                     onClick = { selectedTab = 3 },
+                    icon = { Icon(Icons.Default.AutoAwesome, contentDescription = null) },
+                    label = { Text("DroidLab") }
+                )
+                NavigationBarItem(
+                    selected = selectedTab == 4,
+                    onClick = { selectedTab = 4 },
                     icon = { Icon(Icons.Default.Build, contentDescription = null) },
                     label = { Text("Custom") }
                 )
@@ -183,7 +195,11 @@ fun DroidTouchApp(prefs: DroidTouchPrefs) {
                     if (prefs.engineEnabled) GestureDetectionService.startOrRefresh(context)
                 }
 
-                3 -> CustomAndBlacklistTab(prefs = prefs)
+                3 -> DroidLabTab(prefs = prefs) {
+                    if (prefs.engineEnabled) GestureDetectionService.startOrRefresh(context)
+                }
+
+                4 -> CustomAndBlacklistTab(prefs = prefs)
             }
             Spacer(Modifier.height(16.dp))
         }
@@ -558,3 +574,129 @@ private fun ActionDropdown(
         }
     }
 }
+
+@Composable
+private fun DroidLabTab(prefs: DroidTouchPrefs, onConfigChanged: () -> Unit) {
+    val context = LocalContext.current
+    var sideDeck by remember { mutableStateOf(prefs.sideDeckEnabled) }
+    var edgeLighting by remember { mutableStateOf(prefs.edgeLightingEnabled) }
+    var twoFinger by remember { mutableStateOf(prefs.twoFingerSwipeAction) }
+    var threeFinger by remember { mutableStateOf(prefs.threeFingerSwipeAction) }
+    val notifConnected = remember { NotificationGlowListener.isConnected() }
+
+    Card(modifier = Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text("Side Deck & Floating Bubbles", fontWeight = FontWeight.SemiBold)
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text("Side Deck Handle")
+                    Text("Floating right-edge tab for quick apps & tools")
+                }
+                Switch(checked = sideDeck, onCheckedChange = {
+                    sideDeck = it
+                    prefs.sideDeckEnabled = it
+                    onConfigChanged()
+                })
+            }
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                OutlinedButton(
+                    onClick = {
+                        GestureDetectionService.instance?.triggerAction(ActionType.OPEN_SIDE_DECK)
+                    },
+                    modifier = Modifier.weight(1f)
+                ) { Text("Open Side Deck") }
+                OutlinedButton(
+                    onClick = { AppBubbleHostActivity.launch(context) },
+                    modifier = Modifier.weight(1f)
+                ) { Text("App Bubble") }
+            }
+        }
+    }
+
+    Card(modifier = Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text("Edge Lighting & Notification Glow", fontWeight = FontWeight.SemiBold)
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text("Notification Glow")
+                    Text(if (notifConnected) "Listener connected" else "Enable Notification Access below")
+                }
+                Switch(checked = edgeLighting, onCheckedChange = {
+                    edgeLighting = it
+                    prefs.edgeLightingEnabled = it
+                })
+            }
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                OutlinedButton(
+                    onClick = {
+                        context.startActivity(Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS))
+                    },
+                    modifier = Modifier.weight(1f)
+                ) { Text("Notif Access") }
+                Button(
+                    onClick = { EdgeLightingActivity.launch(context) },
+                    modifier = Modifier.weight(1f)
+                ) { Text("Preview Glow") }
+            }
+        }
+    }
+
+    Card(modifier = Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text("Ambient, Search & Tools", fontWeight = FontWeight.SemiBold)
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                OutlinedButton(
+                    onClick = { ActionExecutor.execute(context, ActionType.OPEN_OMNI_SEARCH, prefs) },
+                    modifier = Modifier.weight(1f)
+                ) { Text("OmniSearch") }
+                OutlinedButton(
+                    onClick = { SnapTextRefineActivity.launch(context) },
+                    modifier = Modifier.weight(1f)
+                ) { Text("SnapText") }
+            }
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                OutlinedButton(
+                    onClick = { StandByActivity.launch(context) },
+                    modifier = Modifier.weight(1f)
+                ) { Text("StandBy Mode") }
+                OutlinedButton(
+                    onClick = { ActionExecutor.execute(context, ActionType.SCREEN_OFF_FX, prefs) },
+                    modifier = Modifier.weight(1f)
+                ) { Text("Screen Off FX") }
+            }
+            OutlinedButton(
+                onClick = {
+                    val intent = Intent(WallpaperManager.ACTION_CHANGE_LIVE_WALLPAPER).apply {
+                        putExtra(
+                            WallpaperManager.EXTRA_LIVE_WALLPAPER_COMPONENT,
+                            ComponentName(context, KineticGlassWallpaperService::class.java)
+                        )
+                    }
+                    runCatching { context.startActivity(intent) }
+                },
+                modifier = Modifier.fillMaxWidth()
+            ) { Text("Set Kinetic Glass Live Wallpaper") }
+        }
+    }
+
+    Card(modifier = Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text("Multi-Finger Swipe Pad", fontWeight = FontWeight.SemiBold)
+            ActionDropdown("2-Finger Swipe Action", twoFinger) {
+                twoFinger = it
+                prefs.twoFingerSwipeAction = it
+            }
+            ActionDropdown("3-Finger Swipe Action", threeFinger) {
+                threeFinger = it
+                prefs.threeFingerSwipeAction = it
+            }
+            OutlinedButton(
+                onClick = {
+                    GestureDetectionService.instance?.triggerAction(ActionType.OPEN_MULTI_FINGER_PAD)
+                },
+                modifier = Modifier.fillMaxWidth()
+            ) { Text("Open Multi-Finger Pad") }
+        }
+    }
+}
+

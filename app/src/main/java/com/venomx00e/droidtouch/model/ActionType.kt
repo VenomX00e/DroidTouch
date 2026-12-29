@@ -31,6 +31,15 @@ enum class ActionType(val id: String, val label: String, val category: String) {
 
     // Overlays & Launchers (DroidLab + UbikiTouch)
     OPEN_PIE_MENU("open_pie_menu", "Open Pie Sweep Menu", "Overlays"),
+    OPEN_SIDE_DECK("open_side_deck", "Open Side Deck", "DroidLab"),
+    OPEN_OMNI_SEARCH("open_omni_search", "Open OmniSearch", "DroidLab"),
+    OPEN_STANDBY("open_standby", "Open StandBy Mode", "DroidLab"),
+    OPEN_SNAP_TEXT("open_snap_text", "SnapText Refine", "DroidLab"),
+    OPEN_APP_BUBBLE("open_app_bubble", "Floating App Bubble", "DroidLab"),
+    OPEN_MULTI_FINGER_PAD("open_multi_finger_pad", "Multi-Finger Swipe Pad", "DroidLab"),
+    SCREEN_OFF_FX("screen_off_fx", "Screen Off FX (Lock)", "DroidLab"),
+    EDGE_LIGHTING("edge_lighting", "Trigger Edge Lighting", "DroidLab"),
+
     LAUNCH_APP("launch_app", "Launch App", "Apps"),
     OPEN_URL("open_url", "Open URL / Intent", "Custom"),
     SHELL_COMMAND("shell_command", "Run Shell / Root Command", "Custom");

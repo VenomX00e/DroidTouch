@@ -34,6 +34,46 @@
             </intent-filter>
         </activity>
 
+        <!-- DroidLab Ambient & Floating Activities -->
+        <activity
+            android:name=".ui.EdgeLightingActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleInstance"
+            android:showOnLockScreen="true"
+            android:showWhenLocked="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"
+            android:turnScreenOn="true" />
+
+        <activity
+            android:name=".ui.StandByActivity"
+            android:exported="false"
+            android:launchMode="singleInstance"
+            android:showOnLockScreen="true"
+            android:showWhenLocked="true"
+            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"
+            android:turnScreenOn="true" />
+
+        <activity
+            android:name=".ui.SnapTextRefineActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleInstance"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.AppBubbleHostActivity"
+            android:allowEmbedded="true"
+            android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize|density"
+            android:documentLaunchMode="always"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:resizeableActivity="true"
+            android:theme="@android:style/Theme.DeviceDefault.Dialog.NoActionBar" />
+
+        <!-- Core Gesture Engine -->
         <service
             android:name=".service.GestureDetectionService"
             android:enabled="true"
@@ -41,9 +81,10 @@
             android:foregroundServiceType="specialUse">
             <property
                 android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
-                android:value="Processes low-power accelerometer and gyroscope telemetry for chassis tap gestures and manages edge swipe overlay triggers." />
+                android:value="Processes low-power accelerometer and gyroscope telemetry for chassis tap gestures and manages edge swipe and sidebar overlay triggers." />
         </service>
 
+        <!-- Unified Accessibility Service -->
         <service
             android:name=".service.TouchAccessibilityService"
             android:exported="true"
@@ -57,6 +98,32 @@
                 android:resource="@xml/accessibility_service_config" />
         </service>
 
+        <!-- DroidLab Notification Glow -->
+        <service
+            android:name=".service.NotificationGlowListener"
+            android:exported="true"
+            android:label="@string/notification_glow_label"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+        <!-- DroidLab Kinetic Glass Live Wallpaper -->
+        <service
+            android:name=".service.KineticGlassWallpaperService"
+            android:exported="true"
+            android:label="@string/kinetic_glass_name"
+            android:permission="android.permission.BIND_WALLPAPER">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.wallpaper"
+                android:resource="@xml/kinetic_glass_wallpaper" />
+        </service>
+
+        <!-- Quick Settings Tile -->
         <service
             android:name=".service.DroidTouchTileService"
             android:exported="true"
@@ -68,6 +135,21 @@
             </intent-filter>
         </service>
 
+        <!-- Homescreen Widget -->
+        <receiver
+            android:name=".widget.DroidTouchWidgetProvider"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.venomx00e.droidtouch.WIDGET_ACTION" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/homescreen_widget_info" />
+        </receiver>
+
+        <!-- Boot Receiver -->
         <receiver
             android:name=".service.BootReceiver"
             android:enabled="true"
