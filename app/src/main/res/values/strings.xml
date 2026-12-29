@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DroidTouch</string>
+    <string name="accessibility_service_label">DroidTouch Gesture Engine</string>
+    <string name="accessibility_service_description">Executes navigation, system, and custom gesture actions for DroidTouch back-tap, edge triggers, and pie menu, and tracks the active app for per-app blacklisting.</string>
+    <string name="tile_label">DroidTouch Engine</string>
+</resources>
