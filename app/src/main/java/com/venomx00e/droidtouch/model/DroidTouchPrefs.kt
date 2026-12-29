@@ -143,6 +143,91 @@ class DroidTouchPrefs(context: Context) {
         get() = ActionType.fromId(prefs.getString("three_finger_action", ActionType.SCREENSHOT.id))
         set(value) = prefs.edit().putString("three_finger_action", value.id).apply()
 
+    // --- UbikiTouch Extended Features (excluding Volume/Brightness sliders) ---
+    var edgeBottomEnabled: Boolean
+        get() = prefs.getBoolean("edge_bottom_enabled", false)
+        set(value) = prefs.edit().putBoolean("edge_bottom_enabled", value).apply()
+
+    var edgeBottomSwipeUpAction: ActionType
+        get() = ActionType.fromId(prefs.getString("edge_bottom_up", ActionType.HOME.id))
+        set(value) = prefs.edit().putString("edge_bottom_up", value.id).apply()
+
+    var edgeLeftLongPressAction: ActionType
+        get() = ActionType.fromId(prefs.getString("edge_left_long", ActionType.TOGGLE_CURSOR.id))
+        set(value) = prefs.edit().putString("edge_left_long", value.id).apply()
+
+    var edgeRightLongPressAction: ActionType
+        get() = ActionType.fromId(prefs.getString("edge_right_long", ActionType.OPEN_FAVORITE_APPS.id))
+        set(value) = prefs.edit().putString("edge_right_long", value.id).apply()
+
+    var menuStyle: String
+        get() = prefs.getString("ubiki_menu_style", "PIE") ?: "PIE"
+        set(value) = prefs.edit().putString("ubiki_menu_style", value).apply()
+
+    var favoritePackages: Set<String>
+        get() = prefs.getStringSet("favorite_packages", emptySet()) ?: emptySet()
+        set(value) = prefs.edit().putStringSet("favorite_packages", value).apply()
+
+    var customBroadcastAction: String
+        get() = prefs.getString("custom_broadcast_action", "com.venomx00e.droidtouch.CUSTOM_EVENT") ?: ""
+        set(value) = prefs.edit().putString("custom_broadcast_action", value).apply()
+
+    var gestureCount: Int
+        get() = prefs.getInt("gesture_count", 0)
+        set(value) = prefs.edit().putInt("gesture_count", value).apply()
+
+    fun incrementGestureCount() {
+        gestureCount += 1
+    }
+
+    fun exportConfigJson(): String {
+        val obj = org.json.JSONObject()
+        obj.put("backTapEnabled", backTapEnabled)
+        obj.put("backTapSensitivity", backTapSensitivity.toDouble())
+        obj.put("doubleTapAction", doubleTapAction.id)
+        obj.put("tripleTapAction", tripleTapAction.id)
+        obj.put("edgeTriggersEnabled", edgeTriggersEnabled)
+        obj.put("edgeLeftEnabled", edgeLeftEnabled)
+        obj.put("edgeRightEnabled", edgeRightEnabled)
+        obj.put("edgeBottomEnabled", edgeBottomEnabled)
+        obj.put("edgeWidthDp", edgeWidthDp)
+        obj.put("edgeHeightPercent", edgeHeightPercent)
+        obj.put("menuStyle", menuStyle)
+        obj.put("sideDeckEnabled", sideDeckEnabled)
+        obj.put("edgeLightingEnabled", edgeLightingEnabled)
+        obj.put("blacklistedPackages", org.json.JSONArray(blacklistedPackages.toList()))
+        obj.put("favoritePackages", org.json.JSONArray(favoritePackages.toList()))
+        return obj.toString(2)
+    }
+
+    fun importConfigJson(raw: String): Boolean {
+        return runCatching {
+            val obj = org.json.JSONObject(raw)
+            if (obj.has("backTapEnabled")) backTapEnabled = obj.getBoolean("backTapEnabled")
+            if (obj.has("backTapSensitivity")) backTapSensitivity = obj.getDouble("backTapSensitivity").toFloat()
+            if (obj.has("doubleTapAction")) doubleTapAction = ActionType.fromId(obj.getString("doubleTapAction"))
+            if (obj.has("tripleTapAction")) tripleTapAction = ActionType.fromId(obj.getString("tripleTapAction"))
+            if (obj.has("edgeTriggersEnabled")) edgeTriggersEnabled = obj.getBoolean("edgeTriggersEnabled")
+            if (obj.has("edgeLeftEnabled")) edgeLeftEnabled = obj.getBoolean("edgeLeftEnabled")
+            if (obj.has("edgeRightEnabled")) edgeRightEnabled = obj.getBoolean("edgeRightEnabled")
+            if (obj.has("edgeBottomEnabled")) edgeBottomEnabled = obj.getBoolean("edgeBottomEnabled")
+            if (obj.has("edgeWidthDp")) edgeWidthDp = obj.getInt("edgeWidthDp")
+            if (obj.has("edgeHeightPercent")) edgeHeightPercent = obj.getInt("edgeHeightPercent")
+            if (obj.has("menuStyle")) menuStyle = obj.getString("menuStyle")
+            if (obj.has("sideDeckEnabled")) sideDeckEnabled = obj.getBoolean("sideDeckEnabled")
+            if (obj.has("edgeLightingEnabled")) edgeLightingEnabled = obj.getBoolean("edgeLightingEnabled")
+            if (obj.has("blacklistedPackages")) {
+                val arr = obj.getJSONArray("blacklistedPackages")
+                blacklistedPackages = (0 until arr.length()).map { arr.getString(it) }.toSet()
+            }
+            if (obj.has("favoritePackages")) {
+                val arr = obj.getJSONArray("favoritePackages")
+                favoritePackages = (0 until arr.length()).map { arr.getString(it) }.toSet()
+            }
+            true
+        }.getOrDefault(false)
+    }
+
     companion object {
         private const val PREFS_NAME = "droidtouch_prefs"
     }

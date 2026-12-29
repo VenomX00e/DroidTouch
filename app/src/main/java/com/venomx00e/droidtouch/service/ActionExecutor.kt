@@ -38,6 +38,9 @@ object ActionExecutor {
         action: ActionType,
         prefs: DroidTouchPrefs = DroidTouchPrefs(context),
         onOpenPieMenu: (() -> Unit)? = null,
+        onOpenFavoriteApps: (() -> Unit)? = null,
+        onOpenRecentApps: (() -> Unit)? = null,
+        onToggleCursor: (() -> Unit)? = null,
         onOpenSideDeck: (() -> Unit)? = null,
         onOpenMultiFingerPad: (() -> Unit)? = null
     ) {
@@ -49,6 +52,8 @@ object ActionExecutor {
             Log.d(TAG, "Skipping ${action.id} because $fgPkg is blacklisted")
             return
         }
+
+        prefs.incrementGestureCount()
 
         if (prefs.hapticFeedback) {
             vibrateLight(context)
@@ -80,6 +85,9 @@ object ActionExecutor {
             ActionType.VOLUME_MUTE -> adjustVolume(context, AudioManager.ADJUST_TOGGLE_MUTE)
 
             ActionType.OPEN_PIE_MENU -> onOpenPieMenu?.invoke()
+            ActionType.OPEN_FAVORITE_APPS -> onOpenFavoriteApps?.invoke()
+            ActionType.OPEN_RECENT_APPS -> onOpenRecentApps?.invoke()
+            ActionType.TOGGLE_CURSOR -> onToggleCursor?.invoke()
             ActionType.OPEN_SIDE_DECK -> onOpenSideDeck?.invoke()
             ActionType.OPEN_OMNI_SEARCH -> OmniSearchOverlay(context).show()
             ActionType.OPEN_STANDBY -> StandByActivity.launch(context)
@@ -88,6 +96,13 @@ object ActionExecutor {
             ActionType.OPEN_MULTI_FINGER_PAD -> onOpenMultiFingerPad?.invoke()
             ActionType.SCREEN_OFF_FX -> ScreenOffFxOverlay(context).playAndLock()
             ActionType.EDGE_LIGHTING -> EdgeLightingActivity.launch(context)
+
+            ActionType.CUSTOM_BROADCAST -> {
+                val actionName = prefs.customBroadcastAction.trim()
+                if (actionName.isNotBlank()) {
+                    context.sendBroadcast(Intent(actionName))
+                }
+            }
 
             ActionType.LAUNCH_APP -> {
                 val pkg = prefs.doubleTapAppPackage

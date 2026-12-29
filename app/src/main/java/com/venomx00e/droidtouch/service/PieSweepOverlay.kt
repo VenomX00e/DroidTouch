@@ -67,20 +67,35 @@ class PieSweepOverlay(
 
         val itemSize = (74 * density).toInt()
         val count = actions.size
-        val startAngleDeg = if (anchorLeft) -75.0 else 0.0
-        val sweepDeg = if (anchorLeft) 150.0 else 360.0
+        val style = prefs.menuStyle
 
         actions.forEachIndexed { index, action ->
-            val angleDeg = if (count == 1) {
-                0.0
-            } else if (sweepDeg >= 360.0) {
-                startAngleDeg + (360.0 / count) * index - 90.0
-            } else {
-                startAngleDeg + (sweepDeg / (count - 1)) * index
+            val (dx, dy) = when (style) {
+                "WAVE" -> {
+                    val t = if (count <= 1) 0.5f else index.toFloat() / (count - 1)
+                    val angle = Math.toRadians(-70.0 + 140.0 * t)
+                    val waveRadius = radiusPx * 1.15f
+                    val x = ((if (anchorLeft) 1 else -1) * cos(angle) * waveRadius).toInt()
+                    val y = (sin(angle) * waveRadius).toInt()
+                    x to y
+                }
+                "CURVE" -> {
+                    val t = if (count <= 1) 0.5f else index.toFloat() / (count - 1)
+                    val y = ((t - 0.5f) * 320f * density).toInt()
+                    val curveX = (cos((t - 0.5f) * Math.PI) * 70f * density).toInt()
+                    val x = if (anchorLeft) curveX else -curveX
+                    x to y
+                }
+                else -> {
+                    val angleDeg = if (count == 1) {
+                        0.0
+                    } else {
+                        (360.0 / count) * index - 90.0
+                    }
+                    val rad = Math.toRadians(angleDeg)
+                    (cos(rad) * radiusPx).toInt() to (sin(rad) * radiusPx).toInt()
+                }
             }
-            val rad = Math.toRadians(angleDeg)
-            val dx = (cos(rad) * radiusPx).toInt()
-            val dy = (sin(rad) * radiusPx).toInt()
 
             val pill = LinearLayout(context).apply {
                 orientation = LinearLayout.VERTICAL

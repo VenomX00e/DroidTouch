@@ -1,6 +1,8 @@
 package com.venomx00e.droidtouch.service
 
 import android.accessibilityservice.AccessibilityService
+import android.accessibilityservice.GestureDescription
+import android.graphics.Path
 import android.os.Build
 import android.view.accessibility.AccessibilityEvent
 
@@ -8,6 +10,7 @@ import android.view.accessibility.AccessibilityEvent
  * Unified AccessibilityService for DroidTouch.
  *
  * - Performs global system/navigation actions (Back, Home, Recents, Lock Screen, Screenshot, etc.)
+ * - Dispatches pointer taps for UbikiTouch Auto Cursor
  * - Tracks [currentForegroundPackage] so UbikiTouch-style per-app blacklisting can pause triggers.
  */
 class TouchAccessibilityService : AccessibilityService() {
@@ -38,6 +41,13 @@ class TouchAccessibilityService : AccessibilityService() {
     }
 
     fun performGlobal(action: Int): Boolean = performGlobalAction(action)
+
+    fun dispatchTap(x: Float, y: Float): Boolean {
+        val path = Path().apply { moveTo(x, y) }
+        val stroke = GestureDescription.StrokeDescription(path, 0L, 45L)
+        val gesture = GestureDescription.Builder().addStroke(stroke).build()
+        return dispatchGesture(gesture, null, null)
+    }
 
     fun lockDevice(): Boolean {
         return if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {

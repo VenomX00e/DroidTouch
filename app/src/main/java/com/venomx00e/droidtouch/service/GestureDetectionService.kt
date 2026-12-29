@@ -13,14 +13,17 @@ import android.os.IBinder
 import androidx.core.app.NotificationCompat
 import com.venomx00e.droidtouch.model.ActionType
 import com.venomx00e.droidtouch.model.DroidTouchPrefs
+import com.venomx00e.droidtouch.overlay.AutoCursorOverlay
+import com.venomx00e.droidtouch.overlay.FavoriteAppsOverlay
 import com.venomx00e.droidtouch.overlay.MultiFingerSwipeOverlay
+import com.venomx00e.droidtouch.overlay.RecentAppsOverlay
 import com.venomx00e.droidtouch.overlay.SmartSidebarOverlay
 import com.venomx00e.droidtouch.ui.MainActivity
 
 /**
  * Foreground service running the unified DroidTouch gesture engine:
  * - DroidLab Back/Chassis Tap DSP detector & Side Deck
- * - UbikiTouch Edge Swipe Triggers & Pie / Sweep Floating Menu
+ * - UbikiTouch Edge Swipe Triggers, Pie/Wave/Curve Menu, Auto Cursor, Favorites, and Recents
  */
 class GestureDetectionService : Service() {
 
@@ -30,6 +33,9 @@ class GestureDetectionService : Service() {
     private lateinit var pieOverlay: PieSweepOverlay
     private lateinit var sidebarOverlay: SmartSidebarOverlay
     private lateinit var multiFingerOverlay: MultiFingerSwipeOverlay
+    private lateinit var autoCursorOverlay: AutoCursorOverlay
+    private lateinit var favoriteAppsOverlay: FavoriteAppsOverlay
+    private lateinit var recentAppsOverlay: RecentAppsOverlay
 
     override fun onCreate() {
         super.onCreate()
@@ -47,6 +53,10 @@ class GestureDetectionService : Service() {
         multiFingerOverlay = MultiFingerSwipeOverlay(this, prefs) { action ->
             triggerAction(action)
         }
+
+        autoCursorOverlay = AutoCursorOverlay(this)
+        favoriteAppsOverlay = FavoriteAppsOverlay(this, prefs)
+        recentAppsOverlay = RecentAppsOverlay(this)
 
         edgeManager = EdgeTriggerOverlayManager(this, prefs) { action ->
             triggerAction(action)
@@ -99,6 +109,9 @@ class GestureDetectionService : Service() {
             action = action,
             prefs = prefs,
             onOpenPieMenu = { pieOverlay.show() },
+            onOpenFavoriteApps = { favoriteAppsOverlay.show() },
+            onOpenRecentApps = { recentAppsOverlay.show() },
+            onToggleCursor = { autoCursorOverlay.toggle() },
             onOpenSideDeck = { sidebarOverlay.showPanel() },
             onOpenMultiFingerPad = { multiFingerOverlay.show() }
         )
@@ -110,6 +123,9 @@ class GestureDetectionService : Service() {
         pieOverlay.dismiss()
         sidebarOverlay.removeAll()
         multiFingerOverlay.dismiss()
+        autoCursorOverlay.dismiss()
+        favoriteAppsOverlay.dismiss()
+        recentAppsOverlay.dismiss()
         if (instance === this) {
             instance = null
         }

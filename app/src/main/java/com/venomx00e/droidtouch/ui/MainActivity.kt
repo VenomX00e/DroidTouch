@@ -143,7 +143,7 @@ fun DroidTouchApp(prefs: DroidTouchPrefs) {
                     selected = selectedTab == 2,
                     onClick = { selectedTab = 2 },
                     icon = { Icon(Icons.Default.Swipe, contentDescription = null) },
-                    label = { Text("Edge & Pie") }
+                    label = { Text("UbikiTouch") }
                 )
                 NavigationBarItem(
                     selected = selectedTab == 3,
@@ -191,7 +191,7 @@ fun DroidTouchApp(prefs: DroidTouchPrefs) {
                     if (prefs.engineEnabled) GestureDetectionService.startOrRefresh(context)
                 }
 
-                2 -> EdgeAndPieTab(prefs = prefs) {
+                2 -> UbikiTouchTab(prefs = prefs) {
                     if (prefs.engineEnabled) GestureDetectionService.startOrRefresh(context)
                 }
 
@@ -361,20 +361,39 @@ private fun BackTapTab(prefs: DroidTouchPrefs, onConfigChanged: () -> Unit) {
 }
 
 @Composable
-private fun EdgeAndPieTab(prefs: DroidTouchPrefs, onConfigChanged: () -> Unit) {
+private fun UbikiTouchTab(prefs: DroidTouchPrefs, onConfigChanged: () -> Unit) {
+    val context = LocalContext.current
     var edgeEnabled by remember { mutableStateOf(prefs.edgeTriggersEnabled) }
     var leftEnabled by remember { mutableStateOf(prefs.edgeLeftEnabled) }
     var rightEnabled by remember { mutableStateOf(prefs.edgeRightEnabled) }
+    var bottomEnabled by remember { mutableStateOf(prefs.edgeBottomEnabled) }
     var widthDp by remember { mutableFloatStateOf(prefs.edgeWidthDp.toFloat()) }
     var heightPct by remember { mutableFloatStateOf(prefs.edgeHeightPercent.toFloat()) }
 
     var leftIn by remember { mutableStateOf(prefs.edgeLeftSwipeInAction) }
     var leftUp by remember { mutableStateOf(prefs.edgeLeftSwipeUpAction) }
     var leftDown by remember { mutableStateOf(prefs.edgeLeftSwipeDownAction) }
+    var leftLong by remember { mutableStateOf(prefs.edgeLeftLongPressAction) }
 
     var rightIn by remember { mutableStateOf(prefs.edgeRightSwipeInAction) }
     var rightUp by remember { mutableStateOf(prefs.edgeRightSwipeUpAction) }
     var rightDown by remember { mutableStateOf(prefs.edgeRightSwipeDownAction) }
+    var rightLong by remember { mutableStateOf(prefs.edgeRightLongPressAction) }
+
+    var bottomUp by remember { mutableStateOf(prefs.edgeBottomSwipeUpAction) }
+    var menuStyle by remember { mutableStateOf(prefs.menuStyle) }
+    var favText by remember { mutableStateOf(prefs.favoritePackages.joinToString("\n")) }
+    var backupJson by remember { mutableStateOf("") }
+
+    val gesturesTriggered = remember { prefs.gestureCount }
+    val secondsSaved = (gesturesTriggered * 1.5).toInt()
+
+    Card(modifier = Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text("Time Saved & Stats", fontWeight = FontWeight.SemiBold)
+            Text("Gestures triggered: $gesturesTriggered  •  Est. time saved: ${secondsSaved}s")
+        }
+    }
 
     Card(modifier = Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -384,8 +403,8 @@ private fun EdgeAndPieTab(prefs: DroidTouchPrefs, onConfigChanged: () -> Unit) {
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Column {
-                    Text("Edge Triggers (UbikiTouch)", fontWeight = FontWeight.SemiBold)
-                    Text("Swipe inward, up, or down from screen edges")
+                    Text("Edge Triggers", fontWeight = FontWeight.SemiBold)
+                    Text("Left, Right, and Bottom swipe & long-press zones")
                 }
                 Switch(
                     checked = edgeEnabled,
@@ -411,6 +430,15 @@ private fun EdgeAndPieTab(prefs: DroidTouchPrefs, onConfigChanged: () -> Unit) {
                 Switch(checked = rightEnabled, onCheckedChange = {
                     rightEnabled = it
                     prefs.edgeRightEnabled = it
+                    onConfigChanged()
+                })
+            }
+
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                Text("Bottom Edge Zone")
+                Switch(checked = bottomEnabled, onCheckedChange = {
+                    bottomEnabled = it
+                    prefs.edgeBottomEnabled = it
                     onConfigChanged()
                 })
             }
@@ -441,19 +469,112 @@ private fun EdgeAndPieTab(prefs: DroidTouchPrefs, onConfigChanged: () -> Unit) {
 
     Card(modifier = Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            Text("Left Edge Actions", fontWeight = FontWeight.SemiBold)
-            ActionDropdown("Swipe Inward", leftIn) { leftIn = it; prefs.edgeLeftSwipeInAction = it }
-            ActionDropdown("Swipe Up", leftUp) { leftUp = it; prefs.edgeLeftSwipeUpAction = it }
-            ActionDropdown("Swipe Down", leftDown) { leftDown = it; prefs.edgeLeftSwipeDownAction = it }
+            Text("Menu UI Style (Pie / Wave / Curve)", fontWeight = FontWeight.SemiBold)
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                listOf("PIE", "WAVE", "CURVE").forEach { style ->
+                    if (menuStyle == style) {
+                        Button(
+                            onClick = { menuStyle = style; prefs.menuStyle = style },
+                            modifier = Modifier.weight(1f)
+                        ) { Text(style) }
+                    } else {
+                        OutlinedButton(
+                            onClick = { menuStyle = style; prefs.menuStyle = style },
+                            modifier = Modifier.weight(1f)
+                        ) { Text(style) }
+                    }
+                }
+            }
+            OutlinedButton(
+                onClick = { GestureDetectionService.instance?.triggerAction(ActionType.OPEN_PIE_MENU) },
+                modifier = Modifier.fillMaxWidth()
+            ) { Text("Preview $menuStyle Menu") }
         }
     }
 
     Card(modifier = Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            Text("Right Edge Actions", fontWeight = FontWeight.SemiBold)
-            ActionDropdown("Swipe Inward", rightIn) { rightIn = it; prefs.edgeRightSwipeInAction = it }
-            ActionDropdown("Swipe Up", rightUp) { rightUp = it; prefs.edgeRightSwipeUpAction = it }
-            ActionDropdown("Swipe Down", rightDown) { rightDown = it; prefs.edgeRightSwipeDownAction = it }
+            Text("Auto Cursor, Favorites & Recents", fontWeight = FontWeight.SemiBold)
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                OutlinedButton(
+                    onClick = { GestureDetectionService.instance?.triggerAction(ActionType.TOGGLE_CURSOR) },
+                    modifier = Modifier.weight(1f)
+                ) { Text("Auto Cursor") }
+                OutlinedButton(
+                    onClick = { GestureDetectionService.instance?.triggerAction(ActionType.OPEN_FAVORITE_APPS) },
+                    modifier = Modifier.weight(1f)
+                ) { Text("Favorites") }
+            }
+            OutlinedButton(
+                onClick = { GestureDetectionService.instance?.triggerAction(ActionType.OPEN_RECENT_APPS) },
+                modifier = Modifier.fillMaxWidth()
+            ) { Text("Open Recent Apps Overlay") }
+
+            OutlinedTextField(
+                value = favText,
+                onValueChange = {
+                    favText = it
+                    prefs.favoritePackages = it.lines().map { l -> l.trim() }.filter { l -> l.isNotEmpty() }.toSet()
+                },
+                label = { Text("Favorite App Packages (one per line)") },
+                placeholder = { Text("com.whatsapp\ncom.android.chrome") },
+                modifier = Modifier.fillMaxWidth(),
+                minLines = 2
+            )
+        }
+    }
+
+    Card(modifier = Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text("Left Edge Actions", fontWeight = FontWeight.SemiBold)
+            ActionDropdown("Swipe Inward", leftIn) { leftIn = it; prefs.edgeLeftSwipeInAction = it }
+            ActionDropdown("Swipe Up", leftUp) { leftUp = it; prefs.edgeLeftSwipeUpAction = it }
+            ActionDropdown("Swipe Down", leftDown) { leftDown = it; prefs.edgeLeftSwipeDownAction = it }
+            ActionDropdown("Long Press", leftLong) { leftLong = it; prefs.edgeLeftLongPressAction = it }
+        }
+    }
+
+    Card(modifier = Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text("Right & Bottom Edge Actions", fontWeight = FontWeight.SemiBold)
+            ActionDropdown("Right Swipe Inward", rightIn) { rightIn = it; prefs.edgeRightSwipeInAction = it }
+            ActionDropdown("Right Swipe Up", rightUp) { rightUp = it; prefs.edgeRightSwipeUpAction = it }
+            ActionDropdown("Right Swipe Down", rightDown) { rightDown = it; prefs.edgeRightSwipeDownAction = it }
+            ActionDropdown("Right Long Press", rightLong) { rightLong = it; prefs.edgeRightLongPressAction = it }
+            ActionDropdown("Bottom Swipe Up", bottomUp) { bottomUp = it; prefs.edgeBottomSwipeUpAction = it }
+        }
+    }
+
+    Card(modifier = Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text("Backup & Presets (JSON)", fontWeight = FontWeight.SemiBold)
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                OutlinedButton(
+                    onClick = {
+                        backupJson = prefs.exportConfigJson()
+                        val cm = context.getSystemService(android.content.Context.CLIPBOARD_SERVICE) as? android.content.ClipboardManager
+                        cm?.setPrimaryClip(android.content.ClipData.newPlainText("DroidTouch Backup", backupJson))
+                        android.widget.Toast.makeText(context, "Config copied to clipboard", android.widget.Toast.LENGTH_SHORT).show()
+                    },
+                    modifier = Modifier.weight(1f)
+                ) { Text("Export JSON") }
+                Button(
+                    onClick = {
+                        val ok = prefs.importConfigJson(backupJson)
+                        val msg = if (ok) "Config imported" else "Invalid JSON"
+                        android.widget.Toast.makeText(context, msg, android.widget.Toast.LENGTH_SHORT).show()
+                        if (ok) onConfigChanged()
+                    },
+                    modifier = Modifier.weight(1f)
+                ) { Text("Import JSON") }
+            }
+            OutlinedTextField(
+                value = backupJson,
+                onValueChange = { backupJson = it },
+                label = { Text("JSON Preset") },
+                modifier = Modifier.fillMaxWidth(),
+                minLines = 3
+            )
         }
     }
 }
@@ -463,6 +584,7 @@ private fun CustomAndBlacklistTab(prefs: DroidTouchPrefs) {
     var targetApp by remember { mutableStateOf(prefs.doubleTapAppPackage) }
     var customUrl by remember { mutableStateOf(prefs.customUrl) }
     var shellCmd by remember { mutableStateOf(prefs.customShellCommand) }
+    var customBroadcast by remember { mutableStateOf(prefs.customBroadcastAction) }
     var useRoot by remember { mutableStateOf(prefs.useRootForShell) }
     var blacklistText by remember { mutableStateOf(prefs.blacklistedPackages.joinToString("\n")) }
 
@@ -489,6 +611,17 @@ private fun CustomAndBlacklistTab(prefs: DroidTouchPrefs) {
                     prefs.customUrl = it.trim()
                 },
                 label = { Text("Custom URL (for Open URL)") },
+                modifier = Modifier.fillMaxWidth(),
+                singleLine = true
+            )
+
+            OutlinedTextField(
+                value = customBroadcast,
+                onValueChange = {
+                    customBroadcast = it
+                    prefs.customBroadcastAction = it.trim()
+                },
+                label = { Text("Custom Broadcast Action") },
                 modifier = Modifier.fillMaxWidth(),
                 singleLine = true
             )

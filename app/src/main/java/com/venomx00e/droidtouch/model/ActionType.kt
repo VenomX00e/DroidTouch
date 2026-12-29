@@ -30,7 +30,10 @@ enum class ActionType(val id: String, val label: String, val category: String) {
     VOLUME_MUTE("volume_mute", "Mute / Unmute", "Media"),
 
     // Overlays & Launchers (DroidLab + UbikiTouch)
-    OPEN_PIE_MENU("open_pie_menu", "Open Pie Sweep Menu", "Overlays"),
+    OPEN_PIE_MENU("open_pie_menu", "Open Pie / Wave / Curve Menu", "UbikiTouch"),
+    OPEN_FAVORITE_APPS("open_favorite_apps", "Open Favorite Apps", "UbikiTouch"),
+    OPEN_RECENT_APPS("open_recent_apps", "Open Recent Apps Overlay", "UbikiTouch"),
+    TOGGLE_CURSOR("toggle_cursor", "Toggle Auto Cursor", "UbikiTouch"),
     OPEN_SIDE_DECK("open_side_deck", "Open Side Deck", "DroidLab"),
     OPEN_OMNI_SEARCH("open_omni_search", "Open OmniSearch", "DroidLab"),
     OPEN_STANDBY("open_standby", "Open StandBy Mode", "DroidLab"),
@@ -42,6 +45,7 @@ enum class ActionType(val id: String, val label: String, val category: String) {
 
     LAUNCH_APP("launch_app", "Launch App", "Apps"),
     OPEN_URL("open_url", "Open URL / Intent", "Custom"),
+    CUSTOM_BROADCAST("custom_broadcast", "Send Custom Broadcast", "Custom"),
     SHELL_COMMAND("shell_command", "Run Shell / Root Command", "Custom");
 
     companion object {
