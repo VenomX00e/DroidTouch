@@ -1,0 +1,30 @@
+.class public final Llt3;
+.super Lhr3;
+.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+
+
+# virtual methods
+.method public final nvkl(Lft3;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lhr3;->rqym()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p0, p0, Lhr3;->mpow:Lir3;
+
+    .line 5
+    .line 6
+    check-cast p0, Lmt3;
+
+    .line 7
+    .line 8
+    invoke-static {p0, p1}, Lmt3;->r(Lmt3;Lft3;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method

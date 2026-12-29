@@ -1,67 +1,78 @@
 .class public Landroidx/appcompat/widget/ActivityChooserView$InnerLayout;
 .super Landroid/widget/LinearLayout;
-.source "SourceFile"
+.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
 
 
 # static fields
-.field public static final i:[I
+.field public static final cjea:[I
 
 
 # direct methods
 .method static constructor <clinit>()V
     .locals 1
 
+    .line 1
     const v0, 0x10100d4
 
+    .line 2
+    .line 3
+    .line 4
     filled-new-array {v0}, [I
 
+    .line 5
+    .line 6
+    .line 7
     move-result-object v0
 
-    sput-object v0, Landroidx/appcompat/widget/ActivityChooserView$InnerLayout;->i:[I
+    .line 8
+    sput-object v0, Landroidx/appcompat/widget/ActivityChooserView$InnerLayout;->cjea:[I
 
+    .line 9
+    .line 10
     return-void
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 2
+    .locals 1
 
+    .line 1
     invoke-direct {p0, p1, p2}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
-    sget-object v0, Landroidx/appcompat/widget/ActivityChooserView$InnerLayout;->i:[I
+    .line 2
+    .line 3
+    .line 4
+    sget-object v0, Landroidx/appcompat/widget/ActivityChooserView$InnerLayout;->cjea:[I
 
-    invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
+    .line 5
+    .line 6
+    invoke-static {p1, p2, v0}, Ld82;->e(Landroid/content/Context;Landroid/util/AttributeSet;[I)Ld82;
 
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p1
+
+    .line 10
+    const/4 p2, 0x0
+
+    .line 11
+    invoke-virtual {p1, p2}, Ld82;->mpow(I)Landroid/graphics/drawable/Drawable;
+
+    .line 12
+    .line 13
+    .line 14
     move-result-object p2
 
-    const/4 v0, 0x0
+    .line 15
+    invoke-virtual {p0, p2}, Landroid/view/View;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    invoke-virtual {p2, v0}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {p1}, Ld82;->f()V
 
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    invoke-virtual {p2, v0, v0}, Landroid/content/res/TypedArray;->getResourceId(II)I
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    invoke-static {p1, v1}, Lh/a;->a(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
-
-    move-result-object p1
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {p2, v0}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
-
-    move-result-object p1
-
-    :goto_0
-    invoke-virtual {p0, p1}, Landroid/view/View;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
-
+    .line 19
+    .line 20
+    .line 21
     return-void
 .end method

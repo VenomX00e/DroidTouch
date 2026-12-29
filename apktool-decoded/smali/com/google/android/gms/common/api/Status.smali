@@ -1,6 +1,6 @@
 .class public final Lcom/google/android/gms/common/api/Status;
-.super Ll2/a;
-.source "SourceFile"
+.super La0;
+.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
 
 # interfaces
 .implements Lcom/google/android/gms/common/internal/ReflectedParcelable;
@@ -19,43 +19,65 @@
 
 
 # instance fields
-.field public final i:I
+.field public final a:Landroid/app/PendingIntent;
 
-.field public final j:Ljava/lang/String;
+.field public final b:Ls20;
 
-.field public final k:Landroid/app/PendingIntent;
+.field public final cjea:I
 
-.field public final l:Lh2/a;
+.field public final mpow:Ljava/lang/String;
 
 
 # direct methods
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, LD1/a;
+    .line 1
+    new-instance v0, Lpm3;
 
-    const/16 v1, 0xc
+    .line 2
+    .line 3
+    const/16 v1, 0x17
 
-    invoke-direct {v0, v1}, LD1/a;-><init>(I)V
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Lpm3;-><init>(I)V
 
+    .line 6
+    .line 7
+    .line 8
     sput-object v0, Lcom/google/android/gms/common/api/Status;->CREATOR:Landroid/os/Parcelable$Creator;
 
+    .line 9
+    .line 10
     return-void
 .end method
 
-.method public constructor <init>(ILjava/lang/String;Landroid/app/PendingIntent;Lh2/a;)V
+.method public constructor <init>(ILjava/lang/String;Landroid/app/PendingIntent;Ls20;)V
     .locals 0
 
+    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput p1, p0, Lcom/google/android/gms/common/api/Status;->i:I
+    .line 2
+    .line 3
+    .line 4
+    iput p1, p0, Lcom/google/android/gms/common/api/Status;->cjea:I
 
-    iput-object p2, p0, Lcom/google/android/gms/common/api/Status;->j:Ljava/lang/String;
+    .line 5
+    .line 6
+    iput-object p2, p0, Lcom/google/android/gms/common/api/Status;->mpow:Ljava/lang/String;
 
-    iput-object p3, p0, Lcom/google/android/gms/common/api/Status;->k:Landroid/app/PendingIntent;
+    .line 7
+    .line 8
+    iput-object p3, p0, Lcom/google/android/gms/common/api/Status;->a:Landroid/app/PendingIntent;
 
-    iput-object p4, p0, Lcom/google/android/gms/common/api/Status;->l:Lh2/a;
+    .line 9
+    .line 10
+    iput-object p4, p0, Lcom/google/android/gms/common/api/Status;->b:Ls20;
 
+    .line 11
+    .line 12
     return-void
 .end method
 
@@ -64,231 +86,436 @@
 .method public final equals(Ljava/lang/Object;)Z
     .locals 3
 
+    .line 1
     instance-of v0, p1, Lcom/google/android/gms/common/api/Status;
 
+    .line 2
+    .line 3
     const/4 v1, 0x0
 
+    .line 4
     if-nez v0, :cond_0
 
+    .line 5
+    .line 6
     return v1
 
+    .line 7
     :cond_0
     check-cast p1, Lcom/google/android/gms/common/api/Status;
 
-    iget v0, p0, Lcom/google/android/gms/common/api/Status;->i:I
+    .line 8
+    .line 9
+    iget v0, p0, Lcom/google/android/gms/common/api/Status;->cjea:I
 
-    iget v2, p1, Lcom/google/android/gms/common/api/Status;->i:I
+    .line 10
+    .line 11
+    iget v2, p1, Lcom/google/android/gms/common/api/Status;->cjea:I
 
+    .line 12
+    .line 13
     if-ne v0, v2, :cond_1
 
-    iget-object v0, p0, Lcom/google/android/gms/common/api/Status;->j:Ljava/lang/String;
+    .line 14
+    .line 15
+    iget-object v0, p0, Lcom/google/android/gms/common/api/Status;->mpow:Ljava/lang/String;
 
-    iget-object v2, p1, Lcom/google/android/gms/common/api/Status;->j:Ljava/lang/String;
+    .line 16
+    .line 17
+    iget-object v2, p1, Lcom/google/android/gms/common/api/Status;->mpow:Ljava/lang/String;
 
-    invoke-static {v0, v2}, Lk2/r;->d(Ljava/lang/Object;Ljava/lang/Object;)Z
+    .line 18
+    .line 19
+    invoke-static {v0, v2}, Lqc3;->i(Ljava/lang/Object;Ljava/lang/Object;)Z
 
+    .line 20
+    .line 21
+    .line 22
     move-result v0
 
+    .line 23
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Lcom/google/android/gms/common/api/Status;->k:Landroid/app/PendingIntent;
+    .line 24
+    .line 25
+    iget-object v0, p0, Lcom/google/android/gms/common/api/Status;->a:Landroid/app/PendingIntent;
 
-    iget-object v2, p1, Lcom/google/android/gms/common/api/Status;->k:Landroid/app/PendingIntent;
+    .line 26
+    .line 27
+    iget-object v2, p1, Lcom/google/android/gms/common/api/Status;->a:Landroid/app/PendingIntent;
 
-    invoke-static {v0, v2}, Lk2/r;->d(Ljava/lang/Object;Ljava/lang/Object;)Z
+    .line 28
+    .line 29
+    invoke-static {v0, v2}, Lqc3;->i(Ljava/lang/Object;Ljava/lang/Object;)Z
 
+    .line 30
+    .line 31
+    .line 32
     move-result v0
 
+    .line 33
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Lcom/google/android/gms/common/api/Status;->l:Lh2/a;
+    .line 34
+    .line 35
+    iget-object p0, p0, Lcom/google/android/gms/common/api/Status;->b:Ls20;
 
-    iget-object p1, p1, Lcom/google/android/gms/common/api/Status;->l:Lh2/a;
+    .line 36
+    .line 37
+    iget-object p1, p1, Lcom/google/android/gms/common/api/Status;->b:Ls20;
 
-    invoke-static {v0, p1}, Lk2/r;->d(Ljava/lang/Object;Ljava/lang/Object;)Z
+    .line 38
+    .line 39
+    invoke-static {p0, p1}, Lqc3;->i(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-result p1
+    .line 40
+    .line 41
+    .line 42
+    move-result p0
 
-    if-eqz p1, :cond_1
+    .line 43
+    if-eqz p0, :cond_1
 
-    const/4 p1, 0x1
+    .line 44
+    .line 45
+    const/4 p0, 0x1
 
-    return p1
+    .line 46
+    return p0
 
+    .line 47
     :cond_1
     return v1
 .end method
 
 .method public final hashCode()I
-    .locals 4
+    .locals 3
 
-    iget v0, p0, Lcom/google/android/gms/common/api/Status;->i:I
+    .line 1
+    iget v0, p0, Lcom/google/android/gms/common/api/Status;->cjea:I
 
+    .line 2
+    .line 3
     invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
+    .line 4
+    .line 5
+    .line 6
     move-result-object v0
 
-    iget-object v1, p0, Lcom/google/android/gms/common/api/Status;->k:Landroid/app/PendingIntent;
+    .line 7
+    iget-object v1, p0, Lcom/google/android/gms/common/api/Status;->a:Landroid/app/PendingIntent;
 
-    iget-object v2, p0, Lcom/google/android/gms/common/api/Status;->l:Lh2/a;
+    .line 8
+    .line 9
+    iget-object v2, p0, Lcom/google/android/gms/common/api/Status;->b:Ls20;
 
-    iget-object v3, p0, Lcom/google/android/gms/common/api/Status;->j:Ljava/lang/String;
+    .line 10
+    .line 11
+    iget-object p0, p0, Lcom/google/android/gms/common/api/Status;->mpow:Ljava/lang/String;
 
-    filled-new-array {v0, v3, v1, v2}, [Ljava/lang/Object;
+    .line 12
+    .line 13
+    filled-new-array {v0, p0, v1, v2}, [Ljava/lang/Object;
 
-    move-result-object v0
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
 
-    invoke-static {v0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+    .line 17
+    invoke-static {p0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
 
-    move-result v0
+    .line 18
+    .line 19
+    .line 20
+    move-result p0
 
-    return v0
+    .line 21
+    return p0
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 3
+    .locals 4
 
-    new-instance v0, LZ2/a;
+    .line 1
+    new-instance v0, Lnt0;
 
-    const/16 v1, 0xd
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Lnt0;-><init>(Ljava/lang/Object;)V
 
-    invoke-direct {v0, v1, p0}, LZ2/a;-><init>(ILjava/lang/Object;)V
+    .line 4
+    .line 5
+    .line 6
+    iget-object v1, p0, Lcom/google/android/gms/common/api/Status;->mpow:Ljava/lang/String;
 
-    iget-object v1, p0, Lcom/google/android/gms/common/api/Status;->j:Ljava/lang/String;
-
+    .line 7
+    .line 8
     if-eqz v1, :cond_0
 
-    goto :goto_0
+    .line 9
+    .line 10
+    goto/16 :goto_0
 
+    .line 11
+    .line 12
     :cond_0
-    iget v1, p0, Lcom/google/android/gms/common/api/Status;->i:I
+    iget v1, p0, Lcom/google/android/gms/common/api/Status;->cjea:I
 
+    .line 13
+    .line 14
     packed-switch v1, :pswitch_data_0
 
+    .line 15
+    .line 16
+    .line 17
     :pswitch_0
+    invoke-static {v1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v2
+
+    .line 21
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v2
+
+    .line 25
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    add-int/lit8 v2, v2, 0x15
+
+    .line 28
+    .line 29
+    invoke-direct {v3, v2}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    .line 30
+    .line 31
+    .line 32
     const-string v2, "unknown status code: "
 
-    invoke-static {v1, v2}, LY2/d;->o(ILjava/lang/String;)Ljava/lang/String;
+    .line 33
+    .line 34
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 35
+    .line 36
+    .line 37
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 41
+    .line 42
+    .line 43
     move-result-object v1
 
+    .line 44
     goto :goto_0
 
+    .line 45
     :pswitch_1
     const-string v1, "RECONNECTION_TIMED_OUT"
 
+    .line 46
+    .line 47
     goto :goto_0
 
+    .line 48
     :pswitch_2
     const-string v1, "RECONNECTION_TIMED_OUT_DURING_UPDATE"
 
+    .line 49
+    .line 50
     goto :goto_0
 
+    .line 51
     :pswitch_3
     const-string v1, "CONNECTION_SUSPENDED_DURING_CALL"
 
+    .line 52
+    .line 53
     goto :goto_0
 
+    .line 54
     :pswitch_4
     const-string v1, "REMOTE_EXCEPTION"
 
+    .line 55
+    .line 56
     goto :goto_0
 
+    .line 57
     :pswitch_5
     const-string v1, "DEAD_CLIENT"
 
+    .line 58
+    .line 59
     goto :goto_0
 
+    .line 60
     :pswitch_6
     const-string v1, "API_NOT_CONNECTED"
 
+    .line 61
+    .line 62
     goto :goto_0
 
+    .line 63
     :pswitch_7
     const-string v1, "CANCELED"
 
+    .line 64
+    .line 65
     goto :goto_0
 
+    .line 66
     :pswitch_8
     const-string v1, "TIMEOUT"
 
+    .line 67
+    .line 68
     goto :goto_0
 
+    .line 69
     :pswitch_9
     const-string v1, "INTERRUPTED"
 
+    .line 70
+    .line 71
     goto :goto_0
 
+    .line 72
     :pswitch_a
     const-string v1, "ERROR"
 
+    .line 73
+    .line 74
     goto :goto_0
 
+    .line 75
     :pswitch_b
     const-string v1, "DEVELOPER_ERROR"
 
+    .line 76
+    .line 77
     goto :goto_0
 
+    .line 78
     :pswitch_c
     const-string v1, "INTERNAL_ERROR"
 
+    .line 79
+    .line 80
     goto :goto_0
 
+    .line 81
     :pswitch_d
     const-string v1, "NETWORK_ERROR"
 
+    .line 82
+    .line 83
     goto :goto_0
 
+    .line 84
     :pswitch_e
     const-string v1, "RESOLUTION_REQUIRED"
 
+    .line 85
+    .line 86
     goto :goto_0
 
+    .line 87
     :pswitch_f
     const-string v1, "INVALID_ACCOUNT"
 
+    .line 88
+    .line 89
     goto :goto_0
 
+    .line 90
     :pswitch_10
     const-string v1, "SIGN_IN_REQUIRED"
 
+    .line 91
+    .line 92
     goto :goto_0
 
+    .line 93
     :pswitch_11
     const-string v1, "SERVICE_DISABLED"
 
+    .line 94
+    .line 95
     goto :goto_0
 
+    .line 96
     :pswitch_12
     const-string v1, "SERVICE_VERSION_UPDATE_REQUIRED"
 
+    .line 97
+    .line 98
     goto :goto_0
 
+    .line 99
     :pswitch_13
     const-string v1, "SUCCESS"
 
+    .line 100
+    .line 101
     goto :goto_0
 
+    .line 102
     :pswitch_14
     const-string v1, "SUCCESS_CACHE"
 
+    .line 103
+    .line 104
     :goto_0
     const-string v2, "statusCode"
 
-    invoke-virtual {v0, v1, v2}, LZ2/a;->w(Ljava/lang/Object;Ljava/lang/String;)V
+    .line 105
+    .line 106
+    invoke-virtual {v0, v1, v2}, Lnt0;->cjea(Ljava/lang/Object;Ljava/lang/String;)V
 
+    .line 107
+    .line 108
+    .line 109
     const-string v1, "resolution"
 
-    iget-object v2, p0, Lcom/google/android/gms/common/api/Status;->k:Landroid/app/PendingIntent;
+    .line 110
+    .line 111
+    iget-object p0, p0, Lcom/google/android/gms/common/api/Status;->a:Landroid/app/PendingIntent;
 
-    invoke-virtual {v0, v2, v1}, LZ2/a;->w(Ljava/lang/Object;Ljava/lang/String;)V
+    .line 112
+    .line 113
+    invoke-virtual {v0, p0, v1}, Lnt0;->cjea(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v0}, LZ2/a;->toString()Ljava/lang/String;
+    .line 114
+    .line 115
+    .line 116
+    invoke-virtual {v0}, Lnt0;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    .line 117
+    .line 118
+    .line 119
+    move-result-object p0
 
-    return-object v0
+    .line 120
+    return-object p0
 
+    .line 121
     :pswitch_data_0
     .packed-switch -0x1
         :pswitch_14
@@ -321,39 +548,76 @@
 .method public final writeToParcel(Landroid/os/Parcel;I)V
     .locals 4
 
+    .line 1
     const/16 v0, 0x4f45
 
-    invoke-static {p1, v0}, Lj3/w;->x(Landroid/os/Parcel;I)I
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lel2;->l(Landroid/os/Parcel;I)I
 
+    .line 4
+    .line 5
+    .line 6
     move-result v0
 
+    .line 7
     const/4 v1, 0x1
 
+    .line 8
     const/4 v2, 0x4
 
-    invoke-static {p1, v1, v2}, Lj3/w;->z(Landroid/os/Parcel;II)V
+    .line 9
+    invoke-static {p1, v1, v2}, Lel2;->k(Landroid/os/Parcel;II)V
 
-    iget v1, p0, Lcom/google/android/gms/common/api/Status;->i:I
+    .line 10
+    .line 11
+    .line 12
+    iget v1, p0, Lcom/google/android/gms/common/api/Status;->cjea:I
 
+    .line 13
+    .line 14
     invoke-virtual {p1, v1}, Landroid/os/Parcel;->writeInt(I)V
 
+    .line 15
+    .line 16
+    .line 17
     const/4 v1, 0x2
 
-    iget-object v3, p0, Lcom/google/android/gms/common/api/Status;->j:Ljava/lang/String;
+    .line 18
+    iget-object v3, p0, Lcom/google/android/gms/common/api/Status;->mpow:Ljava/lang/String;
 
-    invoke-static {p1, v1, v3}, Lj3/w;->u(Landroid/os/Parcel;ILjava/lang/String;)V
+    .line 19
+    .line 20
+    invoke-static {p1, v1, v3}, Lel2;->f(Landroid/os/Parcel;ILjava/lang/String;)V
 
+    .line 21
+    .line 22
+    .line 23
     const/4 v1, 0x3
 
-    iget-object v3, p0, Lcom/google/android/gms/common/api/Status;->k:Landroid/app/PendingIntent;
+    .line 24
+    iget-object v3, p0, Lcom/google/android/gms/common/api/Status;->a:Landroid/app/PendingIntent;
 
-    invoke-static {p1, v1, v3, p2}, Lj3/w;->t(Landroid/os/Parcel;ILandroid/os/Parcelable;I)V
+    .line 25
+    .line 26
+    invoke-static {p1, v1, v3, p2}, Lel2;->e(Landroid/os/Parcel;ILandroid/os/Parcelable;I)V
 
-    iget-object v1, p0, Lcom/google/android/gms/common/api/Status;->l:Lh2/a;
+    .line 27
+    .line 28
+    .line 29
+    iget-object p0, p0, Lcom/google/android/gms/common/api/Status;->b:Ls20;
 
-    invoke-static {p1, v2, v1, p2}, Lj3/w;->t(Landroid/os/Parcel;ILandroid/os/Parcelable;I)V
+    .line 30
+    .line 31
+    invoke-static {p1, v2, p0, p2}, Lel2;->e(Landroid/os/Parcel;ILandroid/os/Parcelable;I)V
 
-    invoke-static {p1, v0}, Lj3/w;->y(Landroid/os/Parcel;I)V
+    .line 32
+    .line 33
+    .line 34
+    invoke-static {p1, v0}, Lel2;->o(Landroid/os/Parcel;I)V
 
+    .line 35
+    .line 36
+    .line 37
     return-void
 .end method

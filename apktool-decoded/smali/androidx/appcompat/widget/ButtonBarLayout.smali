@@ -1,427 +1,751 @@
 .class public Landroidx/appcompat/widget/ButtonBarLayout;
 .super Landroid/widget/LinearLayout;
-.source "SourceFile"
+.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
 
 
 # instance fields
-.field public i:Z
+.field public a:I
 
-.field public j:I
+.field public cjea:Z
+
+.field public mpow:Z
 
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 4
+    .locals 7
 
+    .line 1
     invoke-direct {p0, p1, p2}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
+    .line 2
+    .line 3
+    .line 4
     const/4 v0, -0x1
 
-    iput v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->j:I
+    .line 5
+    iput v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->a:I
 
-    sget-object v0, Lg/a;->h:[I
+    .line 6
+    .line 7
+    sget-object v0, Lxc2;->ButtonBarLayout:[I
 
+    .line 8
+    .line 9
     invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
-    move-result-object v1
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v5
 
-    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
+    .line 13
+    sget-object v3, Lxc2;->ButtonBarLayout:[I
 
-    const/16 v3, 0x1d
+    .line 14
+    .line 15
+    const/4 v6, 0x0
 
-    if-lt v2, v3, :cond_0
+    .line 16
+    move-object v1, p0
 
-    invoke-static {p0, p1, v0, p2, v1}, Ld0/f;->v(Landroidx/appcompat/widget/ButtonBarLayout;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;)V
+    .line 17
+    move-object v2, p1
 
-    :cond_0
+    .line 18
+    move-object v4, p2
+
+    .line 19
+    invoke-static/range {v1 .. v6}, Lxe3;->f(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
+
+    .line 20
+    .line 21
+    .line 22
+    sget p0, Lxc2;->ButtonBarLayout_allowStacking:I
+
+    .line 23
+    .line 24
     const/4 p1, 0x1
 
-    const/4 p2, 0x0
+    .line 25
+    invoke-virtual {v5, p0, p1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    invoke-virtual {v1, p2, p1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    .line 26
+    .line 27
+    .line 28
+    move-result p0
 
-    move-result p1
+    .line 29
+    iput-boolean p0, v1, Landroidx/appcompat/widget/ButtonBarLayout;->cjea:Z
 
-    iput-boolean p1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->i:Z
+    .line 30
+    .line 31
+    invoke-virtual {v5}, Landroid/content/res/TypedArray;->recycle()V
 
-    invoke-virtual {v1}, Landroid/content/res/TypedArray;->recycle()V
+    .line 32
+    .line 33
+    .line 34
+    invoke-virtual {v1}, Landroid/widget/LinearLayout;->getOrientation()I
 
+    .line 35
+    .line 36
+    .line 37
+    move-result p0
+
+    .line 38
+    if-ne p0, p1, :cond_0
+
+    .line 39
+    .line 40
+    iget-boolean p0, v1, Landroidx/appcompat/widget/ButtonBarLayout;->cjea:Z
+
+    .line 41
+    .line 42
+    invoke-direct {v1, p0}, Landroidx/appcompat/widget/ButtonBarLayout;->setStacked(Z)V
+
+    .line 43
+    .line 44
+    .line 45
+    :cond_0
     return-void
 .end method
 
 .method private setStacked(Z)V
     .locals 1
 
-    invoke-virtual {p0, p1}, Landroid/widget/LinearLayout;->setOrientation(I)V
+    .line 1
+    iget-boolean v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->mpow:Z
 
+    .line 2
+    .line 3
+    if-eq v0, p1, :cond_4
+
+    .line 4
+    .line 5
     if-eqz p1, :cond_0
 
-    const/4 v0, 0x5
+    .line 6
+    .line 7
+    iget-boolean v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->cjea:Z
 
+    .line 8
+    .line 9
+    if-eqz v0, :cond_4
+
+    .line 10
+    .line 11
+    :cond_0
+    iput-boolean p1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->mpow:Z
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, p1}, Landroid/widget/LinearLayout;->setOrientation(I)V
+
+    .line 14
+    .line 15
+    .line 16
+    if-eqz p1, :cond_1
+
+    .line 17
+    .line 18
+    const v0, 0x800005
+
+    .line 19
+    .line 20
+    .line 21
     goto :goto_0
 
-    :cond_0
+    .line 22
+    :cond_1
     const/16 v0, 0x50
 
+    .line 23
+    .line 24
     :goto_0
     invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->setGravity(I)V
 
-    const v0, 0x7f0800c6
+    .line 25
+    .line 26
+    .line 27
+    sget v0, Lpa2;->spacer:I
 
+    .line 28
+    .line 29
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
+    .line 30
+    .line 31
+    .line 32
     move-result-object v0
 
-    if-eqz v0, :cond_2
+    .line 33
+    if-eqz v0, :cond_3
 
-    if-eqz p1, :cond_1
+    .line 34
+    .line 35
+    if-eqz p1, :cond_2
 
+    .line 36
+    .line 37
     const/16 p1, 0x8
 
+    .line 38
+    .line 39
     goto :goto_1
 
-    :cond_1
+    .line 40
+    :cond_2
     const/4 p1, 0x4
 
+    .line 41
     :goto_1
     invoke-virtual {v0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    :cond_2
+    .line 42
+    .line 43
+    .line 44
+    :cond_3
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
+    .line 45
+    .line 46
+    .line 47
     move-result p1
 
+    .line 48
     add-int/lit8 p1, p1, -0x2
 
+    .line 49
+    .line 50
     :goto_2
-    if-ltz p1, :cond_3
+    if-ltz p1, :cond_4
 
+    .line 51
+    .line 52
     invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
+    .line 53
+    .line 54
+    .line 55
     move-result-object v0
 
+    .line 56
     invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->bringChildToFront(Landroid/view/View;)V
 
+    .line 57
+    .line 58
+    .line 59
     add-int/lit8 p1, p1, -0x1
 
+    .line 60
+    .line 61
     goto :goto_2
 
-    :cond_3
+    .line 62
+    :cond_4
     return-void
 .end method
 
 
 # virtual methods
-.method public getMinimumHeight()I
-    .locals 2
-
-    const/4 v0, 0x0
-
-    invoke-super {p0}, Landroid/view/View;->getMinimumHeight()I
-
-    move-result v1
-
-    invoke-static {v0, v1}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    return v0
-.end method
-
 .method public final onMeasure(II)V
-    .locals 5
+    .locals 6
 
+    .line 1
     invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
+    .line 2
+    .line 3
+    .line 4
     move-result v0
 
-    iget-boolean v1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->i:Z
+    .line 5
+    iget-boolean v1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->cjea:Z
 
-    const/4 v2, 0x1
+    .line 6
+    .line 7
+    const/4 v2, 0x0
 
-    const/4 v3, 0x0
-
+    .line 8
     if-eqz v1, :cond_1
 
-    iget v1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->j:I
+    .line 9
+    .line 10
+    iget v1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->a:I
 
+    .line 11
+    .line 12
     if-le v0, v1, :cond_0
 
-    invoke-virtual {p0}, Landroid/widget/LinearLayout;->getOrientation()I
+    .line 13
+    .line 14
+    iget-boolean v1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->mpow:Z
 
-    move-result v1
+    .line 15
+    .line 16
+    if-eqz v1, :cond_0
 
-    if-ne v1, v2, :cond_0
-
-    invoke-direct {p0, v3}, Landroidx/appcompat/widget/ButtonBarLayout;->setStacked(Z)V
-
-    :cond_0
-    iput v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->j:I
-
-    :cond_1
-    invoke-virtual {p0}, Landroid/widget/LinearLayout;->getOrientation()I
-
-    move-result v1
-
-    if-ne v1, v2, :cond_2
-
-    goto :goto_0
-
-    :cond_2
-    invoke-static {p1}, Landroid/view/View$MeasureSpec;->getMode(I)I
-
-    move-result v1
-
-    const/high16 v4, 0x40000000    # 2.0f
-
-    if-ne v1, v4, :cond_3
-
-    const/high16 v1, -0x80000000
-
-    invoke-static {v0, v1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result v0
-
-    move v1, v2
-
-    goto :goto_1
-
-    :cond_3
-    :goto_0
-    move v0, p1
-
-    move v1, v3
-
-    :goto_1
-    invoke-super {p0, v0, p2}, Landroid/widget/LinearLayout;->onMeasure(II)V
-
-    iget-boolean v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->i:Z
-
-    if-eqz v0, :cond_5
-
-    invoke-virtual {p0}, Landroid/widget/LinearLayout;->getOrientation()I
-
-    move-result v0
-
-    if-ne v0, v2, :cond_4
-
-    goto :goto_2
-
-    :cond_4
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidthAndState()I
-
-    move-result v0
-
-    const/high16 v4, -0x1000000
-
-    and-int/2addr v0, v4
-
-    const/high16 v4, 0x1000000
-
-    if-ne v0, v4, :cond_5
-
+    .line 17
+    .line 18
     invoke-direct {p0, v2}, Landroidx/appcompat/widget/ButtonBarLayout;->setStacked(Z)V
 
+    .line 19
+    .line 20
+    .line 21
+    :cond_0
+    iput v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->a:I
+
+    .line 22
+    .line 23
+    :cond_1
+    iget-boolean v1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->mpow:Z
+
+    .line 24
+    .line 25
+    const/4 v3, 0x1
+
+    .line 26
+    if-nez v1, :cond_2
+
+    .line 27
+    .line 28
+    invoke-static {p1}, Landroid/view/View$MeasureSpec;->getMode(I)I
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v1
+
+    .line 32
+    const/high16 v4, 0x40000000    # 2.0f
+
+    .line 33
+    .line 34
+    if-ne v1, v4, :cond_2
+
+    .line 35
+    .line 36
+    const/high16 v1, -0x80000000
+
+    .line 37
+    .line 38
+    invoke-static {v0, v1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v0
+
+    .line 42
+    move v1, v3
+
+    .line 43
+    goto :goto_0
+
+    .line 44
+    :cond_2
+    move v0, p1
+
+    .line 45
     move v1, v2
 
-    :cond_5
-    :goto_2
-    if-eqz v1, :cond_6
+    .line 46
+    :goto_0
+    invoke-super {p0, v0, p2}, Landroid/widget/LinearLayout;->onMeasure(II)V
 
+    .line 47
+    .line 48
+    .line 49
+    iget-boolean v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->cjea:Z
+
+    .line 50
+    .line 51
+    if-eqz v0, :cond_3
+
+    .line 52
+    .line 53
+    iget-boolean v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->mpow:Z
+
+    .line 54
+    .line 55
+    if-nez v0, :cond_3
+
+    .line 56
+    .line 57
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidthAndState()I
+
+    .line 58
+    .line 59
+    .line 60
+    move-result v0
+
+    .line 61
+    const/high16 v4, -0x1000000
+
+    .line 62
+    .line 63
+    and-int/2addr v0, v4
+
+    .line 64
+    const/high16 v4, 0x1000000
+
+    .line 65
+    .line 66
+    if-ne v0, v4, :cond_3
+
+    .line 67
+    .line 68
+    invoke-direct {p0, v3}, Landroidx/appcompat/widget/ButtonBarLayout;->setStacked(Z)V
+
+    .line 69
+    .line 70
+    .line 71
+    move v1, v3
+
+    .line 72
+    :cond_3
+    if-eqz v1, :cond_4
+
+    .line 73
+    .line 74
     invoke-super {p0, p1, p2}, Landroid/widget/LinearLayout;->onMeasure(II)V
 
+    .line 75
+    .line 76
+    .line 77
+    :cond_4
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 78
+    .line 79
+    .line 80
+    move-result v0
+
+    .line 81
+    move v1, v2
+
+    .line 82
+    :goto_1
+    const/4 v4, -0x1
+
+    .line 83
+    if-ge v1, v0, :cond_6
+
+    .line 84
+    .line 85
+    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 86
+    .line 87
+    .line 88
+    move-result-object v5
+
+    .line 89
+    invoke-virtual {v5}, Landroid/view/View;->getVisibility()I
+
+    .line 90
+    .line 91
+    .line 92
+    move-result v5
+
+    .line 93
+    if-nez v5, :cond_5
+
+    .line 94
+    .line 95
+    goto :goto_2
+
+    .line 96
+    :cond_5
+    add-int/lit8 v1, v1, 0x1
+
+    .line 97
+    .line 98
+    goto :goto_1
+
+    .line 99
     :cond_6
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+    move v1, v4
 
-    move-result p1
+    .line 100
+    :goto_2
+    if-ltz v1, :cond_b
 
-    move p2, v3
+    .line 101
+    .line 102
+    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    :goto_3
-    const/4 v0, -0x1
+    .line 103
+    .line 104
+    .line 105
+    move-result-object v0
 
-    if-ge p2, p1, :cond_8
+    .line 106
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    invoke-virtual {p0, p2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Landroid/view/View;->getVisibility()I
-
-    move-result v1
-
-    if-nez v1, :cond_7
-
-    goto :goto_4
-
-    :cond_7
-    add-int/lit8 p2, p2, 0x1
-
-    goto :goto_3
-
-    :cond_8
-    move p2, v0
-
-    :goto_4
-    if-ltz p2, :cond_e
-
-    invoke-virtual {p0, p2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/widget/LinearLayout$LayoutParams;
-
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
-
-    move-result v4
-
-    invoke-virtual {p1}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result p1
-
-    add-int/2addr p1, v4
-
-    iget v4, v1, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
-
-    add-int/2addr p1, v4
-
-    iget v1, v1, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
-
-    add-int/2addr p1, v1
-
-    invoke-virtual {p0}, Landroid/widget/LinearLayout;->getOrientation()I
-
-    move-result v1
-
-    if-ne v1, v2, :cond_9
-
-    move v3, v2
-
-    :cond_9
-    if-eqz v3, :cond_d
-
-    add-int/2addr p2, v2
-
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
-
-    move-result v1
-
-    :goto_5
-    if-ge p2, v1, :cond_b
-
-    invoke-virtual {p0, p2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
+    .line 107
+    .line 108
+    .line 109
     move-result-object v2
 
-    invoke-virtual {v2}, Landroid/view/View;->getVisibility()I
+    .line 110
+    check-cast v2, Landroid/widget/LinearLayout$LayoutParams;
 
+    .line 111
+    .line 112
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
+
+    .line 113
+    .line 114
+    .line 115
+    move-result v5
+
+    .line 116
+    invoke-virtual {v0}, Landroid/view/View;->getMeasuredHeight()I
+
+    .line 117
+    .line 118
+    .line 119
+    move-result v0
+
+    .line 120
+    add-int/2addr v0, v5
+
+    .line 121
+    iget v5, v2, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
+
+    .line 122
+    .line 123
+    add-int/2addr v0, v5
+
+    .line 124
+    iget v2, v2, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
+
+    .line 125
+    .line 126
+    add-int/2addr v0, v2
+
+    .line 127
+    iget-boolean v2, p0, Landroidx/appcompat/widget/ButtonBarLayout;->mpow:Z
+
+    .line 128
+    .line 129
+    if-eqz v2, :cond_a
+
+    .line 130
+    .line 131
+    add-int/2addr v1, v3
+
+    .line 132
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 133
+    .line 134
+    .line 135
     move-result v2
 
-    if-nez v2, :cond_a
+    .line 136
+    :goto_3
+    if-ge v1, v2, :cond_8
 
-    move v0, p2
+    .line 137
+    .line 138
+    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    goto :goto_6
+    .line 139
+    .line 140
+    .line 141
+    move-result-object v3
 
-    :cond_a
-    add-int/lit8 p2, p2, 0x1
+    .line 142
+    invoke-virtual {v3}, Landroid/view/View;->getVisibility()I
 
-    goto :goto_5
+    .line 143
+    .line 144
+    .line 145
+    move-result v3
 
-    :cond_b
-    :goto_6
-    if-ltz v0, :cond_c
+    .line 146
+    if-nez v3, :cond_7
 
-    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    .line 147
+    .line 148
+    move v4, v1
 
-    move-result-object p2
+    .line 149
+    goto :goto_4
 
-    invoke-virtual {p2}, Landroid/view/View;->getPaddingTop()I
+    .line 150
+    :cond_7
+    add-int/lit8 v1, v1, 0x1
 
-    move-result p2
+    .line 151
+    .line 152
+    goto :goto_3
 
+    .line 153
+    :cond_8
+    :goto_4
+    if-ltz v4, :cond_9
+
+    .line 154
+    .line 155
+    invoke-virtual {p0, v4}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 156
+    .line 157
+    .line 158
+    move-result-object v1
+
+    .line 159
+    invoke-virtual {v1}, Landroid/view/View;->getPaddingTop()I
+
+    .line 160
+    .line 161
+    .line 162
+    move-result v1
+
+    .line 163
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v0
+    .line 164
+    .line 165
+    .line 166
+    move-result-object v2
 
-    invoke-virtual {v0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+    .line 167
+    invoke-virtual {v2}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
-    move-result-object v0
+    .line 168
+    .line 169
+    .line 170
+    move-result-object v2
 
-    iget v0, v0, Landroid/util/DisplayMetrics;->density:F
+    .line 171
+    iget v2, v2, Landroid/util/DisplayMetrics;->density:F
 
-    const/high16 v1, 0x41800000    # 16.0f
+    .line 172
+    .line 173
+    const/high16 v3, 0x41800000    # 16.0f
 
-    mul-float/2addr v0, v1
+    .line 174
+    .line 175
+    mul-float/2addr v2, v3
 
-    float-to-int v0, v0
+    .line 176
+    float-to-int v2, v2
 
-    add-int/2addr p2, v0
+    .line 177
+    add-int/2addr v1, v2
 
-    add-int/2addr p2, p1
+    .line 178
+    add-int/2addr v1, v0
 
-    move v3, p2
+    .line 179
+    move v2, v1
 
-    goto :goto_7
+    .line 180
+    goto :goto_5
 
-    :cond_c
-    move v3, p1
+    .line 181
+    :cond_9
+    move v2, v0
 
-    goto :goto_7
+    .line 182
+    goto :goto_5
 
-    :cond_d
+    .line 183
+    :cond_a
     invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
 
-    move-result p2
+    .line 184
+    .line 185
+    .line 186
+    move-result v1
 
-    add-int v3, p2, p1
+    .line 187
+    add-int v2, v1, v0
 
-    :cond_e
-    :goto_7
-    sget-object p1, La1/A;->a:Ljava/lang/reflect/Field;
+    .line 188
+    .line 189
+    :cond_b
+    :goto_5
+    sget-object v0, Lxe3;->xwzp:Ljava/util/WeakHashMap;
 
-    invoke-virtual {p0}, Landroidx/appcompat/widget/ButtonBarLayout;->getMinimumHeight()I
+    .line 190
+    .line 191
+    invoke-virtual {p0}, Landroid/view/View;->getMinimumHeight()I
 
-    move-result p1
+    .line 192
+    .line 193
+    .line 194
+    move-result v0
 
-    if-eq p1, v3, :cond_f
+    .line 195
+    if-eq v0, v2, :cond_c
 
-    invoke-virtual {p0, v3}, Landroid/view/View;->setMinimumHeight(I)V
+    .line 196
+    .line 197
+    invoke-virtual {p0, v2}, Landroid/view/View;->setMinimumHeight(I)V
 
-    :cond_f
+    .line 198
+    .line 199
+    .line 200
+    if-nez p2, :cond_c
+
+    .line 201
+    .line 202
+    invoke-super {p0, p1, p2}, Landroid/widget/LinearLayout;->onMeasure(II)V
+
+    .line 203
+    .line 204
+    .line 205
+    :cond_c
     return-void
 .end method
 
 .method public setAllowStacking(Z)V
     .locals 1
 
-    iget-boolean v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->i:Z
+    .line 1
+    iget-boolean v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->cjea:Z
 
+    .line 2
+    .line 3
     if-eq v0, p1, :cond_1
 
-    iput-boolean p1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->i:Z
+    .line 4
+    .line 5
+    iput-boolean p1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->cjea:Z
 
+    .line 6
+    .line 7
     if-nez p1, :cond_0
 
-    invoke-virtual {p0}, Landroid/widget/LinearLayout;->getOrientation()I
+    .line 8
+    .line 9
+    iget-boolean p1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->mpow:Z
 
-    move-result p1
+    .line 10
+    .line 11
+    if-eqz p1, :cond_0
 
-    const/4 v0, 0x1
-
-    if-ne p1, v0, :cond_0
-
+    .line 12
+    .line 13
     const/4 p1, 0x0
 
+    .line 14
     invoke-direct {p0, p1}, Landroidx/appcompat/widget/ButtonBarLayout;->setStacked(Z)V
 
+    .line 15
+    .line 16
+    .line 17
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 
+    .line 18
+    .line 19
+    .line 20
     :cond_1
     return-void
 .end method

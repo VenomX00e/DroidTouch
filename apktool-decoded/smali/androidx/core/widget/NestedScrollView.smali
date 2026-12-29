@@ -1,371 +1,669 @@
 .class public Landroidx/core/widget/NestedScrollView;
 .super Landroid/widget/FrameLayout;
-.source "SourceFile"
+.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
 
 # interfaces
-.implements La1/i;
+.implements Lvu1;
+.implements Lsu1;
 
 
 # static fields
-.field public static final J:F
+.field public static final A:F
 
-.field public static final K:Le1/g;
+.field public static final B:Lxe0;
 
-.field public static final L:[I
+.field public static final C:[I
 
 
 # instance fields
-.field public final A:[I
+.field public final a:Landroid/graphics/Rect;
 
-.field public final B:[I
+.field public final b:Landroid/widget/OverScroller;
 
-.field public C:I
+.field public final c:Landroid/widget/EdgeEffect;
 
-.field public D:I
+.field public final cjea:F
 
-.field public E:Le1/j;
+.field public final d:Landroid/widget/EdgeEffect;
 
-.field public final F:LO1/j;
+.field public e:Lfn2;
 
-.field public final G:La1/g;
+.field public f:I
 
-.field public H:F
+.field public g:Z
 
-.field public final I:La1/c;
+.field public h:Z
 
-.field public final i:F
+.field public i:Landroid/view/View;
 
-.field public j:J
+.field public j:Z
 
-.field public final k:Landroid/graphics/Rect;
+.field public k:Landroid/view/VelocityTracker;
 
-.field public final l:Landroid/widget/OverScroller;
+.field public l:Z
 
-.field public final m:Landroid/widget/EdgeEffect;
+.field public m:Z
 
-.field public final n:Landroid/widget/EdgeEffect;
+.field public mpow:J
 
-.field public o:I
+.field public final n:I
 
-.field public p:Z
+.field public final o:I
 
-.field public q:Z
+.field public final p:I
 
-.field public r:Landroid/view/View;
+.field public q:I
 
-.field public s:Z
+.field public final r:[I
 
-.field public t:Landroid/view/VelocityTracker;
+.field public final s:[I
 
-.field public u:Z
+.field public t:I
 
-.field public v:Z
+.field public u:I
 
-.field public final w:I
+.field public v:Lru1;
 
-.field public final x:I
+.field public final w:Lwu1;
 
-.field public final y:I
+.field public final x:Ltu1;
 
-.field public z:I
+.field public y:F
+
+.field public final z:Ltb0;
 
 
 # direct methods
 .method static constructor <clinit>()V
     .locals 4
 
+    .line 1
     const-wide v0, 0x3fe8f5c28f5c28f6L    # 0.78
 
+    .line 2
+    .line 3
+    .line 4
+    .line 5
+    .line 6
     invoke-static {v0, v1}, Ljava/lang/Math;->log(D)D
 
+    .line 7
+    .line 8
+    .line 9
     move-result-wide v0
 
+    .line 10
     const-wide v2, 0x3feccccccccccccdL    # 0.9
 
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
     invoke-static {v2, v3}, Ljava/lang/Math;->log(D)D
 
+    .line 16
+    .line 17
+    .line 18
     move-result-wide v2
 
+    .line 19
     div-double/2addr v0, v2
 
+    .line 20
     double-to-float v0, v0
 
-    sput v0, Landroidx/core/widget/NestedScrollView;->J:F
+    .line 21
+    sput v0, Landroidx/core/widget/NestedScrollView;->A:F
 
-    new-instance v0, Le1/g;
+    .line 22
+    .line 23
+    new-instance v0, Lxe0;
 
-    invoke-direct {v0}, La1/b;-><init>()V
+    .line 24
+    .line 25
+    const/4 v1, 0x4
 
-    sput-object v0, Landroidx/core/widget/NestedScrollView;->K:Le1/g;
+    .line 26
+    invoke-direct {v0, v1}, Lxe0;-><init>(I)V
 
+    .line 27
+    .line 28
+    .line 29
+    sput-object v0, Landroidx/core/widget/NestedScrollView;->B:Lxe0;
+
+    .line 30
+    .line 31
     const v0, 0x101017a
 
+    .line 32
+    .line 33
+    .line 34
     filled-new-array {v0}, [I
 
+    .line 35
+    .line 36
+    .line 37
     move-result-object v0
 
-    sput-object v0, Landroidx/core/widget/NestedScrollView;->L:[I
+    .line 38
+    sput-object v0, Landroidx/core/widget/NestedScrollView;->C:[I
 
+    .line 39
+    .line 40
     return-void
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 6
 
-    const v0, 0x7f0300e9
+    .line 1
+    sget v0, Lz82;->nestedScrollViewStyle:I
 
+    .line 2
+    .line 3
     invoke-direct {p0, p1, p2, v0}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
+    .line 4
+    .line 5
+    .line 6
     new-instance v1, Landroid/graphics/Rect;
 
+    .line 7
+    .line 8
     invoke-direct {v1}, Landroid/graphics/Rect;-><init>()V
 
-    iput-object v1, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/graphics/Rect;
+    .line 9
+    .line 10
+    .line 11
+    iput-object v1, p0, Landroidx/core/widget/NestedScrollView;->a:Landroid/graphics/Rect;
 
+    .line 12
+    .line 13
     const/4 v1, 0x1
 
-    iput-boolean v1, p0, Landroidx/core/widget/NestedScrollView;->p:Z
+    .line 14
+    iput-boolean v1, p0, Landroidx/core/widget/NestedScrollView;->g:Z
 
+    .line 15
+    .line 16
     const/4 v2, 0x0
 
-    iput-boolean v2, p0, Landroidx/core/widget/NestedScrollView;->q:Z
+    .line 17
+    iput-boolean v2, p0, Landroidx/core/widget/NestedScrollView;->h:Z
 
+    .line 18
+    .line 19
     const/4 v3, 0x0
 
-    iput-object v3, p0, Landroidx/core/widget/NestedScrollView;->r:Landroid/view/View;
+    .line 20
+    iput-object v3, p0, Landroidx/core/widget/NestedScrollView;->i:Landroid/view/View;
 
-    iput-boolean v2, p0, Landroidx/core/widget/NestedScrollView;->s:Z
+    .line 21
+    .line 22
+    iput-boolean v2, p0, Landroidx/core/widget/NestedScrollView;->j:Z
 
-    iput-boolean v1, p0, Landroidx/core/widget/NestedScrollView;->v:Z
+    .line 23
+    .line 24
+    iput-boolean v1, p0, Landroidx/core/widget/NestedScrollView;->m:Z
 
+    .line 25
+    .line 26
     const/4 v3, -0x1
 
-    iput v3, p0, Landroidx/core/widget/NestedScrollView;->z:I
+    .line 27
+    iput v3, p0, Landroidx/core/widget/NestedScrollView;->q:I
 
+    .line 28
+    .line 29
     const/4 v3, 0x2
 
+    .line 30
     new-array v4, v3, [I
 
-    iput-object v4, p0, Landroidx/core/widget/NestedScrollView;->A:[I
+    .line 31
+    .line 32
+    iput-object v4, p0, Landroidx/core/widget/NestedScrollView;->r:[I
 
+    .line 33
+    .line 34
     new-array v3, v3, [I
 
-    iput-object v3, p0, Landroidx/core/widget/NestedScrollView;->B:[I
+    .line 35
+    .line 36
+    iput-object v3, p0, Landroidx/core/widget/NestedScrollView;->s:[I
 
-    new-instance v3, LY2/k;
+    .line 37
+    .line 38
+    new-instance v3, Lef1;
 
-    const/16 v4, 0x12
+    .line 39
+    .line 40
+    const/4 v4, 0x7
 
-    invoke-direct {v3, v4, p0}, LY2/k;-><init>(ILjava/lang/Object;)V
+    .line 41
+    invoke-direct {v3, v4, p0}, Lef1;-><init>(ILjava/lang/Object;)V
 
-    new-instance v4, La1/c;
+    .line 42
+    .line 43
+    .line 44
+    new-instance v4, Ltb0;
 
+    .line 45
+    .line 46
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
+    .line 47
+    .line 48
+    .line 49
     move-result-object v5
 
-    invoke-direct {v4, v5, v3}, La1/c;-><init>(Landroid/content/Context;LY2/k;)V
+    .line 50
+    invoke-direct {v4, v5, v3}, Ltb0;-><init>(Landroid/content/Context;Lub0;)V
 
-    iput-object v4, p0, Landroidx/core/widget/NestedScrollView;->I:La1/c;
+    .line 51
+    .line 52
+    .line 53
+    iput-object v4, p0, Landroidx/core/widget/NestedScrollView;->z:Ltb0;
 
+    .line 54
+    .line 55
     sget v3, Landroid/os/Build$VERSION;->SDK_INT:I
 
+    .line 56
+    .line 57
     const/16 v4, 0x1f
 
+    .line 58
+    .line 59
     if-lt v3, v4, :cond_0
 
-    invoke-static {p1, p2}, Le1/d;->a(Landroid/content/Context;Landroid/util/AttributeSet;)Landroid/widget/EdgeEffect;
+    .line 60
+    .line 61
+    invoke-static {p1, p2}, Leg0;->xwzp(Landroid/content/Context;Landroid/util/AttributeSet;)Landroid/widget/EdgeEffect;
 
+    .line 62
+    .line 63
+    .line 64
     move-result-object v5
 
+    .line 65
     goto :goto_0
 
+    .line 66
     :cond_0
     new-instance v5, Landroid/widget/EdgeEffect;
 
+    .line 67
+    .line 68
     invoke-direct {v5, p1}, Landroid/widget/EdgeEffect;-><init>(Landroid/content/Context;)V
 
+    .line 69
+    .line 70
+    .line 71
     :goto_0
-    iput-object v5, p0, Landroidx/core/widget/NestedScrollView;->m:Landroid/widget/EdgeEffect;
+    iput-object v5, p0, Landroidx/core/widget/NestedScrollView;->c:Landroid/widget/EdgeEffect;
 
+    .line 72
+    .line 73
     if-lt v3, v4, :cond_1
 
-    invoke-static {p1, p2}, Le1/d;->a(Landroid/content/Context;Landroid/util/AttributeSet;)Landroid/widget/EdgeEffect;
+    .line 74
+    .line 75
+    invoke-static {p1, p2}, Leg0;->xwzp(Landroid/content/Context;Landroid/util/AttributeSet;)Landroid/widget/EdgeEffect;
 
+    .line 76
+    .line 77
+    .line 78
     move-result-object v3
 
+    .line 79
     goto :goto_1
 
+    .line 80
     :cond_1
     new-instance v3, Landroid/widget/EdgeEffect;
 
+    .line 81
+    .line 82
     invoke-direct {v3, p1}, Landroid/widget/EdgeEffect;-><init>(Landroid/content/Context;)V
 
+    .line 83
+    .line 84
+    .line 85
     :goto_1
-    iput-object v3, p0, Landroidx/core/widget/NestedScrollView;->n:Landroid/widget/EdgeEffect;
+    iput-object v3, p0, Landroidx/core/widget/NestedScrollView;->d:Landroid/widget/EdgeEffect;
 
+    .line 86
+    .line 87
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
+    .line 88
+    .line 89
+    .line 90
     move-result-object v3
 
+    .line 91
     invoke-virtual {v3}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
+    .line 92
+    .line 93
+    .line 94
     move-result-object v3
 
+    .line 95
     iget v3, v3, Landroid/util/DisplayMetrics;->density:F
 
+    .line 96
+    .line 97
     const/high16 v4, 0x43200000    # 160.0f
 
+    .line 98
+    .line 99
     mul-float/2addr v3, v4
 
+    .line 100
     const v4, 0x43c10b3d
 
+    .line 101
+    .line 102
+    .line 103
     mul-float/2addr v3, v4
 
+    .line 104
     const v4, 0x3f570a3d    # 0.84f
 
+    .line 105
+    .line 106
+    .line 107
     mul-float/2addr v3, v4
 
-    iput v3, p0, Landroidx/core/widget/NestedScrollView;->i:F
+    .line 108
+    iput v3, p0, Landroidx/core/widget/NestedScrollView;->cjea:F
 
+    .line 109
+    .line 110
     new-instance v3, Landroid/widget/OverScroller;
 
+    .line 111
+    .line 112
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
+    .line 113
+    .line 114
+    .line 115
     move-result-object v4
 
+    .line 116
     invoke-direct {v3, v4}, Landroid/widget/OverScroller;-><init>(Landroid/content/Context;)V
 
-    iput-object v3, p0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
+    .line 117
+    .line 118
+    .line 119
+    iput-object v3, p0, Landroidx/core/widget/NestedScrollView;->b:Landroid/widget/OverScroller;
 
+    .line 120
+    .line 121
     invoke-virtual {p0, v1}, Landroid/view/View;->setFocusable(Z)V
 
+    .line 122
+    .line 123
+    .line 124
     const/high16 v3, 0x40000
 
+    .line 125
+    .line 126
     invoke-virtual {p0, v3}, Landroid/view/ViewGroup;->setDescendantFocusability(I)V
 
+    .line 127
+    .line 128
+    .line 129
     invoke-virtual {p0, v2}, Landroid/view/View;->setWillNotDraw(Z)V
 
+    .line 130
+    .line 131
+    .line 132
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
+    .line 133
+    .line 134
+    .line 135
     move-result-object v3
 
+    .line 136
     invoke-static {v3}, Landroid/view/ViewConfiguration;->get(Landroid/content/Context;)Landroid/view/ViewConfiguration;
 
+    .line 137
+    .line 138
+    .line 139
     move-result-object v3
 
+    .line 140
     invoke-virtual {v3}, Landroid/view/ViewConfiguration;->getScaledTouchSlop()I
 
+    .line 141
+    .line 142
+    .line 143
     move-result v4
 
-    iput v4, p0, Landroidx/core/widget/NestedScrollView;->w:I
+    .line 144
+    iput v4, p0, Landroidx/core/widget/NestedScrollView;->n:I
 
+    .line 145
+    .line 146
     invoke-virtual {v3}, Landroid/view/ViewConfiguration;->getScaledMinimumFlingVelocity()I
 
+    .line 147
+    .line 148
+    .line 149
     move-result v4
 
-    iput v4, p0, Landroidx/core/widget/NestedScrollView;->x:I
+    .line 150
+    iput v4, p0, Landroidx/core/widget/NestedScrollView;->o:I
 
+    .line 151
+    .line 152
     invoke-virtual {v3}, Landroid/view/ViewConfiguration;->getScaledMaximumFlingVelocity()I
 
+    .line 153
+    .line 154
+    .line 155
     move-result v3
 
-    iput v3, p0, Landroidx/core/widget/NestedScrollView;->y:I
+    .line 156
+    iput v3, p0, Landroidx/core/widget/NestedScrollView;->p:I
 
-    sget-object v3, Landroidx/core/widget/NestedScrollView;->L:[I
+    .line 157
+    .line 158
+    sget-object v3, Landroidx/core/widget/NestedScrollView;->C:[I
 
+    .line 159
+    .line 160
     invoke-virtual {p1, p2, v3, v0, v2}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
+    .line 161
+    .line 162
+    .line 163
     move-result-object p1
 
+    .line 164
     invoke-virtual {p1, v2, v2}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
+    .line 165
+    .line 166
+    .line 167
     move-result p2
 
+    .line 168
     invoke-virtual {p0, p2}, Landroidx/core/widget/NestedScrollView;->setFillViewport(Z)V
 
+    .line 169
+    .line 170
+    .line 171
     invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
 
-    new-instance p1, LO1/j;
+    .line 172
+    .line 173
+    .line 174
+    new-instance p1, Lwu1;
 
-    invoke-direct {p1}, LO1/j;-><init>()V
+    .line 175
+    .line 176
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/core/widget/NestedScrollView;->F:LO1/j;
+    .line 177
+    .line 178
+    .line 179
+    iput-object p1, p0, Landroidx/core/widget/NestedScrollView;->w:Lwu1;
 
-    new-instance p1, La1/g;
+    .line 180
+    .line 181
+    new-instance p1, Ltu1;
 
-    invoke-direct {p1, p0}, La1/g;-><init>(Landroid/view/ViewGroup;)V
+    .line 182
+    .line 183
+    invoke-direct {p1, p0}, Ltu1;-><init>(Landroid/view/View;)V
 
-    iput-object p1, p0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
+    .line 184
+    .line 185
+    .line 186
+    iput-object p1, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
 
+    .line 187
+    .line 188
     invoke-virtual {p0, v1}, Landroidx/core/widget/NestedScrollView;->setNestedScrollingEnabled(Z)V
 
-    sget-object p1, Landroidx/core/widget/NestedScrollView;->K:Le1/g;
+    .line 189
+    .line 190
+    .line 191
+    sget-object p1, Landroidx/core/widget/NestedScrollView;->B:Lxe0;
 
-    invoke-static {p0, p1}, La1/A;->a(Landroid/view/ViewGroup;La1/b;)V
+    .line 192
+    .line 193
+    invoke-static {p0, p1}, Lxe3;->g(Landroid/view/View;Lj0;)V
 
+    .line 194
+    .line 195
+    .line 196
     return-void
 .end method
 
-.method public static k(Landroid/view/View;Landroidx/core/widget/NestedScrollView;)Z
+.method public static e(Landroid/view/View;Landroidx/core/widget/NestedScrollView;)Z
     .locals 1
 
+    .line 1
     if-ne p0, p1, :cond_0
 
+    .line 2
+    .line 3
     goto :goto_0
 
+    .line 4
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
+    .line 5
+    .line 6
+    .line 7
     move-result-object p0
 
+    .line 8
     instance-of v0, p0, Landroid/view/ViewGroup;
 
+    .line 9
+    .line 10
     if-eqz v0, :cond_1
 
+    .line 11
+    .line 12
     check-cast p0, Landroid/view/View;
 
-    invoke-static {p0, p1}, Landroidx/core/widget/NestedScrollView;->k(Landroid/view/View;Landroidx/core/widget/NestedScrollView;)Z
+    .line 13
+    .line 14
+    invoke-static {p0, p1}, Landroidx/core/widget/NestedScrollView;->e(Landroid/view/View;Landroidx/core/widget/NestedScrollView;)Z
 
+    .line 15
+    .line 16
+    .line 17
     move-result p0
 
+    .line 18
     if-eqz p0, :cond_1
 
+    .line 19
+    .line 20
     :goto_0
     const/4 p0, 0x1
 
+    .line 21
     return p0
 
+    .line 22
     :cond_1
     const/4 p0, 0x0
 
+    .line 23
     return p0
+.end method
+
+.method private getScrollFeedbackProvider()Lfn2;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->e:Lfn2;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    new-instance v0, Lfn2;
+
+    .line 6
+    .line 7
+    invoke-direct {v0, p0}, Lfn2;-><init>(Landroidx/core/widget/NestedScrollView;)V
+
+    .line 8
+    .line 9
+    .line 10
+    iput-object v0, p0, Landroidx/core/widget/NestedScrollView;->e:Lfn2;
+
+    .line 11
+    .line 12
+    :cond_0
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->e:Lfn2;
+
+    .line 13
+    .line 14
+    return-object p0
 .end method
 
 
 # virtual methods
-.method public final a(Landroid/view/View;Landroid/view/View;II)V
+.method public final a(Landroid/view/View;Landroid/view/View;II)Z
     .locals 0
 
-    const/4 p1, 0x1
+    .line 1
+    and-int/lit8 p0, p3, 0x2
 
-    iget-object p2, p0, Landroidx/core/widget/NestedScrollView;->F:LO1/j;
+    .line 2
+    .line 3
+    if-eqz p0, :cond_0
 
-    if-ne p4, p1, :cond_0
+    .line 4
+    .line 5
+    const/4 p0, 0x1
 
-    iput p3, p2, LO1/j;->c:I
+    .line 6
+    return p0
 
-    goto :goto_0
-
+    .line 7
     :cond_0
-    iput p3, p2, LO1/j;->b:I
+    const/4 p0, 0x0
 
-    :goto_0
-    const/4 p1, 0x2
-
-    invoke-virtual {p0, p1, p4}, Landroidx/core/widget/NestedScrollView;->u(II)V
-
-    return-void
+    .line 8
+    return p0
 .end method
 
 .method public final addView(Landroid/view/View;)V
@@ -374,3820 +672,6631 @@
     .line 1
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
+    .line 2
+    .line 3
+    .line 4
     move-result v0
 
+    .line 5
     if-gtz v0, :cond_0
 
-    .line 2
+    .line 6
+    .line 7
     invoke-super {p0, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
+    .line 8
+    .line 9
+    .line 10
     return-void
 
-    .line 3
+    .line 11
     :cond_0
-    new-instance p1, Ljava/lang/IllegalStateException;
+    const-string p0, "ScrollView can host only one direct child"
 
-    const-string v0, "ScrollView can host only one direct child"
+    .line 12
+    .line 13
+    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
 
-    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p1
+    .line 14
+    .line 15
+    .line 16
+    return-void
 .end method
 
 .method public final addView(Landroid/view/View;I)V
     .locals 1
 
-    .line 4
+    .line 17
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result v0
 
     if-gtz v0, :cond_0
 
-    .line 5
+    .line 18
     invoke-super {p0, p1, p2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;I)V
 
     return-void
 
-    .line 6
+    .line 19
     :cond_0
-    new-instance p1, Ljava/lang/IllegalStateException;
+    const-string p0, "ScrollView can host only one direct child"
 
-    const-string p2, "ScrollView can host only one direct child"
+    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
 
-    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p1
+    return-void
 .end method
 
 .method public final addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
     .locals 1
 
-    .line 10
+    .line 23
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result v0
 
     if-gtz v0, :cond_0
 
-    .line 11
+    .line 24
     invoke-super {p0, p1, p2, p3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
 
     return-void
 
-    .line 12
+    .line 25
     :cond_0
-    new-instance p1, Ljava/lang/IllegalStateException;
+    const-string p0, "ScrollView can host only one direct child"
 
-    const-string p2, "ScrollView can host only one direct child"
+    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
 
-    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p1
+    return-void
 .end method
 
 .method public final addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
     .locals 1
 
-    .line 7
+    .line 20
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result v0
 
     if-gtz v0, :cond_0
 
-    .line 8
+    .line 21
     invoke-super {p0, p1, p2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     return-void
 
-    .line 9
+    .line 22
     :cond_0
-    new-instance p1, Ljava/lang/IllegalStateException;
+    const-string p0, "ScrollView can host only one direct child"
 
-    const-string p2, "ScrollView can host only one direct child"
-
-    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p1
-.end method
-
-.method public final b(Landroid/view/ViewGroup;IIIII)V
-    .locals 0
-
-    const/4 p1, 0x0
-
-    invoke-virtual {p0, p5, p6, p1}, Landroidx/core/widget/NestedScrollView;->m(II[I)V
+    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
 
     return-void
 .end method
 
-.method public final c(Landroid/view/View;I)V
-    .locals 2
+.method public final b(Landroid/view/KeyEvent;)Z
+    .locals 5
 
-    const/4 p1, 0x1
+    .line 1
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->a:Landroid/graphics/Rect;
 
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->F:LO1/j;
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/graphics/Rect;->setEmpty()V
 
-    const/4 v1, 0x0
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
-    if-ne p2, p1, :cond_0
+    .line 7
+    .line 8
+    .line 9
+    move-result v0
 
-    iput v1, v0, LO1/j;->c:I
+    .line 10
+    const/16 v1, 0x82
 
+    .line 11
+    .line 12
+    const/4 v2, 0x0
+
+    .line 13
+    if-lez v0, :cond_a
+
+    .line 14
+    .line 15
+    invoke-virtual {p0, v2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v0
+
+    .line 19
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v3
+
+    .line 23
+    check-cast v3, Landroid/widget/FrameLayout$LayoutParams;
+
+    .line 24
+    .line 25
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v0
+
+    .line 29
+    iget v4, v3, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+
+    .line 30
+    .line 31
+    add-int/2addr v0, v4
+
+    .line 32
+    iget v3, v3, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
+
+    .line 33
+    .line 34
+    add-int/2addr v0, v3
+
+    .line 35
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v3
+
+    .line 39
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
+
+    .line 40
+    .line 41
+    .line 42
+    move-result v4
+
+    .line 43
+    sub-int/2addr v3, v4
+
+    .line 44
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
+
+    .line 45
+    .line 46
+    .line 47
+    move-result v4
+
+    .line 48
+    sub-int/2addr v3, v4
+
+    .line 49
+    if-le v0, v3, :cond_a
+
+    .line 50
+    .line 51
+    invoke-virtual {p1}, Landroid/view/KeyEvent;->getAction()I
+
+    .line 52
+    .line 53
+    .line 54
+    move-result v0
+
+    .line 55
+    if-nez v0, :cond_c
+
+    .line 56
+    .line 57
+    invoke-virtual {p1}, Landroid/view/KeyEvent;->getKeyCode()I
+
+    .line 58
+    .line 59
+    .line 60
+    move-result v0
+
+    .line 61
+    const/16 v3, 0x13
+
+    .line 62
+    .line 63
+    const/16 v4, 0x21
+
+    .line 64
+    .line 65
+    if-eq v0, v3, :cond_8
+
+    .line 66
+    .line 67
+    const/16 v3, 0x14
+
+    .line 68
+    .line 69
+    if-eq v0, v3, :cond_6
+
+    .line 70
+    .line 71
+    const/16 v3, 0x3e
+
+    .line 72
+    .line 73
+    if-eq v0, v3, :cond_4
+
+    .line 74
+    .line 75
+    const/16 p1, 0x5c
+
+    .line 76
+    .line 77
+    if-eq v0, p1, :cond_3
+
+    .line 78
+    .line 79
+    const/16 p1, 0x5d
+
+    .line 80
+    .line 81
+    if-eq v0, p1, :cond_2
+
+    .line 82
+    .line 83
+    const/16 p1, 0x7a
+
+    .line 84
+    .line 85
+    if-eq v0, p1, :cond_1
+
+    .line 86
+    .line 87
+    const/16 p1, 0x7b
+
+    .line 88
+    .line 89
+    if-eq v0, p1, :cond_0
+
+    .line 90
+    .line 91
     goto :goto_0
 
+    .line 92
     :cond_0
-    iput v1, v0, LO1/j;->b:I
+    invoke-virtual {p0, v1}, Landroidx/core/widget/NestedScrollView;->j(I)V
 
+    .line 93
+    .line 94
+    .line 95
+    return v2
+
+    .line 96
+    :cond_1
+    invoke-virtual {p0, v4}, Landroidx/core/widget/NestedScrollView;->j(I)V
+
+    .line 97
+    .line 98
+    .line 99
+    return v2
+
+    .line 100
+    :cond_2
+    invoke-virtual {p0, v1}, Landroidx/core/widget/NestedScrollView;->d(I)Z
+
+    .line 101
+    .line 102
+    .line 103
+    move-result p0
+
+    .line 104
+    return p0
+
+    .line 105
+    :cond_3
+    invoke-virtual {p0, v4}, Landroidx/core/widget/NestedScrollView;->d(I)Z
+
+    .line 106
+    .line 107
+    .line 108
+    move-result p0
+
+    .line 109
+    return p0
+
+    .line 110
+    :cond_4
+    invoke-virtual {p1}, Landroid/view/KeyEvent;->isShiftPressed()Z
+
+    .line 111
+    .line 112
+    .line 113
+    move-result p1
+
+    .line 114
+    if-eqz p1, :cond_5
+
+    .line 115
+    .line 116
+    move v1, v4
+
+    .line 117
+    :cond_5
+    invoke-virtual {p0, v1}, Landroidx/core/widget/NestedScrollView;->j(I)V
+
+    .line 118
+    .line 119
+    .line 120
+    return v2
+
+    .line 121
+    :cond_6
+    invoke-virtual {p1}, Landroid/view/KeyEvent;->isAltPressed()Z
+
+    .line 122
+    .line 123
+    .line 124
+    move-result p1
+
+    .line 125
+    if-eqz p1, :cond_7
+
+    .line 126
+    .line 127
+    invoke-virtual {p0, v1}, Landroidx/core/widget/NestedScrollView;->d(I)Z
+
+    .line 128
+    .line 129
+    .line 130
+    move-result p0
+
+    .line 131
+    return p0
+
+    .line 132
+    :cond_7
+    invoke-virtual {p0, v1}, Landroidx/core/widget/NestedScrollView;->tfhs(I)Z
+
+    .line 133
+    .line 134
+    .line 135
+    move-result p0
+
+    .line 136
+    return p0
+
+    .line 137
+    :cond_8
+    invoke-virtual {p1}, Landroid/view/KeyEvent;->isAltPressed()Z
+
+    .line 138
+    .line 139
+    .line 140
+    move-result p1
+
+    .line 141
+    if-eqz p1, :cond_9
+
+    .line 142
+    .line 143
+    invoke-virtual {p0, v4}, Landroidx/core/widget/NestedScrollView;->d(I)Z
+
+    .line 144
+    .line 145
+    .line 146
+    move-result p0
+
+    .line 147
+    return p0
+
+    .line 148
+    :cond_9
+    invoke-virtual {p0, v4}, Landroidx/core/widget/NestedScrollView;->tfhs(I)Z
+
+    .line 149
+    .line 150
+    .line 151
+    move-result p0
+
+    .line 152
+    return p0
+
+    .line 153
+    :cond_a
+    invoke-virtual {p0}, Landroid/view/View;->isFocused()Z
+
+    .line 154
+    .line 155
+    .line 156
+    move-result v0
+
+    .line 157
+    if-eqz v0, :cond_c
+
+    .line 158
+    .line 159
+    invoke-virtual {p1}, Landroid/view/KeyEvent;->getKeyCode()I
+
+    .line 160
+    .line 161
+    .line 162
+    move-result p1
+
+    .line 163
+    const/4 v0, 0x4
+
+    .line 164
+    if-eq p1, v0, :cond_c
+
+    .line 165
+    .line 166
+    invoke-virtual {p0}, Landroid/view/View;->findFocus()Landroid/view/View;
+
+    .line 167
+    .line 168
+    .line 169
+    move-result-object p1
+
+    .line 170
+    if-ne p1, p0, :cond_b
+
+    .line 171
+    .line 172
+    const/4 p1, 0x0
+
+    .line 173
+    :cond_b
+    invoke-static {}, Landroid/view/FocusFinder;->getInstance()Landroid/view/FocusFinder;
+
+    .line 174
+    .line 175
+    .line 176
+    move-result-object v0
+
+    .line 177
+    invoke-virtual {v0, p0, p1, v1}, Landroid/view/FocusFinder;->findNextFocus(Landroid/view/ViewGroup;Landroid/view/View;I)Landroid/view/View;
+
+    .line 178
+    .line 179
+    .line 180
+    move-result-object p1
+
+    .line 181
+    if-eqz p1, :cond_c
+
+    .line 182
+    .line 183
+    if-eq p1, p0, :cond_c
+
+    .line 184
+    .line 185
+    invoke-virtual {p1, v1}, Landroid/view/View;->requestFocus(I)Z
+
+    .line 186
+    .line 187
+    .line 188
+    move-result p0
+
+    .line 189
+    if-eqz p0, :cond_c
+
+    .line 190
+    .line 191
+    const/4 p0, 0x1
+
+    .line 192
+    return p0
+
+    .line 193
+    :cond_c
     :goto_0
-    invoke-virtual {p0, p2}, Landroidx/core/widget/NestedScrollView;->w(I)V
+    return v2
+.end method
 
+.method public final bgdu(Landroid/graphics/Rect;)I
+    .locals 10
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    if-nez v0, :cond_0
+
+    .line 7
+    .line 8
+    return v1
+
+    .line 9
+    :cond_0
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v2
+
+    .line 17
+    add-int v3, v2, v0
+
+    .line 18
+    .line 19
+    invoke-virtual {p0}, Landroid/view/View;->getVerticalFadingEdgeLength()I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v4
+
+    .line 23
+    iget v5, p1, Landroid/graphics/Rect;->top:I
+
+    .line 24
+    .line 25
+    if-lez v5, :cond_1
+
+    .line 26
+    .line 27
+    add-int/2addr v2, v4
+
+    .line 28
+    :cond_1
+    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v5
+
+    .line 32
+    invoke-virtual {v5}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v6
+
+    .line 36
+    check-cast v6, Landroid/widget/FrameLayout$LayoutParams;
+
+    .line 37
+    .line 38
+    iget v7, p1, Landroid/graphics/Rect;->bottom:I
+
+    .line 39
+    .line 40
+    invoke-virtual {v5}, Landroid/view/View;->getHeight()I
+
+    .line 41
+    .line 42
+    .line 43
+    move-result v8
+
+    .line 44
+    iget v9, v6, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+
+    .line 45
+    .line 46
+    add-int/2addr v8, v9
+
+    .line 47
+    iget v9, v6, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
+
+    .line 48
+    .line 49
+    add-int/2addr v8, v9
+
+    .line 50
+    if-ge v7, v8, :cond_2
+
+    .line 51
+    .line 52
+    sub-int v4, v3, v4
+
+    .line 53
+    .line 54
+    goto :goto_0
+
+    .line 55
+    :cond_2
+    move v4, v3
+
+    .line 56
+    :goto_0
+    iget v7, p1, Landroid/graphics/Rect;->bottom:I
+
+    .line 57
+    .line 58
+    if-le v7, v4, :cond_4
+
+    .line 59
+    .line 60
+    iget v8, p1, Landroid/graphics/Rect;->top:I
+
+    .line 61
+    .line 62
+    if-le v8, v2, :cond_4
+
+    .line 63
+    .line 64
+    invoke-virtual {p1}, Landroid/graphics/Rect;->height()I
+
+    .line 65
+    .line 66
+    .line 67
+    move-result p0
+
+    .line 68
+    if-le p0, v0, :cond_3
+
+    .line 69
+    .line 70
+    iget p0, p1, Landroid/graphics/Rect;->top:I
+
+    .line 71
+    .line 72
+    sub-int/2addr p0, v2
+
+    .line 73
+    goto :goto_1
+
+    .line 74
+    :cond_3
+    iget p0, p1, Landroid/graphics/Rect;->bottom:I
+
+    .line 75
+    .line 76
+    sub-int/2addr p0, v4
+
+    .line 77
+    :goto_1
+    invoke-virtual {v5}, Landroid/view/View;->getBottom()I
+
+    .line 78
+    .line 79
+    .line 80
+    move-result p1
+
+    .line 81
+    iget v0, v6, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
+
+    .line 82
+    .line 83
+    add-int/2addr p1, v0
+
+    .line 84
+    sub-int/2addr p1, v3
+
+    .line 85
+    invoke-static {p0, p1}, Ljava/lang/Math;->min(II)I
+
+    .line 86
+    .line 87
+    .line 88
+    move-result p0
+
+    .line 89
+    return p0
+
+    .line 90
+    :cond_4
+    iget v3, p1, Landroid/graphics/Rect;->top:I
+
+    .line 91
+    .line 92
+    if-ge v3, v2, :cond_6
+
+    .line 93
+    .line 94
+    if-ge v7, v4, :cond_6
+
+    .line 95
+    .line 96
+    invoke-virtual {p1}, Landroid/graphics/Rect;->height()I
+
+    .line 97
+    .line 98
+    .line 99
+    move-result v3
+
+    .line 100
+    if-le v3, v0, :cond_5
+
+    .line 101
+    .line 102
+    iget p1, p1, Landroid/graphics/Rect;->bottom:I
+
+    .line 103
+    .line 104
+    sub-int/2addr v4, p1
+
+    .line 105
+    sub-int/2addr v1, v4
+
+    .line 106
+    goto :goto_2
+
+    .line 107
+    :cond_5
+    iget p1, p1, Landroid/graphics/Rect;->top:I
+
+    .line 108
+    .line 109
+    sub-int/2addr v2, p1
+
+    .line 110
+    sub-int/2addr v1, v2
+
+    .line 111
+    :goto_2
+    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+
+    .line 112
+    .line 113
+    .line 114
+    move-result p0
+
+    .line 115
+    neg-int p0, p0
+
+    .line 116
+    invoke-static {v1, p0}, Ljava/lang/Math;->max(II)I
+
+    .line 117
+    .line 118
+    .line 119
+    move-result p0
+
+    .line 120
+    return p0
+
+    .line 121
+    :cond_6
+    return v1
+.end method
+
+.method public final c(I)V
+    .locals 12
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-lez v0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Landroid/view/View;->getScrollX()I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v2
+
+    .line 11
+    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v3
+
+    .line 15
+    const/4 v10, 0x0
+
+    .line 16
+    const/4 v11, 0x0
+
+    .line 17
+    iget-object v1, p0, Landroidx/core/widget/NestedScrollView;->b:Landroid/widget/OverScroller;
+
+    .line 18
+    .line 19
+    const/4 v4, 0x0
+
+    .line 20
+    const/4 v6, 0x0
+
+    .line 21
+    const/4 v7, 0x0
+
+    .line 22
+    const/high16 v8, -0x80000000
+
+    .line 23
+    .line 24
+    const v9, 0x7fffffff
+
+    .line 25
+    .line 26
+    .line 27
+    move v5, p1
+
+    .line 28
+    invoke-virtual/range {v1 .. v11}, Landroid/widget/OverScroller;->fling(IIIIIIIIII)V
+
+    .line 29
+    .line 30
+    .line 31
+    const/4 p1, 0x2
+
+    .line 32
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
+
+    .line 33
+    .line 34
+    const/4 v1, 0x1
+
+    .line 35
+    invoke-virtual {v0, p1, v1}, Ltu1;->mpow(II)Z
+
+    .line 36
+    .line 37
+    .line 38
+    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+
+    .line 39
+    .line 40
+    .line 41
+    move-result p1
+
+    .line 42
+    iput p1, p0, Landroidx/core/widget/NestedScrollView;->u:I
+
+    .line 43
+    .line 44
+    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
+
+    .line 45
+    .line 46
+    .line 47
+    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 48
+    .line 49
+    const/16 v0, 0x23
+
+    .line 50
+    .line 51
+    if-lt p1, v0, :cond_0
+
+    .line 52
+    .line 53
+    iget-object p1, p0, Landroidx/core/widget/NestedScrollView;->b:Landroid/widget/OverScroller;
+
+    .line 54
+    .line 55
+    invoke-virtual {p1}, Landroid/widget/OverScroller;->getCurrVelocity()F
+
+    .line 56
+    .line 57
+    .line 58
+    move-result p1
+
+    .line 59
+    invoke-static {p1}, Ljava/lang/Math;->abs(F)F
+
+    .line 60
+    .line 61
+    .line 62
+    move-result p1
+
+    .line 63
+    invoke-static {p0, p1}, Lpu1;->xwzp(Landroidx/core/widget/NestedScrollView;F)V
+
+    .line 64
+    .line 65
+    .line 66
+    :cond_0
+    return-void
+.end method
+
+.method public final cjea(Landroid/view/View;IIIII[I)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p7, p5, p6}, Landroidx/core/widget/NestedScrollView;->g([III)V
+
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
 .method public final computeHorizontalScrollExtent()I
-    .locals 1
+    .locals 0
 
+    .line 1
     invoke-super {p0}, Landroid/view/View;->computeHorizontalScrollExtent()I
 
-    move-result v0
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
 
-    return v0
+    .line 5
+    return p0
 .end method
 
 .method public final computeHorizontalScrollOffset()I
-    .locals 1
+    .locals 0
 
+    .line 1
     invoke-super {p0}, Landroid/view/View;->computeHorizontalScrollOffset()I
 
-    move-result v0
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
 
-    return v0
+    .line 5
+    return p0
 .end method
 
 .method public final computeHorizontalScrollRange()I
-    .locals 1
+    .locals 0
 
+    .line 1
     invoke-super {p0}, Landroid/view/View;->computeHorizontalScrollRange()I
 
-    move-result v0
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
 
-    return v0
+    .line 5
+    return p0
 .end method
 
 .method public final computeScroll()V
-    .locals 17
+    .locals 20
 
+    .line 1
     move-object/from16 v0, p0
 
-    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
+    .line 2
+    .line 3
+    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->b:Landroid/widget/OverScroller;
 
+    .line 4
+    .line 5
     invoke-virtual {v1}, Landroid/widget/OverScroller;->isFinished()Z
 
-    move-result v1
+    .line 6
+    .line 7
+    .line 8
+    move-result v2
 
-    if-eqz v1, :cond_0
+    .line 9
+    if-eqz v2, :cond_0
 
+    .line 10
+    .line 11
     return-void
 
+    .line 12
     :cond_0
-    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
-
     invoke-virtual {v1}, Landroid/widget/OverScroller;->computeScrollOffset()Z
 
-    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
-
+    .line 13
+    .line 14
+    .line 15
     invoke-virtual {v1}, Landroid/widget/OverScroller;->getCurrY()I
 
-    move-result v1
+    .line 16
+    .line 17
+    .line 18
+    move-result v2
 
-    iget v2, v0, Landroidx/core/widget/NestedScrollView;->D:I
+    .line 19
+    iget v3, v0, Landroidx/core/widget/NestedScrollView;->u:I
 
-    sub-int v2, v1, v2
+    .line 20
+    .line 21
+    sub-int v3, v2, v3
 
+    .line 22
+    .line 23
     invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
-    move-result v3
+    .line 24
+    .line 25
+    .line 26
+    move-result v4
 
-    iget-object v4, v0, Landroidx/core/widget/NestedScrollView;->m:Landroid/widget/EdgeEffect;
+    .line 27
+    iget-object v5, v0, Landroidx/core/widget/NestedScrollView;->c:Landroid/widget/EdgeEffect;
 
-    iget-object v5, v0, Landroidx/core/widget/NestedScrollView;->n:Landroid/widget/EdgeEffect;
+    .line 28
+    .line 29
+    iget-object v6, v0, Landroidx/core/widget/NestedScrollView;->d:Landroid/widget/EdgeEffect;
 
-    const/high16 v6, 0x3f000000    # 0.5f
+    .line 30
+    .line 31
+    const/high16 v7, 0x3f000000    # 0.5f
 
-    const/4 v7, 0x0
+    .line 32
+    .line 33
+    const/4 v8, 0x0
 
-    const/high16 v8, 0x40800000    # 4.0f
+    .line 34
+    const/high16 v9, 0x40800000    # 4.0f
 
-    if-lez v2, :cond_3
+    .line 35
+    .line 36
+    if-lez v3, :cond_3
 
-    invoke-static {v4}, Ly3/a;->D(Landroid/widget/EdgeEffect;)F
+    .line 37
+    .line 38
+    invoke-static {v5}, Lu61;->e(Landroid/widget/EdgeEffect;)F
 
-    move-result v9
+    .line 39
+    .line 40
+    .line 41
+    move-result v10
 
-    cmpl-float v9, v9, v7
+    .line 42
+    cmpl-float v10, v10, v8
 
-    if-eqz v9, :cond_3
+    .line 43
+    .line 44
+    if-eqz v10, :cond_3
 
-    neg-int v7, v2
+    .line 45
+    .line 46
+    neg-int v8, v3
 
-    int-to-float v7, v7
+    .line 47
+    int-to-float v8, v8
 
-    mul-float/2addr v7, v8
+    .line 48
+    mul-float/2addr v8, v9
 
-    int-to-float v9, v3
+    .line 49
+    int-to-float v10, v4
 
-    div-float/2addr v7, v9
+    .line 50
+    div-float/2addr v8, v10
 
-    neg-int v3, v3
+    .line 51
+    neg-int v4, v4
 
-    int-to-float v3, v3
+    .line 52
+    int-to-float v4, v4
 
-    div-float/2addr v3, v8
+    .line 53
+    div-float/2addr v4, v9
 
-    invoke-static {v4, v7, v6}, Ly3/a;->I(Landroid/widget/EdgeEffect;FF)F
+    .line 54
+    invoke-static {v5, v8, v7}, Lu61;->p(Landroid/widget/EdgeEffect;FF)F
 
-    move-result v6
+    .line 55
+    .line 56
+    .line 57
+    move-result v7
 
-    mul-float/2addr v6, v3
+    .line 58
+    mul-float/2addr v7, v4
 
-    invoke-static {v6}, Ljava/lang/Math;->round(F)I
+    .line 59
+    invoke-static {v7}, Ljava/lang/Math;->round(F)I
 
-    move-result v3
+    .line 60
+    .line 61
+    .line 62
+    move-result v4
 
-    if-eq v3, v2, :cond_1
+    .line 63
+    if-eq v4, v3, :cond_1
 
-    invoke-virtual {v4}, Landroid/widget/EdgeEffect;->finish()V
-
-    :cond_1
-    :goto_0
-    sub-int/2addr v2, v3
-
-    :cond_2
-    move v8, v2
-
-    goto :goto_1
-
-    :cond_3
-    if-gez v2, :cond_2
-
-    invoke-static {v5}, Ly3/a;->D(Landroid/widget/EdgeEffect;)F
-
-    move-result v9
-
-    cmpl-float v7, v9, v7
-
-    if-eqz v7, :cond_2
-
-    int-to-float v7, v2
-
-    mul-float/2addr v7, v8
-
-    int-to-float v3, v3
-
-    div-float/2addr v7, v3
-
-    div-float/2addr v3, v8
-
-    invoke-static {v5, v7, v6}, Ly3/a;->I(Landroid/widget/EdgeEffect;FF)F
-
-    move-result v6
-
-    mul-float/2addr v6, v3
-
-    invoke-static {v6}, Ljava/lang/Math;->round(F)I
-
-    move-result v3
-
-    if-eq v3, v2, :cond_1
-
+    .line 64
+    .line 65
     invoke-virtual {v5}, Landroid/widget/EdgeEffect;->finish()V
 
+    .line 66
+    .line 67
+    .line 68
+    :cond_1
+    :goto_0
+    sub-int/2addr v3, v4
+
+    .line 69
+    :cond_2
+    move v11, v3
+
+    .line 70
+    goto :goto_1
+
+    .line 71
+    :cond_3
+    if-gez v3, :cond_2
+
+    .line 72
+    .line 73
+    invoke-static {v6}, Lu61;->e(Landroid/widget/EdgeEffect;)F
+
+    .line 74
+    .line 75
+    .line 76
+    move-result v10
+
+    .line 77
+    cmpl-float v8, v10, v8
+
+    .line 78
+    .line 79
+    if-eqz v8, :cond_2
+
+    .line 80
+    .line 81
+    int-to-float v8, v3
+
+    .line 82
+    mul-float/2addr v8, v9
+
+    .line 83
+    int-to-float v4, v4
+
+    .line 84
+    div-float/2addr v8, v4
+
+    .line 85
+    div-float/2addr v4, v9
+
+    .line 86
+    invoke-static {v6, v8, v7}, Lu61;->p(Landroid/widget/EdgeEffect;FF)F
+
+    .line 87
+    .line 88
+    .line 89
+    move-result v7
+
+    .line 90
+    mul-float/2addr v7, v4
+
+    .line 91
+    invoke-static {v7}, Ljava/lang/Math;->round(F)I
+
+    .line 92
+    .line 93
+    .line 94
+    move-result v4
+
+    .line 95
+    if-eq v4, v3, :cond_1
+
+    .line 96
+    .line 97
+    invoke-virtual {v6}, Landroid/widget/EdgeEffect;->finish()V
+
+    .line 98
+    .line 99
+    .line 100
     goto :goto_0
 
+    .line 101
     :goto_1
-    iput v1, v0, Landroidx/core/widget/NestedScrollView;->D:I
+    iput v2, v0, Landroidx/core/widget/NestedScrollView;->u:I
 
-    iget-object v10, v0, Landroidx/core/widget/NestedScrollView;->B:[I
+    .line 102
+    .line 103
+    iget-object v8, v0, Landroidx/core/widget/NestedScrollView;->s:[I
 
-    const/4 v1, 0x1
+    .line 104
+    .line 105
+    const/4 v2, 0x1
 
-    const/4 v2, 0x0
+    .line 106
+    const/4 v3, 0x0
 
-    aput v2, v10, v1
+    .line 107
+    aput v3, v8, v2
 
-    const/4 v11, 0x0
+    .line 108
+    .line 109
+    const/4 v9, 0x0
 
-    iget-object v6, v0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
+    .line 110
+    iget-object v7, v0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
 
-    const/4 v7, 0x0
-
-    const/4 v9, 0x1
-
-    invoke-virtual/range {v6 .. v11}, La1/g;->c(III[I[I)Z
-
-    move-object/from16 v16, v10
-
-    aget v3, v16, v1
-
-    sub-int/2addr v8, v3
-
-    invoke-virtual {v0}, Landroidx/core/widget/NestedScrollView;->getScrollRange()I
-
-    move-result v3
-
-    if-eqz v8, :cond_4
-
-    invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
-
-    move-result v6
-
-    invoke-virtual {v0}, Landroid/view/View;->getScrollX()I
-
-    move-result v7
-
-    invoke-virtual {v0, v8, v7, v6, v3}, Landroidx/core/widget/NestedScrollView;->o(IIII)Z
-
-    invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
-
-    move-result v7
-
-    sub-int v11, v7, v6
-
-    sub-int v13, v8, v11
-
-    aput v2, v16, v1
-
-    const/4 v12, 0x0
-
-    iget-object v9, v0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
-
+    .line 111
+    .line 112
     const/4 v10, 0x0
 
-    iget-object v14, v0, Landroidx/core/widget/NestedScrollView;->A:[I
+    .line 113
+    const/4 v12, 0x1
 
-    const/4 v15, 0x1
+    .line 114
+    invoke-virtual/range {v7 .. v12}, Ltu1;->nvkl([I[IIII)Z
 
-    invoke-virtual/range {v9 .. v16}, La1/g;->d(IIII[II[I)Z
+    .line 115
+    .line 116
+    .line 117
+    move-object/from16 v19, v8
 
-    aget v2, v16, v1
+    .line 118
+    .line 119
+    aget v4, v19, v2
 
-    sub-int v8, v13, v2
+    .line 120
+    .line 121
+    sub-int/2addr v11, v4
 
+    .line 122
+    invoke-virtual {v0}, Landroidx/core/widget/NestedScrollView;->getScrollRange()I
+
+    .line 123
+    .line 124
+    .line 125
+    move-result v4
+
+    .line 126
+    sget v7, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 127
+    .line 128
+    const/16 v8, 0x23
+
+    .line 129
+    .line 130
+    if-lt v7, v8, :cond_4
+
+    .line 131
+    .line 132
+    invoke-virtual {v1}, Landroid/widget/OverScroller;->getCurrVelocity()F
+
+    .line 133
+    .line 134
+    .line 135
+    move-result v7
+
+    .line 136
+    invoke-static {v7}, Ljava/lang/Math;->abs(F)F
+
+    .line 137
+    .line 138
+    .line 139
+    move-result v7
+
+    .line 140
+    invoke-static {v0, v7}, Lpu1;->xwzp(Landroidx/core/widget/NestedScrollView;F)V
+
+    .line 141
+    .line 142
+    .line 143
     :cond_4
-    if-eqz v8, :cond_8
+    if-eqz v11, :cond_5
 
+    .line 144
+    .line 145
+    invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
+
+    .line 146
+    .line 147
+    .line 148
+    move-result v7
+
+    .line 149
+    invoke-virtual {v0}, Landroid/view/View;->getScrollX()I
+
+    .line 150
+    .line 151
+    .line 152
+    move-result v8
+
+    .line 153
+    invoke-virtual {v0, v11, v8, v7, v4}, Landroidx/core/widget/NestedScrollView;->i(IIII)Z
+
+    .line 154
+    .line 155
+    .line 156
+    invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
+
+    .line 157
+    .line 158
+    .line 159
+    move-result v8
+
+    .line 160
+    sub-int v14, v8, v7
+
+    .line 161
+    .line 162
+    sub-int v16, v11, v14
+
+    .line 163
+    .line 164
+    aput v3, v19, v2
+
+    .line 165
+    .line 166
+    const/4 v15, 0x0
+
+    .line 167
+    iget-object v12, v0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
+
+    .line 168
+    .line 169
+    const/4 v13, 0x0
+
+    .line 170
+    iget-object v3, v0, Landroidx/core/widget/NestedScrollView;->r:[I
+
+    .line 171
+    .line 172
+    const/16 v18, 0x1
+
+    .line 173
+    .line 174
+    move-object/from16 v17, v3
+
+    .line 175
+    .line 176
+    invoke-virtual/range {v12 .. v19}, Ltu1;->tfhs(IIII[II[I)Z
+
+    .line 177
+    .line 178
+    .line 179
+    aget v3, v19, v2
+
+    .line 180
+    .line 181
+    sub-int v11, v16, v3
+
+    .line 182
+    .line 183
+    :cond_5
+    if-eqz v11, :cond_9
+
+    .line 184
+    .line 185
     invoke-virtual {v0}, Landroid/view/View;->getOverScrollMode()I
 
-    move-result v2
+    .line 186
+    .line 187
+    .line 188
+    move-result v3
 
-    if-eqz v2, :cond_5
+    .line 189
+    if-eqz v3, :cond_6
 
-    if-ne v2, v1, :cond_7
+    .line 190
+    .line 191
+    if-ne v3, v2, :cond_8
 
-    if-lez v3, :cond_7
+    .line 192
+    .line 193
+    if-lez v4, :cond_8
 
-    :cond_5
-    if-gez v8, :cond_6
-
-    invoke-virtual {v4}, Landroid/widget/EdgeEffect;->isFinished()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_7
-
-    iget-object v2, v0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
-
-    invoke-virtual {v2}, Landroid/widget/OverScroller;->getCurrVelocity()F
-
-    move-result v2
-
-    float-to-int v2, v2
-
-    invoke-virtual {v4, v2}, Landroid/widget/EdgeEffect;->onAbsorb(I)V
-
-    goto :goto_2
-
+    .line 194
+    .line 195
     :cond_6
+    if-gez v11, :cond_7
+
+    .line 196
+    .line 197
     invoke-virtual {v5}, Landroid/widget/EdgeEffect;->isFinished()Z
 
-    move-result v2
+    .line 198
+    .line 199
+    .line 200
+    move-result v3
 
-    if-eqz v2, :cond_7
+    .line 201
+    if-eqz v3, :cond_8
 
-    iget-object v2, v0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
+    .line 202
+    .line 203
+    invoke-virtual {v1}, Landroid/widget/OverScroller;->getCurrVelocity()F
 
-    invoke-virtual {v2}, Landroid/widget/OverScroller;->getCurrVelocity()F
+    .line 204
+    .line 205
+    .line 206
+    move-result v3
 
-    move-result v2
+    .line 207
+    float-to-int v3, v3
 
-    float-to-int v2, v2
+    .line 208
+    invoke-virtual {v5, v3}, Landroid/widget/EdgeEffect;->onAbsorb(I)V
 
-    invoke-virtual {v5, v2}, Landroid/widget/EdgeEffect;->onAbsorb(I)V
+    .line 209
+    .line 210
+    .line 211
+    goto :goto_2
 
+    .line 212
     :cond_7
-    :goto_2
-    iget-object v2, v0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
+    invoke-virtual {v6}, Landroid/widget/EdgeEffect;->isFinished()Z
 
-    invoke-virtual {v2}, Landroid/widget/OverScroller;->abortAnimation()V
+    .line 213
+    .line 214
+    .line 215
+    move-result v3
 
-    invoke-virtual {v0, v1}, Landroidx/core/widget/NestedScrollView;->w(I)V
+    .line 216
+    if-eqz v3, :cond_8
 
+    .line 217
+    .line 218
+    invoke-virtual {v1}, Landroid/widget/OverScroller;->getCurrVelocity()F
+
+    .line 219
+    .line 220
+    .line 221
+    move-result v3
+
+    .line 222
+    float-to-int v3, v3
+
+    .line 223
+    invoke-virtual {v6, v3}, Landroid/widget/EdgeEffect;->onAbsorb(I)V
+
+    .line 224
+    .line 225
+    .line 226
     :cond_8
-    iget-object v2, v0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
+    :goto_2
+    invoke-virtual {v1}, Landroid/widget/OverScroller;->abortAnimation()V
 
-    invoke-virtual {v2}, Landroid/widget/OverScroller;->isFinished()Z
+    .line 227
+    .line 228
+    .line 229
+    invoke-virtual {v0, v2}, Landroidx/core/widget/NestedScrollView;->p(I)V
 
-    move-result v2
+    .line 230
+    .line 231
+    .line 232
+    :cond_9
+    invoke-virtual {v1}, Landroid/widget/OverScroller;->isFinished()Z
 
-    if-nez v2, :cond_9
+    .line 233
+    .line 234
+    .line 235
+    move-result v1
 
+    .line 236
+    if-nez v1, :cond_a
+
+    .line 237
+    .line 238
     invoke-virtual {v0}, Landroid/view/View;->postInvalidateOnAnimation()V
 
+    .line 239
+    .line 240
+    .line 241
     return-void
 
-    :cond_9
-    invoke-virtual {v0, v1}, Landroidx/core/widget/NestedScrollView;->w(I)V
+    .line 242
+    :cond_a
+    invoke-virtual {v0, v2}, Landroidx/core/widget/NestedScrollView;->p(I)V
 
+    .line 243
+    .line 244
+    .line 245
     return-void
 .end method
 
 .method public final computeVerticalScrollExtent()I
-    .locals 1
+    .locals 0
 
+    .line 1
     invoke-super {p0}, Landroid/view/View;->computeVerticalScrollExtent()I
 
-    move-result v0
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
 
-    return v0
+    .line 5
+    return p0
 .end method
 
 .method public final computeVerticalScrollOffset()I
-    .locals 2
+    .locals 1
 
+    .line 1
     const/4 v0, 0x0
 
+    .line 2
     invoke-super {p0}, Landroid/view/View;->computeVerticalScrollOffset()I
 
-    move-result v1
+    .line 3
+    .line 4
+    .line 5
+    move-result p0
 
-    invoke-static {v0, v1}, Ljava/lang/Math;->max(II)I
+    .line 6
+    invoke-static {v0, p0}, Ljava/lang/Math;->max(II)I
 
-    move-result v0
+    .line 7
+    .line 8
+    .line 9
+    move-result p0
 
-    return v0
+    .line 10
+    return p0
 .end method
 
 .method public final computeVerticalScrollRange()I
     .locals 4
 
+    .line 1
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
+    .line 2
+    .line 3
+    .line 4
     move-result v0
 
+    .line 5
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
+    .line 6
+    .line 7
+    .line 8
     move-result v1
 
+    .line 9
     invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
 
+    .line 10
+    .line 11
+    .line 12
     move-result v2
 
+    .line 13
     sub-int/2addr v1, v2
 
+    .line 14
     invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
 
+    .line 15
+    .line 16
+    .line 17
     move-result v2
 
+    .line 18
     sub-int/2addr v1, v2
 
+    .line 19
     if-nez v0, :cond_0
 
+    .line 20
+    .line 21
     return v1
 
+    .line 22
     :cond_0
     const/4 v0, 0x0
 
+    .line 23
     invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
+    .line 24
+    .line 25
+    .line 26
     move-result-object v2
 
+    .line 27
     invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
+    .line 28
+    .line 29
+    .line 30
     move-result-object v3
 
+    .line 31
     check-cast v3, Landroid/widget/FrameLayout$LayoutParams;
 
+    .line 32
+    .line 33
     invoke-virtual {v2}, Landroid/view/View;->getBottom()I
 
+    .line 34
+    .line 35
+    .line 36
     move-result v2
 
+    .line 37
     iget v3, v3, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
+    .line 38
+    .line 39
     add-int/2addr v2, v3
 
+    .line 40
     invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
 
-    move-result v3
+    .line 41
+    .line 42
+    .line 43
+    move-result p0
 
+    .line 44
     sub-int v1, v2, v1
 
+    .line 45
+    .line 46
     invoke-static {v0, v1}, Ljava/lang/Math;->max(II)I
 
+    .line 47
+    .line 48
+    .line 49
     move-result v0
 
-    if-gez v3, :cond_1
+    .line 50
+    if-gez p0, :cond_1
 
-    sub-int/2addr v2, v3
+    .line 51
+    .line 52
+    sub-int/2addr v2, p0
 
+    .line 53
     return v2
 
+    .line 54
     :cond_1
-    if-le v3, v0, :cond_2
+    if-le p0, v0, :cond_2
 
-    sub-int/2addr v3, v0
+    .line 55
+    .line 56
+    sub-int/2addr p0, v0
 
-    add-int/2addr v3, v2
+    .line 57
+    add-int/2addr p0, v2
 
-    return v3
+    .line 58
+    return p0
 
+    .line 59
     :cond_2
     return v2
 .end method
 
-.method public final d(II[II)V
-    .locals 6
+.method public final d(I)Z
+    .locals 5
 
-    const/4 v5, 0x0
+    .line 1
+    const/16 v0, 0x82
 
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
+    .line 2
+    .line 3
+    const/4 v1, 0x0
 
-    move v1, p1
+    .line 4
+    const/4 v2, 0x1
 
-    move v2, p2
+    .line 5
+    if-ne p1, v0, :cond_0
 
-    move-object v4, p3
+    .line 6
+    .line 7
+    move v0, v2
 
-    move v3, p4
+    .line 8
+    goto :goto_0
 
-    invoke-virtual/range {v0 .. v5}, La1/g;->c(III[I[I)Z
+    .line 9
+    :cond_0
+    move v0, v1
 
-    return-void
+    .line 10
+    :goto_0
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v3
+
+    .line 14
+    iget-object v4, p0, Landroidx/core/widget/NestedScrollView;->a:Landroid/graphics/Rect;
+
+    .line 15
+    .line 16
+    iput v1, v4, Landroid/graphics/Rect;->top:I
+
+    .line 17
+    .line 18
+    iput v3, v4, Landroid/graphics/Rect;->bottom:I
+
+    .line 19
+    .line 20
+    if-eqz v0, :cond_1
+
+    .line 21
+    .line 22
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v0
+
+    .line 26
+    if-lez v0, :cond_1
+
+    .line 27
+    .line 28
+    sub-int/2addr v0, v2
+
+    .line 29
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v0
+
+    .line 33
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v1
+
+    .line 37
+    check-cast v1, Landroid/widget/FrameLayout$LayoutParams;
+
+    .line 38
+    .line 39
+    invoke-virtual {v0}, Landroid/view/View;->getBottom()I
+
+    .line 40
+    .line 41
+    .line 42
+    move-result v0
+
+    .line 43
+    iget v1, v1, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
+
+    .line 44
+    .line 45
+    add-int/2addr v0, v1
+
+    .line 46
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
+
+    .line 47
+    .line 48
+    .line 49
+    move-result v1
+
+    .line 50
+    add-int/2addr v1, v0
+
+    .line 51
+    iput v1, v4, Landroid/graphics/Rect;->bottom:I
+
+    .line 52
+    .line 53
+    sub-int/2addr v1, v3
+
+    .line 54
+    iput v1, v4, Landroid/graphics/Rect;->top:I
+
+    .line 55
+    .line 56
+    :cond_1
+    iget v0, v4, Landroid/graphics/Rect;->top:I
+
+    .line 57
+    .line 58
+    iget v1, v4, Landroid/graphics/Rect;->bottom:I
+
+    .line 59
+    .line 60
+    invoke-virtual {p0, p1, v0, v1}, Landroidx/core/widget/NestedScrollView;->k(III)Z
+
+    .line 61
+    .line 62
+    .line 63
+    move-result p0
+
+    .line 64
+    return p0
 .end method
 
 .method public final dispatchKeyEvent(Landroid/view/KeyEvent;)Z
-    .locals 6
+    .locals 1
 
+    .line 1
     invoke-super {p0, p1}, Landroid/view/View;->dispatchKeyEvent(Landroid/view/KeyEvent;)Z
 
+    .line 2
+    .line 3
+    .line 4
     move-result v0
 
-    const/4 v1, 0x1
-
-    if-nez v0, :cond_e
-
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/graphics/Rect;
-
-    invoke-virtual {v0}, Landroid/graphics/Rect;->setEmpty()V
-
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
-
-    move-result v0
-
-    const/4 v2, 0x0
-
-    const/16 v3, 0x82
-
-    if-lez v0, :cond_b
-
-    invoke-virtual {p0, v2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v4
-
-    check-cast v4, Landroid/widget/FrameLayout$LayoutParams;
-
-    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
-
-    move-result v0
-
-    iget v5, v4, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
-
-    add-int/2addr v0, v5
-
-    iget v4, v4, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
-
-    add-int/2addr v0, v4
-
-    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
-
-    move-result v4
-
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
-
-    move-result v5
-
-    sub-int/2addr v4, v5
-
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
-
-    move-result v5
-
-    sub-int/2addr v4, v5
-
-    if-le v0, v4, :cond_b
-
-    invoke-virtual {p1}, Landroid/view/KeyEvent;->getAction()I
-
-    move-result v0
-
+    .line 5
     if-nez v0, :cond_1
 
-    invoke-virtual {p1}, Landroid/view/KeyEvent;->getKeyCode()I
+    .line 6
+    .line 7
+    invoke-virtual {p0, p1}, Landroidx/core/widget/NestedScrollView;->b(Landroid/view/KeyEvent;)Z
 
-    move-result v0
+    .line 8
+    .line 9
+    .line 10
+    move-result p0
 
-    const/16 v4, 0x13
+    .line 11
+    if-eqz p0, :cond_0
 
-    const/16 v5, 0x21
-
-    if-eq v0, v4, :cond_9
-
-    const/16 v4, 0x14
-
-    if-eq v0, v4, :cond_7
-
-    const/16 v4, 0x3e
-
-    if-eq v0, v4, :cond_5
-
-    const/16 p1, 0x5c
-
-    if-eq v0, p1, :cond_4
-
-    const/16 p1, 0x5d
-
-    if-eq v0, p1, :cond_3
-
-    const/16 p1, 0x7a
-
-    if-eq v0, p1, :cond_2
-
-    const/16 p1, 0x7b
-
-    if-eq v0, p1, :cond_0
-
+    .line 12
+    .line 13
     goto :goto_0
 
+    .line 14
     :cond_0
-    invoke-virtual {p0, v3}, Landroidx/core/widget/NestedScrollView;->p(I)V
+    const/4 p0, 0x0
 
+    .line 15
+    return p0
+
+    .line 16
     :cond_1
     :goto_0
-    move p1, v2
+    const/4 p0, 0x1
 
-    goto/16 :goto_1
-
-    :cond_2
-    invoke-virtual {p0, v5}, Landroidx/core/widget/NestedScrollView;->p(I)V
-
-    goto :goto_0
-
-    :cond_3
-    invoke-virtual {p0, v3}, Landroidx/core/widget/NestedScrollView;->j(I)Z
-
-    move-result p1
-
-    goto :goto_1
-
-    :cond_4
-    invoke-virtual {p0, v5}, Landroidx/core/widget/NestedScrollView;->j(I)Z
-
-    move-result p1
-
-    goto :goto_1
-
-    :cond_5
-    invoke-virtual {p1}, Landroid/view/KeyEvent;->isShiftPressed()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_6
-
-    move v3, v5
-
-    :cond_6
-    invoke-virtual {p0, v3}, Landroidx/core/widget/NestedScrollView;->p(I)V
-
-    goto :goto_0
-
-    :cond_7
-    invoke-virtual {p1}, Landroid/view/KeyEvent;->isAltPressed()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_8
-
-    invoke-virtual {p0, v3}, Landroidx/core/widget/NestedScrollView;->j(I)Z
-
-    move-result p1
-
-    goto :goto_1
-
-    :cond_8
-    invoke-virtual {p0, v3}, Landroidx/core/widget/NestedScrollView;->g(I)Z
-
-    move-result p1
-
-    goto :goto_1
-
-    :cond_9
-    invoke-virtual {p1}, Landroid/view/KeyEvent;->isAltPressed()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_a
-
-    invoke-virtual {p0, v5}, Landroidx/core/widget/NestedScrollView;->j(I)Z
-
-    move-result p1
-
-    goto :goto_1
-
-    :cond_a
-    invoke-virtual {p0, v5}, Landroidx/core/widget/NestedScrollView;->g(I)Z
-
-    move-result p1
-
-    goto :goto_1
-
-    :cond_b
-    invoke-virtual {p0}, Landroid/view/View;->isFocused()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    invoke-virtual {p1}, Landroid/view/KeyEvent;->getKeyCode()I
-
-    move-result p1
-
-    const/4 v0, 0x4
-
-    if-eq p1, v0, :cond_1
-
-    invoke-virtual {p0}, Landroid/view/View;->findFocus()Landroid/view/View;
-
-    move-result-object p1
-
-    if-ne p1, p0, :cond_c
-
-    const/4 p1, 0x0
-
-    :cond_c
-    invoke-static {}, Landroid/view/FocusFinder;->getInstance()Landroid/view/FocusFinder;
-
-    move-result-object v0
-
-    invoke-virtual {v0, p0, p1, v3}, Landroid/view/FocusFinder;->findNextFocus(Landroid/view/ViewGroup;Landroid/view/View;I)Landroid/view/View;
-
-    move-result-object p1
-
-    if-eqz p1, :cond_1
-
-    if-eq p1, p0, :cond_1
-
-    invoke-virtual {p1, v3}, Landroid/view/View;->requestFocus(I)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_1
-
-    move p1, v1
-
-    :goto_1
-    if-eqz p1, :cond_d
-
-    goto :goto_2
-
-    :cond_d
-    return v2
-
-    :cond_e
-    :goto_2
-    return v1
+    .line 17
+    return p0
 .end method
 
 .method public final dispatchNestedFling(FFZ)Z
-    .locals 1
+    .locals 0
 
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
+    .line 1
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
 
-    invoke-virtual {v0, p1, p2, p3}, La1/g;->a(FFZ)Z
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2, p3}, Ltu1;->xwzp(FFZ)Z
 
-    move-result p1
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    return p1
+    .line 7
+    return p0
 .end method
 
 .method public final dispatchNestedPreFling(FF)Z
-    .locals 1
+    .locals 0
 
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
+    .line 1
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
 
-    invoke-virtual {v0, p1, p2}, La1/g;->b(FF)Z
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2}, Ltu1;->rqym(FF)Z
 
-    move-result p1
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    return p1
+    .line 7
+    return p0
 .end method
 
 .method public final dispatchNestedPreScroll(II[I[I)Z
     .locals 6
 
-    const/4 v3, 0x0
+    .line 1
+    const/4 v5, 0x0
 
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
+    .line 2
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
 
-    move v1, p1
+    .line 3
+    .line 4
+    move v3, p1
 
-    move v2, p2
+    .line 5
+    move v4, p2
 
-    move-object v4, p3
+    .line 6
+    move-object v1, p3
 
-    move-object v5, p4
+    .line 7
+    move-object v2, p4
 
-    invoke-virtual/range {v0 .. v5}, La1/g;->c(III[I[I)Z
+    .line 8
+    invoke-virtual/range {v0 .. v5}, Ltu1;->nvkl([I[IIII)Z
 
-    move-result p1
+    .line 9
+    .line 10
+    .line 11
+    move-result p0
 
-    return p1
+    .line 12
+    return p0
 .end method
 
 .method public final dispatchNestedScroll(IIII[I)Z
     .locals 8
 
+    .line 1
     const/4 v6, 0x0
 
+    .line 2
     const/4 v7, 0x0
 
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
+    .line 3
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
 
+    .line 4
+    .line 5
     move v1, p1
 
+    .line 6
     move v2, p2
 
+    .line 7
     move v3, p3
 
+    .line 8
     move v4, p4
 
+    .line 9
     move-object v5, p5
 
-    invoke-virtual/range {v0 .. v7}, La1/g;->d(IIII[II[I)Z
+    .line 10
+    invoke-virtual/range {v0 .. v7}, Ltu1;->tfhs(IIII[II[I)Z
 
-    move-result p1
+    .line 11
+    .line 12
+    .line 13
+    move-result p0
 
-    return p1
+    .line 14
+    return p0
 .end method
 
 .method public final draw(Landroid/graphics/Canvas;)V
     .locals 10
 
+    .line 1
     invoke-super {p0, p1}, Landroid/view/View;->draw(Landroid/graphics/Canvas;)V
 
+    .line 2
+    .line 3
+    .line 4
     invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
 
+    .line 5
+    .line 6
+    .line 7
     move-result v0
 
-    iget-object v1, p0, Landroidx/core/widget/NestedScrollView;->m:Landroid/widget/EdgeEffect;
+    .line 8
+    iget-object v1, p0, Landroidx/core/widget/NestedScrollView;->c:Landroid/widget/EdgeEffect;
 
+    .line 9
+    .line 10
     invoke-virtual {v1}, Landroid/widget/EdgeEffect;->isFinished()Z
 
+    .line 11
+    .line 12
+    .line 13
     move-result v2
 
+    .line 14
     const/4 v3, 0x0
 
-    if-nez v2, :cond_3
+    .line 15
+    if-nez v2, :cond_2
 
+    .line 16
+    .line 17
     invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
+    .line 18
+    .line 19
+    .line 20
     move-result v2
 
+    .line 21
     invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
+    .line 22
+    .line 23
+    .line 24
     move-result v4
 
+    .line 25
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
+    .line 26
+    .line 27
+    .line 28
     move-result v5
 
+    .line 29
     invoke-static {v3, v0}, Ljava/lang/Math;->min(II)I
 
+    .line 30
+    .line 31
+    .line 32
     move-result v6
 
-    invoke-static {p0}, Le1/h;->a(Landroid/view/ViewGroup;)Z
+    .line 33
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getClipToPadding()Z
 
+    .line 34
+    .line 35
+    .line 36
     move-result v7
 
+    .line 37
     if-eqz v7, :cond_0
 
+    .line 38
+    .line 39
     invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
 
+    .line 40
+    .line 41
+    .line 42
     move-result v7
 
+    .line 43
     invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
 
+    .line 44
+    .line 45
+    .line 46
     move-result v8
 
+    .line 47
     add-int/2addr v8, v7
 
+    .line 48
     sub-int/2addr v4, v8
 
+    .line 49
     invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
 
+    .line 50
+    .line 51
+    .line 52
     move-result v7
 
+    .line 53
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
+
+    .line 54
+    .line 55
+    .line 56
+    move-result v8
+
+    .line 57
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
+
+    .line 58
+    .line 59
+    .line 60
+    move-result v9
+
+    .line 61
+    add-int/2addr v9, v8
+
+    .line 62
+    sub-int/2addr v5, v9
+
+    .line 63
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
+
+    .line 64
+    .line 65
+    .line 66
+    move-result v8
+
+    .line 67
+    add-int/2addr v6, v8
+
+    .line 68
     goto :goto_0
 
+    .line 69
     :cond_0
     move v7, v3
 
+    .line 70
     :goto_0
-    invoke-static {p0}, Le1/h;->a(Landroid/view/ViewGroup;)Z
-
-    move-result v8
-
-    if-eqz v8, :cond_1
-
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
-
-    move-result v8
-
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
-
-    move-result v9
-
-    add-int/2addr v9, v8
-
-    sub-int/2addr v5, v9
-
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
-
-    move-result v8
-
-    add-int/2addr v6, v8
-
-    :cond_1
     int-to-float v7, v7
 
+    .line 71
     int-to-float v6, v6
 
+    .line 72
     invoke-virtual {p1, v7, v6}, Landroid/graphics/Canvas;->translate(FF)V
 
+    .line 73
+    .line 74
+    .line 75
     invoke-virtual {v1, v4, v5}, Landroid/widget/EdgeEffect;->setSize(II)V
 
+    .line 76
+    .line 77
+    .line 78
     invoke-virtual {v1, p1}, Landroid/widget/EdgeEffect;->draw(Landroid/graphics/Canvas;)Z
 
+    .line 79
+    .line 80
+    .line 81
     move-result v1
 
-    if-eqz v1, :cond_2
-
-    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
-
-    :cond_2
-    invoke-virtual {p1, v2}, Landroid/graphics/Canvas;->restoreToCount(I)V
-
-    :cond_3
-    iget-object v1, p0, Landroidx/core/widget/NestedScrollView;->n:Landroid/widget/EdgeEffect;
-
-    invoke-virtual {v1}, Landroid/widget/EdgeEffect;->isFinished()Z
-
-    move-result v2
-
-    if-nez v2, :cond_7
-
-    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
-
-    move-result v2
-
-    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
-
-    move-result v4
-
-    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
-
-    move-result v5
-
-    invoke-virtual {p0}, Landroidx/core/widget/NestedScrollView;->getScrollRange()I
-
-    move-result v6
-
-    invoke-static {v6, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    add-int/2addr v0, v5
-
-    invoke-static {p0}, Le1/h;->a(Landroid/view/ViewGroup;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_4
-
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
-
-    move-result v3
-
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
-
-    move-result v6
-
-    add-int/2addr v6, v3
-
-    sub-int/2addr v4, v6
-
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
-
-    move-result v3
-
-    :cond_4
-    invoke-static {p0}, Le1/h;->a(Landroid/view/ViewGroup;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_5
-
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
-
-    move-result v6
-
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
-
-    move-result v7
-
-    add-int/2addr v7, v6
-
-    sub-int/2addr v5, v7
-
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
-
-    move-result v6
-
-    sub-int/2addr v0, v6
-
-    :cond_5
-    sub-int/2addr v3, v4
-
-    int-to-float v3, v3
-
-    int-to-float v0, v0
-
-    invoke-virtual {p1, v3, v0}, Landroid/graphics/Canvas;->translate(FF)V
-
-    int-to-float v0, v4
-
-    const/4 v3, 0x0
-
-    const/high16 v6, 0x43340000    # 180.0f
-
-    invoke-virtual {p1, v6, v0, v3}, Landroid/graphics/Canvas;->rotate(FFF)V
-
-    invoke-virtual {v1, v4, v5}, Landroid/widget/EdgeEffect;->setSize(II)V
-
-    invoke-virtual {v1, p1}, Landroid/widget/EdgeEffect;->draw(Landroid/graphics/Canvas;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_6
-
-    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
-
-    :cond_6
-    invoke-virtual {p1, v2}, Landroid/graphics/Canvas;->restoreToCount(I)V
-
-    :cond_7
-    return-void
-.end method
-
-.method public final e(Landroid/view/ViewGroup;IIIII[I)V
-    .locals 0
-
-    invoke-virtual {p0, p5, p6, p7}, Landroidx/core/widget/NestedScrollView;->m(II[I)V
-
-    return-void
-.end method
-
-.method public final f(Landroid/view/View;Landroid/view/View;II)Z
-    .locals 0
-
-    and-int/lit8 p1, p3, 0x2
-
-    if-eqz p1, :cond_0
-
-    const/4 p1, 0x1
-
-    return p1
-
-    :cond_0
-    const/4 p1, 0x0
-
-    return p1
-.end method
-
-.method public final g(I)Z
-    .locals 8
-
-    invoke-virtual {p0}, Landroid/view/View;->findFocus()Landroid/view/View;
-
-    move-result-object v0
-
-    if-ne v0, p0, :cond_0
-
-    const/4 v0, 0x0
-
-    :cond_0
-    invoke-static {}, Landroid/view/FocusFinder;->getInstance()Landroid/view/FocusFinder;
-
-    move-result-object v1
-
-    invoke-virtual {v1, p0, v0, p1}, Landroid/view/FocusFinder;->findNextFocus(Landroid/view/ViewGroup;Landroid/view/View;I)Landroid/view/View;
-
-    move-result-object v1
-
-    invoke-virtual {p0}, Landroidx/core/widget/NestedScrollView;->getMaxScrollAmount()I
-
-    move-result v2
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x1
-
+    .line 82
     if-eqz v1, :cond_1
 
+    .line 83
+    .line 84
+    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
+
+    .line 85
+    .line 86
+    .line 87
+    :cond_1
+    invoke-virtual {p1, v2}, Landroid/graphics/Canvas;->restoreToCount(I)V
+
+    .line 88
+    .line 89
+    .line 90
+    :cond_2
+    iget-object v1, p0, Landroidx/core/widget/NestedScrollView;->d:Landroid/widget/EdgeEffect;
+
+    .line 91
+    .line 92
+    invoke-virtual {v1}, Landroid/widget/EdgeEffect;->isFinished()Z
+
+    .line 93
+    .line 94
+    .line 95
+    move-result v2
+
+    .line 96
+    if-nez v2, :cond_6
+
+    .line 97
+    .line 98
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+
+    .line 99
+    .line 100
+    .line 101
+    move-result v2
+
+    .line 102
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    .line 103
+    .line 104
+    .line 105
+    move-result v4
+
+    .line 106
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
+    .line 107
+    .line 108
+    .line 109
     move-result v5
 
-    invoke-virtual {p0, v1, v2, v5}, Landroidx/core/widget/NestedScrollView;->l(Landroid/view/View;II)Z
+    .line 110
+    invoke-virtual {p0}, Landroidx/core/widget/NestedScrollView;->getScrollRange()I
 
-    move-result v5
-
-    if-eqz v5, :cond_1
-
-    iget-object v2, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/graphics/Rect;
-
-    invoke-virtual {v1, v2}, Landroid/view/View;->getDrawingRect(Landroid/graphics/Rect;)V
-
-    invoke-virtual {p0, v1, v2}, Landroid/view/ViewGroup;->offsetDescendantRectToMyCoords(Landroid/view/View;Landroid/graphics/Rect;)V
-
-    invoke-virtual {p0, v2}, Landroidx/core/widget/NestedScrollView;->h(Landroid/graphics/Rect;)I
-
-    move-result v2
-
-    invoke-virtual {p0, v2, v3, v4, v4}, Landroidx/core/widget/NestedScrollView;->r(IIIZ)I
-
-    invoke-virtual {v1, p1}, Landroid/view/View;->requestFocus(I)Z
-
-    goto :goto_2
-
-    :cond_1
-    const/16 v1, 0x21
-
-    const/16 v5, 0x82
-
-    if-ne p1, v1, :cond_2
-
-    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
-
-    move-result v1
-
-    if-ge v1, v2, :cond_2
-
-    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
-
-    move-result v2
-
-    goto :goto_0
-
-    :cond_2
-    if-ne p1, v5, :cond_3
-
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
-
-    move-result v1
-
-    if-lez v1, :cond_3
-
-    invoke-virtual {p0, v3}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v6
-
-    check-cast v6, Landroid/widget/FrameLayout$LayoutParams;
-
-    invoke-virtual {v1}, Landroid/view/View;->getBottom()I
-
-    move-result v1
-
-    iget v6, v6, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
-
-    add-int/2addr v1, v6
-
-    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
-
+    .line 111
+    .line 112
+    .line 113
     move-result v6
 
-    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+    .line 114
+    invoke-static {v6, v0}, Ljava/lang/Math;->max(II)I
 
-    move-result v7
+    .line 115
+    .line 116
+    .line 117
+    move-result v0
 
-    add-int/2addr v7, v6
+    .line 118
+    add-int/2addr v0, v5
 
+    .line 119
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getClipToPadding()Z
+
+    .line 120
+    .line 121
+    .line 122
+    move-result v6
+
+    .line 123
+    if-eqz v6, :cond_3
+
+    .line 124
+    .line 125
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
+
+    .line 126
+    .line 127
+    .line 128
+    move-result v3
+
+    .line 129
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
+
+    .line 130
+    .line 131
+    .line 132
+    move-result v6
+
+    .line 133
+    add-int/2addr v6, v3
+
+    .line 134
+    sub-int/2addr v4, v6
+
+    .line 135
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
+
+    .line 136
+    .line 137
+    .line 138
+    move-result v3
+
+    .line 139
+    :cond_3
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getClipToPadding()Z
+
+    .line 140
+    .line 141
+    .line 142
+    move-result v6
+
+    .line 143
+    if-eqz v6, :cond_4
+
+    .line 144
+    .line 145
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
+
+    .line 146
+    .line 147
+    .line 148
+    move-result v6
+
+    .line 149
     invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
 
+    .line 150
+    .line 151
+    .line 152
+    move-result v7
+
+    .line 153
+    add-int/2addr v7, v6
+
+    .line 154
+    sub-int/2addr v5, v7
+
+    .line 155
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
+
+    .line 156
+    .line 157
+    .line 158
     move-result v6
 
-    sub-int/2addr v7, v6
+    .line 159
+    sub-int/2addr v0, v6
 
-    sub-int/2addr v1, v7
-
-    invoke-static {v1, v2}, Ljava/lang/Math;->min(II)I
-
-    move-result v2
-
-    :cond_3
-    :goto_0
-    if-nez v2, :cond_4
-
-    return v3
-
+    .line 160
     :cond_4
-    if-ne p1, v5, :cond_5
+    sub-int/2addr v3, v4
 
-    goto :goto_1
+    .line 161
+    int-to-float v3, v3
 
+    .line 162
+    int-to-float v0, v0
+
+    .line 163
+    invoke-virtual {p1, v3, v0}, Landroid/graphics/Canvas;->translate(FF)V
+
+    .line 164
+    .line 165
+    .line 166
+    int-to-float v0, v4
+
+    .line 167
+    const/4 v3, 0x0
+
+    .line 168
+    const/high16 v6, 0x43340000    # 180.0f
+
+    .line 169
+    .line 170
+    invoke-virtual {p1, v6, v0, v3}, Landroid/graphics/Canvas;->rotate(FFF)V
+
+    .line 171
+    .line 172
+    .line 173
+    invoke-virtual {v1, v4, v5}, Landroid/widget/EdgeEffect;->setSize(II)V
+
+    .line 174
+    .line 175
+    .line 176
+    invoke-virtual {v1, p1}, Landroid/widget/EdgeEffect;->draw(Landroid/graphics/Canvas;)Z
+
+    .line 177
+    .line 178
+    .line 179
+    move-result v0
+
+    .line 180
+    if-eqz v0, :cond_5
+
+    .line 181
+    .line 182
+    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
+
+    .line 183
+    .line 184
+    .line 185
     :cond_5
-    neg-int v2, v2
+    invoke-virtual {p1, v2}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    :goto_1
-    invoke-virtual {p0, v2, v3, v4, v4}, Landroidx/core/widget/NestedScrollView;->r(IIIZ)I
-
-    :goto_2
-    if-eqz v0, :cond_6
-
-    invoke-virtual {v0}, Landroid/view/View;->isFocused()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_6
-
-    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
-
-    move-result p1
-
-    invoke-virtual {p0, v0, v3, p1}, Landroidx/core/widget/NestedScrollView;->l(Landroid/view/View;II)Z
-
-    move-result p1
-
-    if-nez p1, :cond_6
-
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getDescendantFocusability()I
-
-    move-result p1
-
-    const/high16 v0, 0x20000
-
-    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->setDescendantFocusability(I)V
-
-    invoke-virtual {p0}, Landroid/view/View;->requestFocus()Z
-
-    invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->setDescendantFocusability(I)V
-
+    .line 186
+    .line 187
+    .line 188
     :cond_6
-    return v4
+    return-void
+.end method
+
+.method public final f(Landroid/view/View;II)Z
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->a:Landroid/graphics/Rect;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1, v0}, Landroid/view/View;->getDrawingRect(Landroid/graphics/Rect;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1, v0}, Landroid/view/ViewGroup;->offsetDescendantRectToMyCoords(Landroid/view/View;Landroid/graphics/Rect;)V
+
+    .line 7
+    .line 8
+    .line 9
+    iget p1, v0, Landroid/graphics/Rect;->bottom:I
+
+    .line 10
+    .line 11
+    add-int/2addr p1, p2
+
+    .line 12
+    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v1
+
+    .line 16
+    if-lt p1, v1, :cond_0
+
+    .line 17
+    .line 18
+    iget p1, v0, Landroid/graphics/Rect;->top:I
+
+    .line 19
+    .line 20
+    sub-int/2addr p1, p2
+
+    .line 21
+    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+
+    .line 22
+    .line 23
+    .line 24
+    move-result p0
+
+    .line 25
+    add-int/2addr p0, p3
+
+    .line 26
+    if-gt p1, p0, :cond_0
+
+    .line 27
+    .line 28
+    const/4 p0, 0x1
+
+    .line 29
+    return p0
+
+    .line 30
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 31
+    return p0
+.end method
+
+.method public final g([III)V
+    .locals 10
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    invoke-virtual {p0, v1, p2}, Landroid/view/View;->scrollBy(II)V
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v1
+
+    .line 13
+    sub-int v4, v1, v0
+
+    .line 14
+    .line 15
+    if-eqz p1, :cond_0
+
+    .line 16
+    .line 17
+    const/4 v0, 0x1
+
+    .line 18
+    aget v1, p1, v0
+
+    .line 19
+    .line 20
+    add-int/2addr v1, v4
+
+    .line 21
+    aput v1, p1, v0
+
+    .line 22
+    .line 23
+    :cond_0
+    sub-int v6, p2, v4
+
+    .line 24
+    .line 25
+    const/4 v5, 0x0
+
+    .line 26
+    const/4 v7, 0x0
+
+    .line 27
+    iget-object v2, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
+
+    .line 28
+    .line 29
+    const/4 v3, 0x0
+
+    .line 30
+    move-object v9, p1
+
+    .line 31
+    move v8, p3
+
+    .line 32
+    invoke-virtual/range {v2 .. v9}, Ltu1;->tfhs(IIII[II[I)Z
+
+    .line 33
+    .line 34
+    .line 35
+    return-void
 .end method
 
 .method public getBottomFadingEdgeStrength()F
     .locals 5
 
+    .line 1
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
+    .line 2
+    .line 3
+    .line 4
     move-result v0
 
+    .line 5
     if-nez v0, :cond_0
 
-    const/4 v0, 0x0
+    .line 6
+    .line 7
+    const/4 p0, 0x0
 
-    return v0
+    .line 8
+    return p0
 
+    .line 9
     :cond_0
     const/4 v0, 0x0
 
+    .line 10
     invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
+    .line 11
+    .line 12
+    .line 13
     move-result-object v0
 
+    .line 14
     invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
+    .line 15
+    .line 16
+    .line 17
     move-result-object v1
 
+    .line 18
     check-cast v1, Landroid/widget/FrameLayout$LayoutParams;
 
+    .line 19
+    .line 20
     invoke-virtual {p0}, Landroid/view/View;->getVerticalFadingEdgeLength()I
 
+    .line 21
+    .line 22
+    .line 23
     move-result v2
 
+    .line 24
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
+    .line 25
+    .line 26
+    .line 27
     move-result v3
 
+    .line 28
     invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
 
+    .line 29
+    .line 30
+    .line 31
     move-result v4
 
+    .line 32
     sub-int/2addr v3, v4
 
+    .line 33
     invoke-virtual {v0}, Landroid/view/View;->getBottom()I
 
+    .line 34
+    .line 35
+    .line 36
     move-result v0
 
+    .line 37
     iget v1, v1, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
+    .line 38
+    .line 39
     add-int/2addr v0, v1
 
+    .line 40
     invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
 
-    move-result v1
+    .line 41
+    .line 42
+    .line 43
+    move-result p0
 
-    sub-int/2addr v0, v1
+    .line 44
+    sub-int/2addr v0, p0
 
+    .line 45
     sub-int/2addr v0, v3
 
+    .line 46
     if-ge v0, v2, :cond_1
 
-    int-to-float v0, v0
+    .line 47
+    .line 48
+    int-to-float p0, v0
 
-    int-to-float v1, v2
+    .line 49
+    int-to-float v0, v2
 
-    div-float/2addr v0, v1
+    .line 50
+    div-float/2addr p0, v0
 
-    return v0
+    .line 51
+    return p0
 
+    .line 52
     :cond_1
-    const/high16 v0, 0x3f800000    # 1.0f
+    const/high16 p0, 0x3f800000    # 1.0f
 
-    return v0
+    .line 53
+    .line 54
+    return p0
 .end method
 
 .method public getMaxScrollAmount()I
-    .locals 2
+    .locals 1
 
+    .line 1
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
-    move-result v0
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
 
-    int-to-float v0, v0
+    .line 5
+    int-to-float p0, p0
 
-    const/high16 v1, 0x3f000000    # 0.5f
+    .line 6
+    const/high16 v0, 0x3f000000    # 0.5f
 
-    mul-float/2addr v0, v1
+    .line 7
+    .line 8
+    mul-float/2addr p0, v0
 
-    float-to-int v0, v0
+    .line 9
+    float-to-int p0, p0
 
-    return v0
+    .line 10
+    return p0
 .end method
 
 .method public getNestedScrollAxes()I
-    .locals 2
+    .locals 1
 
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->F:LO1/j;
+    .line 1
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->w:Lwu1;
 
-    iget v1, v0, LO1/j;->b:I
+    .line 2
+    .line 3
+    iget v0, p0, Lwu1;->xwzp:I
 
-    iget v0, v0, LO1/j;->c:I
+    .line 4
+    .line 5
+    iget p0, p0, Lwu1;->rqym:I
 
-    or-int/2addr v0, v1
+    .line 6
+    .line 7
+    or-int/2addr p0, v0
 
-    return v0
+    .line 8
+    return p0
 .end method
 
 .method public getScrollRange()I
     .locals 4
 
+    .line 1
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
+    .line 2
+    .line 3
+    .line 4
     move-result v0
 
+    .line 5
     const/4 v1, 0x0
 
+    .line 6
     if-lez v0, :cond_0
 
+    .line 7
+    .line 8
     invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
+    .line 9
+    .line 10
+    .line 11
     move-result-object v0
 
+    .line 12
     invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
+    .line 13
+    .line 14
+    .line 15
     move-result-object v2
 
+    .line 16
     check-cast v2, Landroid/widget/FrameLayout$LayoutParams;
 
+    .line 17
+    .line 18
     invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
+    .line 19
+    .line 20
+    .line 21
     move-result v0
 
+    .line 22
     iget v3, v2, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
+    .line 23
+    .line 24
     add-int/2addr v0, v3
 
+    .line 25
     iget v2, v2, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
+    .line 26
+    .line 27
     add-int/2addr v0, v2
 
+    .line 28
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
+    .line 29
+    .line 30
+    .line 31
     move-result v2
 
+    .line 32
     invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
 
+    .line 33
+    .line 34
+    .line 35
     move-result v3
 
+    .line 36
     sub-int/2addr v2, v3
 
+    .line 37
     invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
 
-    move-result v3
+    .line 38
+    .line 39
+    .line 40
+    move-result p0
 
-    sub-int/2addr v2, v3
+    .line 41
+    sub-int/2addr v2, p0
 
+    .line 42
     sub-int/2addr v0, v2
 
+    .line 43
     invoke-static {v1, v0}, Ljava/lang/Math;->max(II)I
 
-    move-result v0
+    .line 44
+    .line 45
+    .line 46
+    move-result p0
 
-    return v0
+    .line 47
+    return p0
 
+    .line 48
     :cond_0
     return v1
 .end method
 
 .method public getTopFadingEdgeStrength()F
-    .locals 2
+    .locals 1
 
+    .line 1
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
+    .line 2
+    .line 3
+    .line 4
     move-result v0
 
+    .line 5
     if-nez v0, :cond_0
 
-    const/4 v0, 0x0
+    .line 6
+    .line 7
+    const/4 p0, 0x0
 
-    return v0
+    .line 8
+    return p0
 
+    .line 9
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getVerticalFadingEdgeLength()I
 
+    .line 10
+    .line 11
+    .line 12
     move-result v0
 
+    .line 13
     invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
 
-    move-result v1
+    .line 14
+    .line 15
+    .line 16
+    move-result p0
 
-    if-ge v1, v0, :cond_1
+    .line 17
+    if-ge p0, v0, :cond_1
 
-    int-to-float v1, v1
+    .line 18
+    .line 19
+    int-to-float p0, p0
 
+    .line 20
     int-to-float v0, v0
 
-    div-float/2addr v1, v0
+    .line 21
+    div-float/2addr p0, v0
 
-    return v1
+    .line 22
+    return p0
 
+    .line 23
     :cond_1
-    const/high16 v0, 0x3f800000    # 1.0f
+    const/high16 p0, 0x3f800000    # 1.0f
 
-    return v0
+    .line 24
+    .line 25
+    return p0
 .end method
 
 .method public getVerticalScrollFactorCompat()F
-    .locals 5
+    .locals 6
 
-    iget v0, p0, Landroidx/core/widget/NestedScrollView;->H:F
+    .line 1
+    iget v0, p0, Landroidx/core/widget/NestedScrollView;->y:F
 
+    .line 2
+    .line 3
     const/4 v1, 0x0
 
+    .line 4
     cmpl-float v0, v0, v1
 
+    .line 5
+    .line 6
     if-nez v0, :cond_1
 
+    .line 7
+    .line 8
     new-instance v0, Landroid/util/TypedValue;
 
+    .line 9
+    .line 10
     invoke-direct {v0}, Landroid/util/TypedValue;-><init>()V
 
+    .line 11
+    .line 12
+    .line 13
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v1
-
-    invoke-virtual {v1}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
-
+    .line 14
+    .line 15
+    .line 16
     move-result-object v2
 
-    const v3, 0x101004d
-
-    const/4 v4, 0x1
-
-    invoke-virtual {v2, v3, v0, v4}, Landroid/content/res/Resources$Theme;->resolveAttribute(ILandroid/util/TypedValue;Z)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_0
-
-    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Landroid/util/TypedValue;->getDimension(Landroid/util/DisplayMetrics;)F
-
-    move-result v0
-
-    iput v0, p0, Landroidx/core/widget/NestedScrollView;->H:F
-
-    goto :goto_0
-
-    :cond_0
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    const-string v1, "Expected theme to define listPreferredItemHeight."
-
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-
-    :cond_1
-    :goto_0
-    iget v0, p0, Landroidx/core/widget/NestedScrollView;->H:F
-
-    return v0
-.end method
-
-.method public final h(Landroid/graphics/Rect;)I
-    .locals 10
-
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
-
-    move-result v0
-
-    const/4 v1, 0x0
-
-    if-nez v0, :cond_0
-
-    return v1
-
-    :cond_0
-    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
-
-    move-result v0
-
-    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
-
-    move-result v2
-
-    add-int v3, v2, v0
-
-    invoke-virtual {p0}, Landroid/view/View;->getVerticalFadingEdgeLength()I
-
-    move-result v4
-
-    iget v5, p1, Landroid/graphics/Rect;->top:I
-
-    if-lez v5, :cond_1
-
-    add-int/2addr v2, v4
-
-    :cond_1
-    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    move-result-object v5
-
-    invoke-virtual {v5}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v6
-
-    check-cast v6, Landroid/widget/FrameLayout$LayoutParams;
-
-    iget v7, p1, Landroid/graphics/Rect;->bottom:I
-
-    invoke-virtual {v5}, Landroid/view/View;->getHeight()I
-
-    move-result v8
-
-    iget v9, v6, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
-
-    add-int/2addr v8, v9
-
-    iget v9, v6, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
-
-    add-int/2addr v8, v9
-
-    if-ge v7, v8, :cond_2
-
-    sub-int v4, v3, v4
-
-    goto :goto_0
-
-    :cond_2
-    move v4, v3
-
-    :goto_0
-    iget v7, p1, Landroid/graphics/Rect;->bottom:I
-
-    if-le v7, v4, :cond_4
-
-    iget v8, p1, Landroid/graphics/Rect;->top:I
-
-    if-le v8, v2, :cond_4
-
-    invoke-virtual {p1}, Landroid/graphics/Rect;->height()I
-
-    move-result v1
-
-    if-le v1, v0, :cond_3
-
-    iget p1, p1, Landroid/graphics/Rect;->top:I
-
-    sub-int/2addr p1, v2
-
-    goto :goto_1
-
-    :cond_3
-    iget p1, p1, Landroid/graphics/Rect;->bottom:I
-
-    sub-int/2addr p1, v4
-
-    :goto_1
-    invoke-virtual {v5}, Landroid/view/View;->getBottom()I
-
-    move-result v0
-
-    iget v1, v6, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
-
-    add-int/2addr v0, v1
-
-    sub-int/2addr v0, v3
-
-    invoke-static {p1, v0}, Ljava/lang/Math;->min(II)I
-
-    move-result p1
-
-    return p1
-
-    :cond_4
-    iget v3, p1, Landroid/graphics/Rect;->top:I
-
-    if-ge v3, v2, :cond_6
-
-    if-ge v7, v4, :cond_6
-
-    invoke-virtual {p1}, Landroid/graphics/Rect;->height()I
-
+    .line 17
+    invoke-virtual {v2}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v3
+
+    .line 21
+    const v4, 0x101004d
+
+    .line 22
+    .line 23
+    .line 24
+    const/4 v5, 0x1
+
+    .line 25
+    invoke-virtual {v3, v4, v0, v5}, Landroid/content/res/Resources$Theme;->resolveAttribute(ILandroid/util/TypedValue;Z)Z
+
+    .line 26
+    .line 27
+    .line 28
     move-result v3
 
-    if-le v3, v0, :cond_5
+    .line 29
+    if-eqz v3, :cond_0
 
-    iget p1, p1, Landroid/graphics/Rect;->bottom:I
+    .line 30
+    .line 31
+    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    sub-int/2addr v4, p1
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v1
 
-    sub-int/2addr v1, v4
+    .line 35
+    invoke-virtual {v1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
-    goto :goto_2
+    .line 36
+    .line 37
+    .line 38
+    move-result-object v1
 
-    :cond_5
-    iget p1, p1, Landroid/graphics/Rect;->top:I
+    .line 39
+    invoke-virtual {v0, v1}, Landroid/util/TypedValue;->getDimension(Landroid/util/DisplayMetrics;)F
 
-    sub-int/2addr v2, p1
+    .line 40
+    .line 41
+    .line 42
+    move-result v0
 
-    sub-int/2addr v1, v2
+    .line 43
+    iput v0, p0, Landroidx/core/widget/NestedScrollView;->y:F
 
-    :goto_2
-    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+    .line 44
+    .line 45
+    goto :goto_0
 
-    move-result p1
+    .line 46
+    :cond_0
+    const-string p0, "Expected theme to define listPreferredItemHeight."
 
-    neg-int p1, p1
+    .line 47
+    .line 48
+    invoke-static {p0}, Ls30;->o(Ljava/lang/String;)V
 
-    invoke-static {v1, p1}, Ljava/lang/Math;->max(II)I
-
-    move-result p1
-
-    return p1
-
-    :cond_6
+    .line 49
+    .line 50
+    .line 51
     return v1
+
+    .line 52
+    :cond_1
+    :goto_0
+    iget p0, p0, Landroidx/core/widget/NestedScrollView;->y:F
+
+    .line 53
+    .line 54
+    return p0
+.end method
+
+.method public final h(Landroid/view/MotionEvent;)V
+    .locals 3
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionIndex()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getPointerId(I)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v1
+
+    .line 9
+    iget v2, p0, Landroidx/core/widget/NestedScrollView;->q:I
+
+    .line 10
+    .line 11
+    if-ne v1, v2, :cond_1
+
+    .line 12
+    .line 13
+    if-nez v0, :cond_0
+
+    .line 14
+    .line 15
+    const/4 v0, 0x1
+
+    .line 16
+    goto :goto_0
+
+    .line 17
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 18
+    :goto_0
+    invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getY(I)F
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v1
+
+    .line 22
+    float-to-int v1, v1
+
+    .line 23
+    iput v1, p0, Landroidx/core/widget/NestedScrollView;->f:I
+
+    .line 24
+    .line 25
+    invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getPointerId(I)I
+
+    .line 26
+    .line 27
+    .line 28
+    move-result p1
+
+    .line 29
+    iput p1, p0, Landroidx/core/widget/NestedScrollView;->q:I
+
+    .line 30
+    .line 31
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
+
+    .line 32
+    .line 33
+    if-eqz p0, :cond_1
+
+    .line 34
+    .line 35
+    invoke-virtual {p0}, Landroid/view/VelocityTracker;->clear()V
+
+    .line 36
+    .line 37
+    .line 38
+    :cond_1
+    return-void
 .end method
 
 .method public final hasNestedScrollingParent()Z
-    .locals 2
+    .locals 1
 
+    .line 1
     const/4 v0, 0x0
 
-    iget-object v1, p0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
+    .line 2
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
 
-    invoke-virtual {v1, v0}, La1/g;->f(I)Z
+    .line 3
+    .line 4
+    invoke-virtual {p0, v0}, Ltu1;->cjea(I)Z
 
-    move-result v0
+    .line 5
+    .line 6
+    .line 7
+    move-result p0
 
-    return v0
+    .line 8
+    return p0
 .end method
 
-.method public final i(I)V
-    .locals 12
+.method public final i(IIII)Z
+    .locals 9
 
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->getOverScrollMode()I
 
+    .line 2
+    .line 3
+    .line 4
     move-result v0
 
-    if-lez v0, :cond_0
+    .line 5
+    invoke-super {p0}, Landroid/view/View;->computeHorizontalScrollRange()I
 
-    invoke-virtual {p0}, Landroid/view/View;->getScrollX()I
+    .line 6
+    .line 7
+    .line 8
+    invoke-super {p0}, Landroid/view/View;->computeHorizontalScrollExtent()I
 
-    move-result v2
+    .line 9
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Landroidx/core/widget/NestedScrollView;->computeVerticalScrollRange()I
 
-    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+    .line 12
+    .line 13
+    .line 14
+    invoke-super {p0}, Landroid/view/View;->computeVerticalScrollExtent()I
 
-    move-result v3
+    .line 15
+    .line 16
+    .line 17
+    const/4 v1, 0x1
 
-    const/4 v10, 0x0
+    .line 18
+    add-int/2addr p3, p1
 
-    const/4 v11, 0x0
+    .line 19
+    const/4 p1, 0x0
 
-    iget-object v1, p0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
+    .line 20
+    if-lez p2, :cond_0
 
-    const/4 v4, 0x0
+    .line 21
+    .line 22
+    :goto_0
+    move v3, p1
 
-    const/4 v6, 0x0
+    .line 23
+    move p2, v1
 
+    .line 24
+    goto :goto_1
+
+    .line 25
+    :cond_0
+    if-gez p2, :cond_1
+
+    .line 26
+    .line 27
+    goto :goto_0
+
+    .line 28
+    :cond_1
+    move v3, p2
+
+    .line 29
+    move p2, p1
+
+    .line 30
+    :goto_1
+    if-le p3, p4, :cond_2
+
+    .line 31
+    .line 32
+    move v4, p4
+
+    .line 33
+    :goto_2
+    move p3, v1
+
+    .line 34
+    goto :goto_3
+
+    .line 35
+    :cond_2
+    if-gez p3, :cond_3
+
+    .line 36
+    .line 37
+    move v4, p1
+
+    .line 38
+    goto :goto_2
+
+    .line 39
+    :cond_3
+    move v4, p3
+
+    .line 40
+    move p3, p1
+
+    .line 41
+    :goto_3
+    if-eqz p3, :cond_4
+
+    .line 42
+    .line 43
+    iget-object p4, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
+
+    .line 44
+    .line 45
+    invoke-virtual {p4, v1}, Ltu1;->cjea(I)Z
+
+    .line 46
+    .line 47
+    .line 48
+    move-result p4
+
+    .line 49
+    if-nez p4, :cond_4
+
+    .line 50
+    .line 51
     const/4 v7, 0x0
 
-    const/high16 v8, -0x80000000
+    .line 52
+    invoke-virtual {p0}, Landroidx/core/widget/NestedScrollView;->getScrollRange()I
 
-    const v9, 0x7fffffff
+    .line 53
+    .line 54
+    .line 55
+    move-result v8
 
-    move v5, p1
+    .line 56
+    iget-object v2, p0, Landroidx/core/widget/NestedScrollView;->b:Landroid/widget/OverScroller;
 
-    invoke-virtual/range {v1 .. v11}, Landroid/widget/OverScroller;->fling(IIIIIIIIII)V
+    .line 57
+    .line 58
+    const/4 v5, 0x0
 
-    const/4 p1, 0x1
+    .line 59
+    const/4 v6, 0x0
 
-    const/4 v0, 0x2
+    .line 60
+    invoke-virtual/range {v2 .. v8}, Landroid/widget/OverScroller;->springBack(IIIIII)Z
 
-    invoke-virtual {p0, v0, p1}, Landroidx/core/widget/NestedScrollView;->u(II)V
+    .line 61
+    .line 62
+    .line 63
+    :cond_4
+    invoke-super {p0, v3, v4}, Landroid/view/View;->scrollTo(II)V
 
-    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+    .line 64
+    .line 65
+    .line 66
+    if-nez p2, :cond_6
 
-    move-result p1
+    .line 67
+    .line 68
+    if-eqz p3, :cond_5
 
-    iput p1, p0, Landroidx/core/widget/NestedScrollView;->D:I
+    .line 69
+    .line 70
+    goto :goto_4
 
-    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
+    .line 71
+    :cond_5
+    return p1
 
-    :cond_0
-    return-void
+    .line 72
+    :cond_6
+    :goto_4
+    return v1
 .end method
 
 .method public final isNestedScrollingEnabled()Z
-    .locals 1
+    .locals 0
 
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
+    .line 1
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
 
-    iget-boolean v0, v0, La1/g;->d:Z
+    .line 2
+    .line 3
+    iget-boolean p0, p0, Ltu1;->tfhs:Z
 
-    return v0
+    .line 4
+    .line 5
+    return p0
 .end method
 
-.method public final j(I)Z
+.method public final j(I)V
     .locals 5
 
+    .line 1
     const/16 v0, 0x82
 
+    .line 2
+    .line 3
     const/4 v1, 0x0
 
+    .line 4
     const/4 v2, 0x1
 
+    .line 5
     if-ne p1, v0, :cond_0
 
+    .line 6
+    .line 7
     move v0, v2
 
+    .line 8
     goto :goto_0
 
+    .line 9
     :cond_0
     move v0, v1
 
+    .line 10
     :goto_0
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
+    .line 11
+    .line 12
+    .line 13
     move-result v3
 
-    iget-object v4, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/graphics/Rect;
+    .line 14
+    iget-object v4, p0, Landroidx/core/widget/NestedScrollView;->a:Landroid/graphics/Rect;
 
-    iput v1, v4, Landroid/graphics/Rect;->top:I
-
-    iput v3, v4, Landroid/graphics/Rect;->bottom:I
-
+    .line 15
+    .line 16
     if-eqz v0, :cond_1
 
+    .line 17
+    .line 18
+    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v0
+
+    .line 22
+    add-int/2addr v0, v3
+
+    .line 23
+    iput v0, v4, Landroid/graphics/Rect;->top:I
+
+    .line 24
+    .line 25
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
+    .line 26
+    .line 27
+    .line 28
     move-result v0
 
-    if-lez v0, :cond_1
+    .line 29
+    if-lez v0, :cond_2
 
+    .line 30
+    .line 31
     sub-int/2addr v0, v2
 
+    .line 32
     invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
+    .line 33
+    .line 34
+    .line 35
     move-result-object v0
 
+    .line 36
     invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
+    .line 37
+    .line 38
+    .line 39
     move-result-object v1
 
+    .line 40
     check-cast v1, Landroid/widget/FrameLayout$LayoutParams;
 
+    .line 41
+    .line 42
     invoke-virtual {v0}, Landroid/view/View;->getBottom()I
 
+    .line 43
+    .line 44
+    .line 45
     move-result v0
 
+    .line 46
     iget v1, v1, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
+    .line 47
+    .line 48
     add-int/2addr v0, v1
 
+    .line 49
     invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
 
+    .line 50
+    .line 51
+    .line 52
     move-result v1
 
+    .line 53
     add-int/2addr v1, v0
 
-    iput v1, v4, Landroid/graphics/Rect;->bottom:I
-
-    sub-int/2addr v1, v3
-
-    iput v1, v4, Landroid/graphics/Rect;->top:I
-
-    :cond_1
+    .line 54
     iget v0, v4, Landroid/graphics/Rect;->top:I
 
-    iget v1, v4, Landroid/graphics/Rect;->bottom:I
+    .line 55
+    .line 56
+    add-int/2addr v0, v3
 
-    invoke-virtual {p0, p1, v0, v1}, Landroidx/core/widget/NestedScrollView;->q(III)Z
+    .line 57
+    if-le v0, v1, :cond_2
 
-    move-result p1
+    .line 58
+    .line 59
+    sub-int/2addr v1, v3
 
-    return p1
-.end method
+    .line 60
+    iput v1, v4, Landroid/graphics/Rect;->top:I
 
-.method public final l(Landroid/view/View;II)Z
-    .locals 2
+    .line 61
+    .line 62
+    goto :goto_1
 
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/graphics/Rect;
-
-    invoke-virtual {p1, v0}, Landroid/view/View;->getDrawingRect(Landroid/graphics/Rect;)V
-
-    invoke-virtual {p0, p1, v0}, Landroid/view/ViewGroup;->offsetDescendantRectToMyCoords(Landroid/view/View;Landroid/graphics/Rect;)V
-
-    iget p1, v0, Landroid/graphics/Rect;->bottom:I
-
-    add-int/2addr p1, p2
-
+    .line 63
+    :cond_1
     invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
 
-    move-result v1
-
-    if-lt p1, v1, :cond_0
-
-    iget p1, v0, Landroid/graphics/Rect;->top:I
-
-    sub-int/2addr p1, p2
-
-    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
-
-    move-result p2
-
-    add-int/2addr p2, p3
-
-    if-gt p1, p2, :cond_0
-
-    const/4 p1, 0x1
-
-    return p1
-
-    :cond_0
-    const/4 p1, 0x0
-
-    return p1
-.end method
-
-.method public final m(II[I)V
-    .locals 10
-
-    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
-
+    .line 64
+    .line 65
+    .line 66
     move-result v0
 
-    const/4 v1, 0x0
+    .line 67
+    sub-int/2addr v0, v3
 
-    invoke-virtual {p0, v1, p1}, Landroid/view/View;->scrollBy(II)V
+    .line 68
+    iput v0, v4, Landroid/graphics/Rect;->top:I
 
-    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+    .line 69
+    .line 70
+    if-gez v0, :cond_2
 
-    move-result v1
+    .line 71
+    .line 72
+    iput v1, v4, Landroid/graphics/Rect;->top:I
 
-    sub-int v4, v1, v0
+    .line 73
+    .line 74
+    :cond_2
+    :goto_1
+    iget v0, v4, Landroid/graphics/Rect;->top:I
 
-    if-eqz p3, :cond_0
+    .line 75
+    .line 76
+    add-int/2addr v3, v0
 
-    const/4 v0, 0x1
+    .line 77
+    iput v3, v4, Landroid/graphics/Rect;->bottom:I
 
-    aget v1, p3, v0
+    .line 78
+    .line 79
+    invoke-virtual {p0, p1, v0, v3}, Landroidx/core/widget/NestedScrollView;->k(III)Z
 
-    add-int/2addr v1, v4
-
-    aput v1, p3, v0
-
-    :cond_0
-    sub-int v6, p1, v4
-
-    const/4 v5, 0x0
-
-    const/4 v7, 0x0
-
-    iget-object v2, p0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
-
-    const/4 v3, 0x0
-
-    move v8, p2
-
-    move-object v9, p3
-
-    invoke-virtual/range {v2 .. v9}, La1/g;->d(IIII[II[I)Z
-
+    .line 80
+    .line 81
+    .line 82
     return-void
 .end method
 
-.method public final measureChild(Landroid/view/View;II)V
-    .locals 2
+.method public final k(III)Z
+    .locals 18
 
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    .line 1
+    move/from16 v0, p1
 
-    move-result-object p3
+    .line 2
+    .line 3
+    move/from16 v1, p2
 
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
+    .line 4
+    .line 5
+    move/from16 v2, p3
 
-    move-result v0
+    .line 6
+    .line 7
+    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
 
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
+    .line 8
+    .line 9
+    .line 10
+    move-result v3
 
+    .line 11
+    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getScrollY()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v4
+
+    .line 15
+    add-int/2addr v3, v4
+
+    .line 16
+    const/16 v5, 0x21
+
+    .line 17
+    .line 18
+    if-ne v0, v5, :cond_0
+
+    .line 19
+    .line 20
+    const/4 v5, 0x1
+
+    .line 21
+    goto :goto_0
+
+    .line 22
+    :cond_0
+    const/4 v5, 0x0
+
+    .line 23
+    :goto_0
+    const/4 v8, 0x2
+
+    .line 24
+    move-object/from16 v9, p0
+
+    .line 25
+    .line 26
+    invoke-virtual {v9, v8}, Landroid/view/View;->getFocusables(I)Ljava/util/ArrayList;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object v8
+
+    .line 30
+    invoke-interface {v8}, Ljava/util/List;->size()I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v10
+
+    .line 34
+    const/4 v11, 0x0
+
+    .line 35
+    const/4 v12, 0x0
+
+    .line 36
+    const/4 v13, 0x0
+
+    .line 37
+    :goto_1
+    if-ge v12, v10, :cond_9
+
+    .line 38
+    .line 39
+    invoke-interface {v8, v12}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v14
+
+    .line 43
+    check-cast v14, Landroid/view/View;
+
+    .line 44
+    .line 45
+    invoke-virtual {v14}, Landroid/view/View;->getTop()I
+
+    .line 46
+    .line 47
+    .line 48
+    move-result v15
+
+    .line 49
+    invoke-virtual {v14}, Landroid/view/View;->getBottom()I
+
+    .line 50
+    .line 51
+    .line 52
+    move-result v6
+
+    .line 53
+    if-ge v1, v6, :cond_8
+
+    .line 54
+    .line 55
+    if-ge v15, v2, :cond_8
+
+    .line 56
+    .line 57
+    if-ge v1, v15, :cond_1
+
+    .line 58
+    .line 59
+    if-ge v6, v2, :cond_1
+
+    .line 60
+    .line 61
+    const/16 v17, 0x1
+
+    .line 62
+    .line 63
+    goto :goto_2
+
+    .line 64
+    :cond_1
+    const/16 v17, 0x0
+
+    .line 65
+    .line 66
+    :goto_2
+    if-nez v11, :cond_2
+
+    .line 67
+    .line 68
+    move-object v11, v14
+
+    .line 69
+    move/from16 v13, v17
+
+    .line 70
+    .line 71
+    goto :goto_5
+
+    .line 72
+    :cond_2
+    if-eqz v5, :cond_3
+
+    .line 73
+    .line 74
+    invoke-virtual {v11}, Landroid/view/View;->getTop()I
+
+    .line 75
+    .line 76
+    .line 77
+    move-result v7
+
+    .line 78
+    if-lt v15, v7, :cond_4
+
+    .line 79
+    .line 80
+    :cond_3
+    if-nez v5, :cond_5
+
+    .line 81
+    .line 82
+    invoke-virtual {v11}, Landroid/view/View;->getBottom()I
+
+    .line 83
+    .line 84
+    .line 85
+    move-result v7
+
+    .line 86
+    if-le v6, v7, :cond_5
+
+    .line 87
+    .line 88
+    :cond_4
+    const/4 v6, 0x1
+
+    .line 89
+    goto :goto_3
+
+    .line 90
+    :cond_5
+    const/4 v6, 0x0
+
+    .line 91
+    :goto_3
+    if-eqz v13, :cond_6
+
+    .line 92
+    .line 93
+    if-eqz v17, :cond_8
+
+    .line 94
+    .line 95
+    if-eqz v6, :cond_8
+
+    .line 96
+    .line 97
+    goto :goto_4
+
+    .line 98
+    :cond_6
+    if-eqz v17, :cond_7
+
+    .line 99
+    .line 100
+    move-object v11, v14
+
+    .line 101
+    const/4 v13, 0x1
+
+    .line 102
+    goto :goto_5
+
+    .line 103
+    :cond_7
+    if-eqz v6, :cond_8
+
+    .line 104
+    .line 105
+    :goto_4
+    move-object v11, v14
+
+    .line 106
+    :cond_8
+    :goto_5
+    add-int/lit8 v12, v12, 0x1
+
+    .line 107
+    .line 108
+    goto :goto_1
+
+    .line 109
+    :cond_9
+    if-nez v11, :cond_a
+
+    .line 110
+    .line 111
+    move-object v6, v9
+
+    .line 112
+    goto :goto_6
+
+    .line 113
+    :cond_a
+    move-object v6, v11
+
+    .line 114
+    :goto_6
+    if-lt v1, v4, :cond_b
+
+    .line 115
+    .line 116
+    if-gt v2, v3, :cond_b
+
+    .line 117
+    .line 118
+    const/16 v16, 0x0
+
+    .line 119
+    .line 120
+    goto :goto_9
+
+    .line 121
+    :cond_b
+    if-eqz v5, :cond_c
+
+    .line 122
+    .line 123
+    sub-int/2addr v1, v4
+
+    .line 124
+    :goto_7
+    move v10, v1
+
+    .line 125
+    goto :goto_8
+
+    .line 126
+    :cond_c
+    sub-int v1, v2, v3
+
+    .line 127
+    .line 128
+    goto :goto_7
+
+    .line 129
+    :goto_8
+    const/4 v11, -0x1
+
+    .line 130
+    const/4 v12, 0x0
+
+    .line 131
+    const/4 v13, 0x0
+
+    .line 132
+    const/4 v14, 0x1
+
+    .line 133
+    const/4 v15, 0x1
+
+    .line 134
+    invoke-virtual/range {v9 .. v15}, Landroidx/core/widget/NestedScrollView;->l(IILandroid/view/MotionEvent;IIZ)I
+
+    .line 135
+    .line 136
+    .line 137
+    const/16 v16, 0x1
+
+    .line 138
+    .line 139
+    :goto_9
+    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->findFocus()Landroid/view/View;
+
+    .line 140
+    .line 141
+    .line 142
+    move-result-object v1
+
+    .line 143
+    if-eq v6, v1, :cond_d
+
+    .line 144
+    .line 145
+    invoke-virtual {v6, v0}, Landroid/view/View;->requestFocus(I)Z
+
+    .line 146
+    .line 147
+    .line 148
+    :cond_d
+    return v16
+.end method
+
+.method public final l(IILandroid/view/MotionEvent;IIZ)I
+    .locals 20
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    move/from16 v1, p2
+
+    .line 4
+    .line 5
+    move/from16 v2, p4
+
+    .line 6
+    .line 7
+    move/from16 v9, p5
+
+    .line 8
+    .line 9
+    iget-object v10, v0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
+
+    .line 10
+    .line 11
+    const/4 v11, 0x1
+
+    .line 12
+    if-ne v9, v11, :cond_0
+
+    .line 13
+    .line 14
+    const/4 v3, 0x2
+
+    .line 15
+    invoke-virtual {v10, v3, v9}, Ltu1;->mpow(II)Z
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_0
+    iget-object v5, v0, Landroidx/core/widget/NestedScrollView;->r:[I
+
+    .line 19
+    .line 20
+    iget-object v3, v0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
+
+    .line 21
+    .line 22
+    iget-object v4, v0, Landroidx/core/widget/NestedScrollView;->s:[I
+
+    .line 23
+    .line 24
+    const/4 v6, 0x0
+
+    .line 25
+    move/from16 v7, p1
+
+    .line 26
+    .line 27
+    move v8, v9
+
+    .line 28
+    invoke-virtual/range {v3 .. v8}, Ltu1;->nvkl([I[IIII)Z
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v3
+
+    .line 32
+    iget-object v12, v0, Landroidx/core/widget/NestedScrollView;->r:[I
+
+    .line 33
+    .line 34
+    iget-object v4, v0, Landroidx/core/widget/NestedScrollView;->s:[I
+
+    .line 35
+    .line 36
+    const/4 v13, 0x0
+
+    .line 37
+    if-eqz v3, :cond_1
+
+    .line 38
+    .line 39
+    aget v3, v4, v11
+
+    .line 40
+    .line 41
+    sub-int v3, p1, v3
+
+    .line 42
+    .line 43
+    aget v5, v12, v11
+
+    .line 44
+    .line 45
+    move v14, v3
+
+    .line 46
+    move v15, v5
+
+    .line 47
+    goto :goto_0
+
+    .line 48
+    :cond_1
+    move/from16 v14, p1
+
+    .line 49
+    .line 50
+    move v15, v13
+
+    .line 51
+    :goto_0
+    invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
+
+    .line 52
+    .line 53
+    .line 54
+    move-result v3
+
+    .line 55
+    invoke-virtual {v0}, Landroidx/core/widget/NestedScrollView;->getScrollRange()I
+
+    .line 56
+    .line 57
+    .line 58
+    move-result v5
+
+    .line 59
+    invoke-virtual {v0}, Landroid/view/View;->getOverScrollMode()I
+
+    .line 60
+    .line 61
+    .line 62
+    move-result v6
+
+    .line 63
+    if-eqz v6, :cond_2
+
+    .line 64
+    .line 65
+    if-ne v6, v11, :cond_3
+
+    .line 66
+    .line 67
+    invoke-virtual {v0}, Landroidx/core/widget/NestedScrollView;->getScrollRange()I
+
+    .line 68
+    .line 69
+    .line 70
+    move-result v6
+
+    .line 71
+    if-lez v6, :cond_3
+
+    .line 72
+    .line 73
+    :cond_2
+    if-nez p6, :cond_3
+
+    .line 74
+    .line 75
+    move/from16 v16, v11
+
+    .line 76
+    .line 77
+    goto :goto_1
+
+    .line 78
+    :cond_3
+    move/from16 v16, v13
+
+    .line 79
+    .line 80
+    :goto_1
+    invoke-virtual {v0, v14, v13, v3, v5}, Landroidx/core/widget/NestedScrollView;->i(IIII)Z
+
+    .line 81
+    .line 82
+    .line 83
+    move-result v6
+
+    .line 84
+    if-eqz v6, :cond_4
+
+    .line 85
+    .line 86
+    invoke-virtual {v10, v9}, Ltu1;->cjea(I)Z
+
+    .line 87
+    .line 88
+    .line 89
+    move-result v6
+
+    .line 90
+    if-nez v6, :cond_4
+
+    .line 91
+    .line 92
+    move/from16 v17, v11
+
+    .line 93
+    .line 94
+    goto :goto_2
+
+    .line 95
+    :cond_4
+    move/from16 v17, v13
+
+    .line 96
+    .line 97
+    :goto_2
+    invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
+
+    .line 98
+    .line 99
+    .line 100
+    move-result v6
+
+    .line 101
+    sub-int/2addr v6, v3
+
+    .line 102
+    if-eqz p3, :cond_5
+
+    .line 103
+    .line 104
+    if-eqz v6, :cond_5
+
+    .line 105
+    .line 106
+    invoke-direct {v0}, Landroidx/core/widget/NestedScrollView;->getScrollFeedbackProvider()Lfn2;
+
+    .line 107
+    .line 108
+    .line 109
+    move-result-object v7
+
+    .line 110
+    invoke-virtual/range {p3 .. p3}, Landroid/view/MotionEvent;->getDeviceId()I
+
+    .line 111
+    .line 112
+    .line 113
+    move-result v8
+
+    .line 114
+    invoke-virtual/range {p3 .. p3}, Landroid/view/MotionEvent;->getSource()I
+
+    .line 115
+    .line 116
+    .line 117
+    move-result v10
+
+    .line 118
+    iget-object v7, v7, Lfn2;->xwzp:Len2;
+
+    .line 119
+    .line 120
+    invoke-interface {v7, v8, v10, v1, v6}, Len2;->onScrollProgress(IIII)V
+
+    .line 121
+    .line 122
+    .line 123
+    :cond_5
+    sub-int v7, v14, v6
+
+    .line 124
+    .line 125
+    aput v13, v4, v11
+
+    .line 126
+    .line 127
+    move v8, v5
+
+    .line 128
+    move v5, v6
+
+    .line 129
+    const/4 v6, 0x0
+
+    .line 130
+    move v10, v3
+
+    .line 131
+    iget-object v3, v0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
+
+    .line 132
+    .line 133
+    move/from16 v18, v10
+
+    .line 134
+    .line 135
+    move-object v10, v4
+
+    .line 136
+    const/4 v4, 0x0
+
+    .line 137
+    move/from16 v19, v8
+
+    .line 138
+    .line 139
+    iget-object v8, v0, Landroidx/core/widget/NestedScrollView;->r:[I
+
+    .line 140
+    .line 141
+    move/from16 v13, v19
+
+    .line 142
+    .line 143
+    invoke-virtual/range {v3 .. v10}, Ltu1;->tfhs(IIII[II[I)Z
+
+    .line 144
+    .line 145
+    .line 146
+    aget v3, v12, v11
+
+    .line 147
+    .line 148
+    add-int/2addr v15, v3
+
+    .line 149
+    aget v3, v10, v11
+
+    .line 150
+    .line 151
+    sub-int/2addr v14, v3
+
+    .line 152
+    add-int v3, v18, v14
+
+    .line 153
+    .line 154
+    iget-object v4, v0, Landroidx/core/widget/NestedScrollView;->d:Landroid/widget/EdgeEffect;
+
+    .line 155
+    .line 156
+    iget-object v5, v0, Landroidx/core/widget/NestedScrollView;->c:Landroid/widget/EdgeEffect;
+
+    .line 157
+    .line 158
+    if-gez v3, :cond_8
+
+    .line 159
+    .line 160
+    if-eqz v16, :cond_7
+
+    .line 161
+    .line 162
+    neg-int v3, v14
+
+    .line 163
+    int-to-float v3, v3
+
+    .line 164
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+
+    .line 165
+    .line 166
+    .line 167
+    move-result v6
+
+    .line 168
+    int-to-float v6, v6
+
+    .line 169
+    div-float/2addr v3, v6
+
+    .line 170
+    int-to-float v2, v2
+
+    .line 171
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+
+    .line 172
+    .line 173
+    .line 174
+    move-result v6
+
+    .line 175
+    int-to-float v6, v6
+
+    .line 176
+    div-float/2addr v2, v6
+
+    .line 177
+    invoke-static {v5, v3, v2}, Lu61;->p(Landroid/widget/EdgeEffect;FF)F
+
+    .line 178
+    .line 179
+    .line 180
+    if-eqz p3, :cond_6
+
+    .line 181
+    .line 182
+    invoke-direct {v0}, Landroidx/core/widget/NestedScrollView;->getScrollFeedbackProvider()Lfn2;
+
+    .line 183
+    .line 184
+    .line 185
+    move-result-object v2
+
+    .line 186
+    invoke-virtual/range {p3 .. p3}, Landroid/view/MotionEvent;->getDeviceId()I
+
+    .line 187
+    .line 188
+    .line 189
+    move-result v3
+
+    .line 190
+    invoke-virtual/range {p3 .. p3}, Landroid/view/MotionEvent;->getSource()I
+
+    .line 191
+    .line 192
+    .line 193
+    move-result v6
+
+    .line 194
+    iget-object v2, v2, Lfn2;->xwzp:Len2;
+
+    .line 195
+    .line 196
+    invoke-interface {v2, v3, v6, v1, v11}, Len2;->onScrollLimit(IIIZ)V
+
+    .line 197
+    .line 198
+    .line 199
+    :cond_6
+    invoke-virtual {v4}, Landroid/widget/EdgeEffect;->isFinished()Z
+
+    .line 200
+    .line 201
+    .line 202
     move-result v1
 
-    add-int/2addr v1, v0
+    .line 203
+    if-nez v1, :cond_7
 
-    iget p3, p3, Landroid/view/ViewGroup$LayoutParams;->width:I
+    .line 204
+    .line 205
+    invoke-virtual {v4}, Landroid/widget/EdgeEffect;->onRelease()V
 
-    invoke-static {p2, v1, p3}, Landroid/view/ViewGroup;->getChildMeasureSpec(III)I
+    .line 206
+    .line 207
+    .line 208
+    :cond_7
+    const/4 v7, 0x0
 
+    .line 209
+    goto :goto_4
+
+    .line 210
+    :cond_8
+    if-le v3, v13, :cond_7
+
+    .line 211
+    .line 212
+    if-eqz v16, :cond_7
+
+    .line 213
+    .line 214
+    int-to-float v3, v14
+
+    .line 215
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+
+    .line 216
+    .line 217
+    .line 218
+    move-result v6
+
+    .line 219
+    int-to-float v6, v6
+
+    .line 220
+    div-float/2addr v3, v6
+
+    .line 221
+    int-to-float v2, v2
+
+    .line 222
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+
+    .line 223
+    .line 224
+    .line 225
+    move-result v6
+
+    .line 226
+    int-to-float v6, v6
+
+    .line 227
+    div-float/2addr v2, v6
+
+    .line 228
+    const/high16 v6, 0x3f800000    # 1.0f
+
+    .line 229
+    .line 230
+    sub-float/2addr v6, v2
+
+    .line 231
+    invoke-static {v4, v3, v6}, Lu61;->p(Landroid/widget/EdgeEffect;FF)F
+
+    .line 232
+    .line 233
+    .line 234
+    if-eqz p3, :cond_9
+
+    .line 235
+    .line 236
+    invoke-direct {v0}, Landroidx/core/widget/NestedScrollView;->getScrollFeedbackProvider()Lfn2;
+
+    .line 237
+    .line 238
+    .line 239
+    move-result-object v2
+
+    .line 240
+    invoke-virtual/range {p3 .. p3}, Landroid/view/MotionEvent;->getDeviceId()I
+
+    .line 241
+    .line 242
+    .line 243
+    move-result v3
+
+    .line 244
+    invoke-virtual/range {p3 .. p3}, Landroid/view/MotionEvent;->getSource()I
+
+    .line 245
+    .line 246
+    .line 247
+    move-result v6
+
+    .line 248
+    iget-object v2, v2, Lfn2;->xwzp:Len2;
+
+    .line 249
+    .line 250
+    const/4 v7, 0x0
+
+    .line 251
+    invoke-interface {v2, v3, v6, v1, v7}, Len2;->onScrollLimit(IIIZ)V
+
+    .line 252
+    .line 253
+    .line 254
+    goto :goto_3
+
+    .line 255
+    :cond_9
+    const/4 v7, 0x0
+
+    .line 256
+    :goto_3
+    invoke-virtual {v5}, Landroid/widget/EdgeEffect;->isFinished()Z
+
+    .line 257
+    .line 258
+    .line 259
+    move-result v1
+
+    .line 260
+    if-nez v1, :cond_a
+
+    .line 261
+    .line 262
+    invoke-virtual {v5}, Landroid/widget/EdgeEffect;->onRelease()V
+
+    .line 263
+    .line 264
+    .line 265
+    :cond_a
+    :goto_4
+    invoke-virtual {v5}, Landroid/widget/EdgeEffect;->isFinished()Z
+
+    .line 266
+    .line 267
+    .line 268
+    move-result v1
+
+    .line 269
+    if-eqz v1, :cond_c
+
+    .line 270
+    .line 271
+    invoke-virtual {v4}, Landroid/widget/EdgeEffect;->isFinished()Z
+
+    .line 272
+    .line 273
+    .line 274
+    move-result v1
+
+    .line 275
+    if-nez v1, :cond_b
+
+    .line 276
+    .line 277
+    goto :goto_5
+
+    .line 278
+    :cond_b
+    move/from16 v13, v17
+
+    .line 279
+    .line 280
+    goto :goto_6
+
+    .line 281
+    :cond_c
+    :goto_5
+    invoke-virtual {v0}, Landroid/view/View;->postInvalidateOnAnimation()V
+
+    .line 282
+    .line 283
+    .line 284
+    move v13, v7
+
+    .line 285
+    :goto_6
+    if-eqz v13, :cond_d
+
+    .line 286
+    .line 287
+    if-nez v9, :cond_d
+
+    .line 288
+    .line 289
+    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
+
+    .line 290
+    .line 291
+    if-eqz v1, :cond_d
+
+    .line 292
+    .line 293
+    invoke-virtual {v1}, Landroid/view/VelocityTracker;->clear()V
+
+    .line 294
+    .line 295
+    .line 296
+    :cond_d
+    if-ne v9, v11, :cond_e
+
+    .line 297
+    .line 298
+    invoke-virtual {v0, v9}, Landroidx/core/widget/NestedScrollView;->p(I)V
+
+    .line 299
+    .line 300
+    .line 301
+    invoke-virtual {v5}, Landroid/widget/EdgeEffect;->onRelease()V
+
+    .line 302
+    .line 303
+    .line 304
+    invoke-virtual {v4}, Landroid/widget/EdgeEffect;->onRelease()V
+
+    .line 305
+    .line 306
+    .line 307
+    :cond_e
+    return v15
+.end method
+
+.method public final m(Landroid/widget/EdgeEffect;I)Z
+    .locals 9
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-lez p2, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    invoke-static {p1}, Lu61;->e(Landroid/widget/EdgeEffect;)F
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p1
+
+    .line 9
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v1
+
+    .line 13
+    int-to-float v1, v1
+
+    .line 14
+    mul-float/2addr p1, v1
+
+    .line 15
+    neg-int p2, p2
+
+    .line 16
+    invoke-static {p2}, Ljava/lang/Math;->abs(I)I
+
+    .line 17
+    .line 18
+    .line 19
     move-result p2
 
-    const/4 p3, 0x0
+    .line 20
+    int-to-float p2, p2
 
-    invoke-static {p3, p3}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    .line 21
+    const v1, 0x3eb33333    # 0.35f
 
-    move-result p3
+    .line 22
+    .line 23
+    .line 24
+    mul-float/2addr p2, v1
 
-    invoke-virtual {p1, p2, p3}, Landroid/view/View;->measure(II)V
+    .line 25
+    const v1, 0x3c75c28f    # 0.015f
 
+    .line 26
+    .line 27
+    .line 28
+    iget p0, p0, Landroidx/core/widget/NestedScrollView;->cjea:F
+
+    .line 29
+    .line 30
+    mul-float/2addr p0, v1
+
+    .line 31
+    div-float/2addr p2, p0
+
+    .line 32
+    float-to-double v1, p2
+
+    .line 33
+    invoke-static {v1, v2}, Ljava/lang/Math;->log(D)D
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-wide v1
+
+    .line 37
+    sget p2, Landroidx/core/widget/NestedScrollView;->A:F
+
+    .line 38
+    .line 39
+    float-to-double v3, p2
+
+    .line 40
+    const-wide/high16 v5, 0x3ff0000000000000L    # 1.0
+
+    .line 41
+    .line 42
+    sub-double v5, v3, v5
+
+    .line 43
+    .line 44
+    float-to-double v7, p0
+
+    .line 45
+    div-double/2addr v3, v5
+
+    .line 46
+    mul-double/2addr v3, v1
+
+    .line 47
+    invoke-static {v3, v4}, Ljava/lang/Math;->exp(D)D
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-wide v1
+
+    .line 51
+    mul-double/2addr v1, v7
+
+    .line 52
+    double-to-float p0, v1
+
+    .line 53
+    cmpg-float p0, p0, p1
+
+    .line 54
+    .line 55
+    if-gez p0, :cond_1
+
+    .line 56
+    .line 57
+    return v0
+
+    .line 58
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 59
+    return p0
+.end method
+
+.method public final measureChild(Landroid/view/View;II)V
+    .locals 1
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p3
+
+    .line 5
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p0
+
+    .line 13
+    add-int/2addr p0, v0
+
+    .line 14
+    iget p3, p3, Landroid/view/ViewGroup$LayoutParams;->width:I
+
+    .line 15
+    .line 16
+    invoke-static {p2, p0, p3}, Landroid/view/ViewGroup;->getChildMeasureSpec(III)I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result p0
+
+    .line 20
+    const/4 p2, 0x0
+
+    .line 21
+    invoke-static {p2, p2}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    .line 22
+    .line 23
+    .line 24
+    move-result p2
+
+    .line 25
+    invoke-virtual {p1, p0, p2}, Landroid/view/View;->measure(II)V
+
+    .line 26
+    .line 27
+    .line 28
     return-void
 .end method
 
 .method public final measureChildWithMargins(Landroid/view/View;IIII)V
-    .locals 1
+    .locals 0
 
+    .line 1
     invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
+    .line 2
+    .line 3
+    .line 4
     move-result-object p4
 
+    .line 5
     check-cast p4, Landroid/view/ViewGroup$MarginLayoutParams;
 
+    .line 6
+    .line 7
     invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
 
+    .line 8
+    .line 9
+    .line 10
     move-result p5
 
+    .line 11
     invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
 
-    move-result v0
+    .line 12
+    .line 13
+    .line 14
+    move-result p0
 
-    add-int/2addr v0, p5
+    .line 15
+    add-int/2addr p0, p5
 
+    .line 16
     iget p5, p4, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
-    add-int/2addr v0, p5
+    .line 17
+    .line 18
+    add-int/2addr p0, p5
 
+    .line 19
     iget p5, p4, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
 
-    add-int/2addr v0, p5
+    .line 20
+    .line 21
+    add-int/2addr p0, p5
 
-    add-int/2addr v0, p3
+    .line 22
+    add-int/2addr p0, p3
 
+    .line 23
     iget p3, p4, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
 
-    invoke-static {p2, v0, p3}, Landroid/view/ViewGroup;->getChildMeasureSpec(III)I
+    .line 24
+    .line 25
+    invoke-static {p2, p0, p3}, Landroid/view/ViewGroup;->getChildMeasureSpec(III)I
 
+    .line 26
+    .line 27
+    .line 28
+    move-result p0
+
+    .line 29
+    iget p2, p4, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+
+    .line 30
+    .line 31
+    iget p3, p4, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+
+    .line 32
+    .line 33
+    add-int/2addr p2, p3
+
+    .line 34
+    const/4 p3, 0x0
+
+    .line 35
+    invoke-static {p2, p3}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    .line 36
+    .line 37
+    .line 38
     move-result p2
 
-    iget p3, p4, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+    .line 39
+    invoke-virtual {p1, p0, p2}, Landroid/view/View;->measure(II)V
 
-    iget p4, p4, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
-
-    add-int/2addr p3, p4
-
-    const/4 p4, 0x0
-
-    invoke-static {p3, p4}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result p3
-
-    invoke-virtual {p1, p2, p3}, Landroid/view/View;->measure(II)V
-
+    .line 40
+    .line 41
+    .line 42
     return-void
 .end method
 
-.method public final n(Landroid/view/MotionEvent;)V
-    .locals 3
+.method public final mpow(Landroid/view/View;IIIII)V
+    .locals 0
 
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionIndex()I
+    .line 1
+    const/4 p1, 0x0
 
+    .line 2
+    invoke-virtual {p0, p1, p5, p6}, Landroidx/core/widget/NestedScrollView;->g([III)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public final n(IIZ)V
+    .locals 9
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 2
+    .line 3
+    .line 4
     move-result v0
 
-    invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getPointerId(I)I
-
-    move-result v1
-
-    iget v2, p0, Landroidx/core/widget/NestedScrollView;->z:I
-
-    if-ne v1, v2, :cond_1
-
+    .line 5
     if-nez v0, :cond_0
 
-    const/4 v0, 0x1
+    .line 6
+    .line 7
+    return-void
 
+    .line 8
+    :cond_0
+    invoke-static {}, Landroid/view/animation/AnimationUtils;->currentAnimationTimeMillis()J
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-wide v0
+
+    .line 12
+    iget-wide v2, p0, Landroidx/core/widget/NestedScrollView;->mpow:J
+
+    .line 13
+    .line 14
+    sub-long/2addr v0, v2
+
+    .line 15
+    const-wide/16 v2, 0xfa
+
+    .line 16
+    .line 17
+    cmp-long v0, v0, v2
+
+    .line 18
+    .line 19
+    const/4 v1, 0x1
+
+    .line 20
+    if-lez v0, :cond_2
+
+    .line 21
+    .line 22
+    const/4 p1, 0x0
+
+    .line 23
+    invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v0
+
+    .line 27
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v2
+
+    .line 31
+    check-cast v2, Landroid/widget/FrameLayout$LayoutParams;
+
+    .line 32
+    .line 33
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+
+    .line 34
+    .line 35
+    .line 36
+    move-result v0
+
+    .line 37
+    iget v3, v2, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+
+    .line 38
+    .line 39
+    add-int/2addr v0, v3
+
+    .line 40
+    iget v2, v2, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
+
+    .line 41
+    .line 42
+    add-int/2addr v0, v2
+
+    .line 43
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    .line 44
+    .line 45
+    .line 46
+    move-result v2
+
+    .line 47
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
+
+    .line 48
+    .line 49
+    .line 50
+    move-result v3
+
+    .line 51
+    sub-int/2addr v2, v3
+
+    .line 52
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
+
+    .line 53
+    .line 54
+    .line 55
+    move-result v3
+
+    .line 56
+    sub-int/2addr v2, v3
+
+    .line 57
+    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+
+    .line 58
+    .line 59
+    .line 60
+    move-result v5
+
+    .line 61
+    sub-int/2addr v0, v2
+
+    .line 62
+    invoke-static {p1, v0}, Ljava/lang/Math;->max(II)I
+
+    .line 63
+    .line 64
+    .line 65
+    move-result v0
+
+    .line 66
+    add-int/2addr p2, v5
+
+    .line 67
+    invoke-static {p2, v0}, Ljava/lang/Math;->min(II)I
+
+    .line 68
+    .line 69
+    .line 70
+    move-result p2
+
+    .line 71
+    invoke-static {p1, p2}, Ljava/lang/Math;->max(II)I
+
+    .line 72
+    .line 73
+    .line 74
+    move-result p1
+
+    .line 75
+    sub-int v7, p1, v5
+
+    .line 76
+    .line 77
+    invoke-virtual {p0}, Landroid/view/View;->getScrollX()I
+
+    .line 78
+    .line 79
+    .line 80
+    move-result v4
+
+    .line 81
+    const/4 v6, 0x0
+
+    .line 82
+    iget-object v3, p0, Landroidx/core/widget/NestedScrollView;->b:Landroid/widget/OverScroller;
+
+    .line 83
+    .line 84
+    const/16 v8, 0xfa
+
+    .line 85
+    .line 86
+    invoke-virtual/range {v3 .. v8}, Landroid/widget/OverScroller;->startScroll(IIIII)V
+
+    .line 87
+    .line 88
+    .line 89
+    if-eqz p3, :cond_1
+
+    .line 90
+    .line 91
+    const/4 p1, 0x2
+
+    .line 92
+    iget-object p2, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
+
+    .line 93
+    .line 94
+    invoke-virtual {p2, p1, v1}, Ltu1;->mpow(II)Z
+
+    .line 95
+    .line 96
+    .line 97
     goto :goto_0
 
+    .line 98
+    :cond_1
+    invoke-virtual {p0, v1}, Landroidx/core/widget/NestedScrollView;->p(I)V
+
+    .line 99
+    .line 100
+    .line 101
+    :goto_0
+    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+
+    .line 102
+    .line 103
+    .line 104
+    move-result p1
+
+    .line 105
+    iput p1, p0, Landroidx/core/widget/NestedScrollView;->u:I
+
+    .line 106
+    .line 107
+    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
+
+    .line 108
+    .line 109
+    .line 110
+    goto :goto_1
+
+    .line 111
+    :cond_2
+    iget-object p3, p0, Landroidx/core/widget/NestedScrollView;->b:Landroid/widget/OverScroller;
+
+    .line 112
+    .line 113
+    invoke-virtual {p3}, Landroid/widget/OverScroller;->isFinished()Z
+
+    .line 114
+    .line 115
+    .line 116
+    move-result v0
+
+    .line 117
+    if-nez v0, :cond_3
+
+    .line 118
+    .line 119
+    invoke-virtual {p3}, Landroid/widget/OverScroller;->abortAnimation()V
+
+    .line 120
+    .line 121
+    .line 122
+    invoke-virtual {p0, v1}, Landroidx/core/widget/NestedScrollView;->p(I)V
+
+    .line 123
+    .line 124
+    .line 125
+    :cond_3
+    invoke-virtual {p0, p1, p2}, Landroid/view/View;->scrollBy(II)V
+
+    .line 126
+    .line 127
+    .line 128
+    :goto_1
+    invoke-static {}, Landroid/view/animation/AnimationUtils;->currentAnimationTimeMillis()J
+
+    .line 129
+    .line 130
+    .line 131
+    move-result-wide p1
+
+    .line 132
+    iput-wide p1, p0, Landroidx/core/widget/NestedScrollView;->mpow:J
+
+    .line 133
+    .line 134
+    return-void
+.end method
+
+.method public final nvkl(Landroid/view/View;II[II)V
+    .locals 0
+
+    .line 1
+    move-object p1, p4
+
+    .line 2
+    move p4, p3
+
+    .line 3
+    move p3, p2
+
+    .line 4
+    const/4 p2, 0x0
+
+    .line 5
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
+
+    .line 6
+    .line 7
+    invoke-virtual/range {p0 .. p5}, Ltu1;->nvkl([I[IIII)Z
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public final o(Landroid/view/MotionEvent;)Z
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->c:Landroid/widget/EdgeEffect;
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lu61;->e(Landroid/widget/EdgeEffect;)F
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v1
+
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    cmpl-float v1, v1, v2
+
+    .line 9
+    .line 10
+    const/4 v3, 0x1
+
+    .line 11
+    if-eqz v1, :cond_0
+
+    .line 12
+    .line 13
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v1
+
+    .line 17
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v4
+
+    .line 21
+    int-to-float v4, v4
+
+    .line 22
+    div-float/2addr v1, v4
+
+    .line 23
+    invoke-static {v0, v2, v1}, Lu61;->p(Landroid/widget/EdgeEffect;FF)F
+
+    .line 24
+    .line 25
+    .line 26
+    move v0, v3
+
+    .line 27
+    goto :goto_0
+
+    .line 28
     :cond_0
     const/4 v0, 0x0
 
+    .line 29
     :goto_0
-    invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getY(I)F
+    iget-object v1, p0, Landroidx/core/widget/NestedScrollView;->d:Landroid/widget/EdgeEffect;
 
-    move-result v1
+    .line 30
+    .line 31
+    invoke-static {v1}, Lu61;->e(Landroid/widget/EdgeEffect;)F
 
-    float-to-int v1, v1
+    .line 32
+    .line 33
+    .line 34
+    move-result v4
 
-    iput v1, p0, Landroidx/core/widget/NestedScrollView;->o:I
+    .line 35
+    cmpl-float v4, v4, v2
 
-    invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getPointerId(I)I
+    .line 36
+    .line 37
+    if-eqz v4, :cond_1
 
+    .line 38
+    .line 39
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
+
+    .line 40
+    .line 41
+    .line 42
     move-result p1
 
-    iput p1, p0, Landroidx/core/widget/NestedScrollView;->z:I
+    .line 43
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
-    iget-object p1, p0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
+    .line 44
+    .line 45
+    .line 46
+    move-result p0
 
-    if-eqz p1, :cond_1
+    .line 47
+    int-to-float p0, p0
 
-    invoke-virtual {p1}, Landroid/view/VelocityTracker;->clear()V
+    .line 48
+    div-float/2addr p1, p0
 
+    .line 49
+    const/high16 p0, 0x3f800000    # 1.0f
+
+    .line 50
+    .line 51
+    sub-float/2addr p0, p1
+
+    .line 52
+    invoke-static {v1, v2, p0}, Lu61;->p(Landroid/widget/EdgeEffect;FF)F
+
+    .line 53
+    .line 54
+    .line 55
+    return v3
+
+    .line 56
     :cond_1
-    return-void
-.end method
-
-.method public final o(IIII)Z
-    .locals 9
-
-    invoke-virtual {p0}, Landroid/view/View;->getOverScrollMode()I
-
-    move-result v0
-
-    invoke-super {p0}, Landroid/view/View;->computeHorizontalScrollRange()I
-
-    invoke-super {p0}, Landroid/view/View;->computeHorizontalScrollExtent()I
-
-    invoke-virtual {p0}, Landroidx/core/widget/NestedScrollView;->computeVerticalScrollRange()I
-
-    invoke-super {p0}, Landroid/view/View;->computeVerticalScrollExtent()I
-
-    const/4 v1, 0x1
-
-    add-int/2addr p3, p1
-
-    const/4 p1, 0x0
-
-    if-lez p2, :cond_0
-
-    :goto_0
-    move v3, p1
-
-    move p2, v1
-
-    goto :goto_1
-
-    :cond_0
-    if-gez p2, :cond_1
-
-    goto :goto_0
-
-    :cond_1
-    move v3, p2
-
-    move p2, p1
-
-    :goto_1
-    if-le p3, p4, :cond_2
-
-    move v4, p4
-
-    :goto_2
-    move p3, v1
-
-    goto :goto_3
-
-    :cond_2
-    if-gez p3, :cond_3
-
-    move v4, p1
-
-    goto :goto_2
-
-    :cond_3
-    move v4, p3
-
-    move p3, p1
-
-    :goto_3
-    if-eqz p3, :cond_4
-
-    iget-object p4, p0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
-
-    invoke-virtual {p4, v1}, La1/g;->f(I)Z
-
-    move-result p4
-
-    if-nez p4, :cond_4
-
-    const/4 v7, 0x0
-
-    invoke-virtual {p0}, Landroidx/core/widget/NestedScrollView;->getScrollRange()I
-
-    move-result v8
-
-    iget-object v2, p0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
-
-    const/4 v5, 0x0
-
-    const/4 v6, 0x0
-
-    invoke-virtual/range {v2 .. v8}, Landroid/widget/OverScroller;->springBack(IIIIII)Z
-
-    :cond_4
-    invoke-super {p0, v3, v4}, Landroid/view/View;->scrollTo(II)V
-
-    if-nez p2, :cond_6
-
-    if-eqz p3, :cond_5
-
-    goto :goto_4
-
-    :cond_5
-    return p1
-
-    :cond_6
-    :goto_4
-    return v1
+    return v0
 .end method
 
 .method public final onAttachedToWindow()V
     .locals 1
 
+    .line 1
     invoke-super {p0}, Landroid/view/View;->onAttachedToWindow()V
 
+    .line 2
+    .line 3
+    .line 4
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Landroidx/core/widget/NestedScrollView;->q:Z
+    .line 5
+    iput-boolean v0, p0, Landroidx/core/widget/NestedScrollView;->h:Z
 
+    .line 6
+    .line 7
     return-void
 .end method
 
 .method public final onGenericMotionEvent(Landroid/view/MotionEvent;)Z
-    .locals 28
+    .locals 12
 
-    move-object/from16 v0, p0
+    .line 1
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
 
-    move-object/from16 v1, p1
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
 
-    invoke-virtual {v1}, Landroid/view/MotionEvent;->getAction()I
+    .line 5
+    const/16 v1, 0x8
 
-    move-result v2
-
-    const/16 v3, 0x8
-
-    if-ne v2, v3, :cond_2e
-
-    iget-boolean v2, v0, Landroidx/core/widget/NestedScrollView;->s:Z
-
-    if-nez v2, :cond_2e
-
-    invoke-virtual {v1}, Landroid/view/MotionEvent;->getSource()I
-
-    move-result v2
-
-    const/4 v3, 0x2
-
-    and-int/2addr v2, v3
-
-    const/high16 v5, 0x400000
-
-    const/4 v6, 0x0
-
-    const/16 v7, 0x1a
-
-    if-ne v2, v3, :cond_0
-
-    const/16 v2, 0x9
-
-    invoke-virtual {v1, v2}, Landroid/view/MotionEvent;->getAxisValue(I)F
-
-    move-result v8
-
-    invoke-virtual {v1}, Landroid/view/MotionEvent;->getX()F
-
-    move-result v9
-
-    float-to-int v9, v9
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {v1}, Landroid/view/MotionEvent;->getSource()I
-
-    move-result v2
-
-    and-int/2addr v2, v5
-
-    if-ne v2, v5, :cond_1
-
-    invoke-virtual {v1, v7}, Landroid/view/MotionEvent;->getAxisValue(I)F
-
-    move-result v8
-
-    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
-
-    move-result v2
-
-    div-int/lit8 v9, v2, 0x2
-
-    move v2, v7
-
-    goto :goto_0
-
-    :cond_1
-    move v8, v6
-
+    .line 6
+    .line 7
     const/4 v2, 0x0
 
-    const/4 v9, 0x0
+    .line 8
+    if-ne v0, v1, :cond_3
 
-    :goto_0
-    cmpl-float v10, v8, v6
+    .line 9
+    .line 10
+    iget-boolean v0, p0, Landroidx/core/widget/NestedScrollView;->j:Z
 
-    if-eqz v10, :cond_2e
+    .line 11
+    .line 12
+    if-nez v0, :cond_3
 
-    invoke-virtual {v0}, Landroidx/core/widget/NestedScrollView;->getVerticalScrollFactorCompat()F
+    .line 13
+    .line 14
+    const/4 v0, 0x2
 
-    move-result v10
+    .line 15
+    invoke-static {p1, v0}, Lvj1;->x(Landroid/view/MotionEvent;I)Z
 
-    mul-float/2addr v10, v8
+    .line 16
+    .line 17
+    .line 18
+    move-result v1
 
-    float-to-int v8, v10
+    .line 19
+    const/4 v3, 0x0
 
-    invoke-virtual {v1}, Landroid/view/MotionEvent;->getSource()I
+    .line 20
+    if-eqz v1, :cond_0
 
-    move-result v10
+    .line 21
+    .line 22
+    const/16 v0, 0x9
 
-    const/16 v11, 0x2002
+    .line 23
+    .line 24
+    invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getAxisValue(I)F
 
-    and-int/2addr v10, v11
+    .line 25
+    .line 26
+    .line 27
+    move-result v1
 
-    const/4 v12, 0x1
+    .line 28
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
 
-    if-ne v10, v11, :cond_2
-
-    move v10, v12
-
-    goto :goto_1
-
-    :cond_2
-    const/4 v10, 0x0
-
-    :goto_1
-    neg-int v8, v8
-
-    invoke-virtual {v0, v8, v9, v12, v10}, Landroidx/core/widget/NestedScrollView;->r(IIIZ)I
-
-    if-eqz v2, :cond_2c
-
-    iget-object v8, v0, Landroidx/core/widget/NestedScrollView;->I:La1/c;
-
-    iget-object v9, v8, La1/c;->b:LY2/k;
-
-    iget-object v9, v9, LY2/k;->j:Ljava/lang/Object;
-
-    check-cast v9, Landroidx/core/widget/NestedScrollView;
-
-    iget-object v10, v8, La1/c;->h:[I
-
-    invoke-virtual {v1}, Landroid/view/MotionEvent;->getSource()I
-
-    move-result v11
-
-    invoke-virtual {v1}, Landroid/view/MotionEvent;->getDeviceId()I
-
-    move-result v13
-
-    iget v14, v8, La1/c;->f:I
-
-    const/16 v15, 0x22
-
-    move/from16 v16, v12
-
-    if-ne v14, v11, :cond_4
-
-    iget v14, v8, La1/c;->g:I
-
-    if-ne v14, v13, :cond_4
-
-    iget v14, v8, La1/c;->e:I
-
-    if-eq v14, v2, :cond_3
-
-    goto :goto_2
-
-    :cond_3
-    const/4 v4, 0x0
-
-    const/16 v19, 0x0
-
-    goto/16 :goto_9
-
-    :cond_4
-    :goto_2
-    iget-object v14, v8, La1/c;->a:Landroid/content/Context;
-
-    invoke-static {v14}, Landroid/view/ViewConfiguration;->get(Landroid/content/Context;)Landroid/view/ViewConfiguration;
-
-    move-result-object v3
-
-    invoke-virtual {v1}, Landroid/view/MotionEvent;->getDeviceId()I
-
-    move-result v6
-
-    const/16 v19, 0x0
-
-    invoke-virtual {v1}, Landroid/view/MotionEvent;->getSource()I
-
+    .line 29
+    .line 30
+    .line 31
     move-result v4
 
-    sget v12, Landroid/os/Build$VERSION;->SDK_INT:I
+    .line 32
+    float-to-int v4, v4
 
-    const-string v7, "android"
+    .line 33
+    move v7, v0
 
-    const-string v5, "dimen"
+    .line 34
+    move v9, v4
 
-    const/4 v0, -0x1
+    .line 35
+    goto :goto_0
 
-    if-lt v12, v15, :cond_5
+    .line 36
+    :cond_0
+    const/high16 v1, 0x400000
 
-    invoke-static {v3, v6, v2, v4}, La1/D;->b(Landroid/view/ViewConfiguration;III)I
+    .line 37
+    .line 38
+    invoke-static {p1, v1}, Lvj1;->x(Landroid/view/MotionEvent;I)Z
 
+    .line 39
+    .line 40
+    .line 41
+    move-result v1
+
+    .line 42
+    if-eqz v1, :cond_1
+
+    .line 43
+    .line 44
+    const/16 v1, 0x1a
+
+    .line 45
+    .line 46
+    invoke-virtual {p1, v1}, Landroid/view/MotionEvent;->getAxisValue(I)F
+
+    .line 47
+    .line 48
+    .line 49
     move-result v4
 
-    goto :goto_5
+    .line 50
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
-    :cond_5
-    invoke-static {v6}, Landroid/view/InputDevice;->getDevice(I)Landroid/view/InputDevice;
-
-    move-result-object v6
-
-    if-eqz v6, :cond_8
-
-    invoke-virtual {v6, v2, v4}, Landroid/view/InputDevice;->getMotionRange(II)Landroid/view/InputDevice$MotionRange;
-
-    move-result-object v6
-
-    if-eqz v6, :cond_8
-
-    invoke-virtual {v14}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v6
-
-    const/high16 v15, 0x400000
-
-    if-ne v4, v15, :cond_6
-
-    const/16 v4, 0x1a
-
-    if-ne v2, v4, :cond_6
-
-    const-string v4, "config_viewMinRotaryEncoderFlingVelocity"
-
-    invoke-virtual {v6, v4, v5, v7}, Landroid/content/res/Resources;->getIdentifier(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
-
-    move-result v4
-
-    goto :goto_3
-
-    :cond_6
-    move v4, v0
-
-    :goto_3
-    invoke-static {v3}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    if-eq v4, v0, :cond_7
-
-    if-eqz v4, :cond_8
-
-    invoke-virtual {v6, v4}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v4
-
-    if-gez v4, :cond_9
-
-    goto :goto_4
-
-    :cond_7
-    invoke-virtual {v3}, Landroid/view/ViewConfiguration;->getScaledMinimumFlingVelocity()I
-
-    move-result v4
-
-    goto :goto_5
-
-    :cond_8
-    :goto_4
-    const v4, 0x7fffffff
-
-    :cond_9
-    :goto_5
-    aput v4, v10, v19
-
-    invoke-virtual {v1}, Landroid/view/MotionEvent;->getDeviceId()I
-
-    move-result v4
-
-    invoke-virtual {v1}, Landroid/view/MotionEvent;->getSource()I
-
-    move-result v6
-
-    const/16 v15, 0x22
-
-    if-lt v12, v15, :cond_a
-
-    invoke-static {v3, v4, v2, v6}, La1/D;->a(Landroid/view/ViewConfiguration;III)I
-
-    move-result v0
-
-    goto :goto_8
-
-    :cond_a
-    invoke-static {v4}, Landroid/view/InputDevice;->getDevice(I)Landroid/view/InputDevice;
-
-    move-result-object v4
-
-    const/high16 v12, -0x80000000
-
-    if-eqz v4, :cond_d
-
-    invoke-virtual {v4, v2, v6}, Landroid/view/InputDevice;->getMotionRange(II)Landroid/view/InputDevice$MotionRange;
-
-    move-result-object v4
-
-    if-eqz v4, :cond_d
-
-    invoke-virtual {v14}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v4
-
-    const/high16 v15, 0x400000
-
-    if-ne v6, v15, :cond_b
-
-    const/16 v6, 0x1a
-
-    if-ne v2, v6, :cond_b
-
-    const-string v6, "config_viewMaxRotaryEncoderFlingVelocity"
-
-    invoke-virtual {v4, v6, v5, v7}, Landroid/content/res/Resources;->getIdentifier(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
-
+    .line 51
+    .line 52
+    .line 53
     move-result v5
 
-    goto :goto_6
+    .line 54
+    div-int/lit8 v0, v5, 0x2
 
-    :cond_b
-    move v5, v0
+    .line 55
+    .line 56
+    move v9, v0
 
-    :goto_6
-    invoke-static {v3}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    .line 57
+    move v7, v1
 
-    if-eq v5, v0, :cond_c
+    .line 58
+    move v1, v4
 
-    if-eqz v5, :cond_d
+    .line 59
+    goto :goto_0
 
-    invoke-virtual {v4, v5}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    .line 60
+    :cond_1
+    move v7, v2
 
+    .line 61
+    move v9, v7
+
+    .line 62
+    move v1, v3
+
+    .line 63
+    :goto_0
+    cmpl-float v0, v1, v3
+
+    .line 64
+    .line 65
+    if-eqz v0, :cond_3
+
+    .line 66
+    .line 67
+    invoke-virtual {p0}, Landroidx/core/widget/NestedScrollView;->getVerticalScrollFactorCompat()F
+
+    .line 68
+    .line 69
+    .line 70
     move-result v0
 
-    if-gez v0, :cond_e
-
-    goto :goto_7
-
-    :cond_c
-    invoke-virtual {v3}, Landroid/view/ViewConfiguration;->getScaledMaximumFlingVelocity()I
-
-    move-result v0
-
-    goto :goto_8
-
-    :cond_d
-    :goto_7
-    move v0, v12
-
-    :cond_e
-    :goto_8
-    aput v0, v10, v16
-
-    iput v11, v8, La1/c;->f:I
-
-    iput v13, v8, La1/c;->g:I
-
-    iput v2, v8, La1/c;->e:I
-
-    move/from16 v4, v16
-
-    :goto_9
-    aget v0, v10, v19
-
-    const v3, 0x7fffffff
-
-    if-ne v0, v3, :cond_f
-
-    iget-object v0, v8, La1/c;->c:Landroid/view/VelocityTracker;
-
-    if-eqz v0, :cond_2d
-
-    invoke-virtual {v0}, Landroid/view/VelocityTracker;->recycle()V
-
-    const/4 v0, 0x0
-
-    iput-object v0, v8, La1/c;->c:Landroid/view/VelocityTracker;
-
-    return v16
-
-    :cond_f
-    iget-object v0, v8, La1/c;->c:Landroid/view/VelocityTracker;
-
-    if-nez v0, :cond_10
-
-    invoke-static {}, Landroid/view/VelocityTracker;->obtain()Landroid/view/VelocityTracker;
-
-    move-result-object v0
-
-    iput-object v0, v8, La1/c;->c:Landroid/view/VelocityTracker;
-
-    :cond_10
-    iget-object v0, v8, La1/c;->c:Landroid/view/VelocityTracker;
-
-    sget-object v3, La1/n;->a:Ljava/util/Map;
-
-    invoke-virtual {v0, v1}, Landroid/view/VelocityTracker;->addMovement(Landroid/view/MotionEvent;)V
-
-    sget v3, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v5, 0x14
-
-    const/16 v15, 0x22
-
-    if-lt v3, v15, :cond_11
-
-    goto :goto_a
-
-    :cond_11
-    invoke-virtual {v1}, Landroid/view/MotionEvent;->getSource()I
-
-    move-result v3
-
-    const/high16 v15, 0x400000
-
-    if-ne v3, v15, :cond_15
-
-    sget-object v3, La1/n;->a:Ljava/util/Map;
-
-    invoke-interface {v3, v0}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
-
-    move-result v6
-
-    if-nez v6, :cond_12
-
-    new-instance v6, La1/o;
-
-    invoke-direct {v6}, La1/o;-><init>()V
-
-    invoke-interface {v3, v0, v6}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    :cond_12
-    invoke-interface {v3, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, La1/o;
-
-    iget-object v6, v3, La1/o;->b:[J
-
-    invoke-virtual {v1}, Landroid/view/MotionEvent;->getEventTime()J
-
-    move-result-wide v11
-
-    iget v7, v3, La1/o;->d:I
-
-    if-eqz v7, :cond_13
-
-    iget v7, v3, La1/o;->e:I
-
-    aget-wide v13, v6, v7
-
-    sub-long v13, v11, v13
-
-    const-wide/16 v22, 0x28
-
-    cmp-long v7, v13, v22
-
-    if-lez v7, :cond_13
-
-    move/from16 v7, v19
-
-    iput v7, v3, La1/o;->d:I
-
-    const/4 v7, 0x0
-
-    iput v7, v3, La1/o;->c:F
-
-    :cond_13
-    iget v7, v3, La1/o;->e:I
-
-    add-int/lit8 v7, v7, 0x1
-
-    rem-int/2addr v7, v5
-
-    iput v7, v3, La1/o;->e:I
-
-    iget v13, v3, La1/o;->d:I
-
-    if-eq v13, v5, :cond_14
-
-    add-int/lit8 v13, v13, 0x1
-
-    iput v13, v3, La1/o;->d:I
-
-    :cond_14
-    iget-object v13, v3, La1/o;->a:[F
-
-    const/16 v14, 0x1a
-
-    invoke-virtual {v1, v14}, Landroid/view/MotionEvent;->getAxisValue(I)F
-
-    move-result v1
-
-    aput v1, v13, v7
-
-    iget v1, v3, La1/o;->e:I
-
-    aput-wide v11, v6, v1
-
-    :cond_15
-    :goto_a
-    const/16 v1, 0x3e8
-
-    const v3, 0x7f7fffff    # Float.MAX_VALUE
-
-    invoke-virtual {v0, v1, v3}, Landroid/view/VelocityTracker;->computeCurrentVelocity(IF)V
-
-    sget-object v6, La1/n;->a:Ljava/util/Map;
-
-    invoke-interface {v6, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v6
-
-    check-cast v6, La1/o;
-
-    if-eqz v6, :cond_21
-
-    iget-object v7, v6, La1/o;->a:[F
-
-    iget-object v11, v6, La1/o;->b:[J
-
-    iget v12, v6, La1/o;->d:I
-
-    const/4 v13, 0x2
-
-    if-ge v12, v13, :cond_16
-
-    :goto_b
-    move/from16 v25, v2
-
-    move/from16 p1, v3
-
-    move v2, v1
-
-    const/4 v1, 0x0
-
-    goto/16 :goto_f
-
-    :cond_16
-    iget v13, v6, La1/o;->e:I
-
-    add-int/lit8 v14, v13, 0x14
-
-    add-int/lit8 v12, v12, -0x1
-
-    sub-int/2addr v14, v12
-
-    rem-int/2addr v14, v5
-
-    aget-wide v12, v11, v13
-
-    :goto_c
-    aget-wide v22, v11, v14
-
-    sub-long v24, v12, v22
-
-    const-wide/16 v26, 0x64
-
-    cmp-long v15, v24, v26
-
-    if-lez v15, :cond_17
-
-    iget v15, v6, La1/o;->d:I
-
-    add-int/lit8 v15, v15, -0x1
-
-    iput v15, v6, La1/o;->d:I
-
-    add-int/lit8 v14, v14, 0x1
-
-    rem-int/2addr v14, v5
-
-    goto :goto_c
-
-    :cond_17
-    iget v12, v6, La1/o;->d:I
-
-    const/4 v13, 0x2
-
-    if-ge v12, v13, :cond_18
-
-    goto :goto_b
-
-    :cond_18
-    if-ne v12, v13, :cond_1a
-
-    add-int/lit8 v14, v14, 0x1
-
-    rem-int/2addr v14, v5
-
-    aget-wide v12, v11, v14
-
-    cmp-long v5, v22, v12
-
-    if-nez v5, :cond_19
-
-    goto :goto_b
-
-    :cond_19
-    aget v5, v7, v14
-
-    sub-long v12, v12, v22
-
-    long-to-float v7, v12
-
-    div-float/2addr v5, v7
-
-    move/from16 v25, v2
-
-    move/from16 p1, v3
-
-    move v2, v1
-
-    move v1, v5
-
-    goto/16 :goto_f
-
-    :cond_1a
-    move/from16 p1, v3
-
-    const/4 v12, 0x0
-
-    const/4 v13, 0x0
-
-    const/4 v15, 0x0
-
-    :goto_d
-    iget v3, v6, La1/o;->d:I
-
-    add-int/lit8 v3, v3, -0x1
-
-    const/high16 v17, 0x40000000    # 2.0f
-
-    const/high16 v20, 0x3f800000    # 1.0f
-
-    const/high16 v21, -0x40800000    # -1.0f
-
-    if-ge v13, v3, :cond_1e
-
-    add-int v3, v13, v14
-
-    rem-int/lit8 v22, v3, 0x14
-
-    aget-wide v22, v11, v22
-
-    add-int/lit8 v3, v3, 0x1
-
-    rem-int/2addr v3, v5
-
-    aget-wide v24, v11, v3
-
-    cmp-long v24, v24, v22
-
-    if-nez v24, :cond_1b
-
-    move/from16 v25, v2
-
-    goto :goto_e
-
-    :cond_1b
-    add-int/lit8 v15, v15, 0x1
-
-    const/16 v18, 0x0
-
-    cmpg-float v24, v12, v18
-
-    if-gez v24, :cond_1c
-
-    move/from16 v20, v21
-
-    :cond_1c
-    invoke-static {v12}, Ljava/lang/Math;->abs(F)F
-
-    move-result v21
-
-    mul-float v5, v21, v17
-
-    move/from16 v25, v2
-
-    float-to-double v1, v5
-
-    invoke-static {v1, v2}, Ljava/lang/Math;->sqrt(D)D
-
-    move-result-wide v1
-
-    double-to-float v1, v1
-
-    mul-float v20, v20, v1
-
-    aget v1, v7, v3
-
-    aget-wide v2, v11, v3
-
-    sub-long v2, v2, v22
-
-    long-to-float v2, v2
-
-    div-float/2addr v1, v2
-
-    sub-float v2, v1, v20
-
-    invoke-static {v1}, Ljava/lang/Math;->abs(F)F
-
-    move-result v1
-
-    mul-float/2addr v1, v2
-
-    add-float/2addr v1, v12
-
-    move/from16 v2, v16
-
-    if-ne v15, v2, :cond_1d
-
-    const/high16 v2, 0x3f000000    # 0.5f
-
-    mul-float/2addr v1, v2
-
-    :cond_1d
-    move v12, v1
-
-    :goto_e
-    add-int/lit8 v13, v13, 0x1
-
-    move/from16 v2, v25
-
-    const/16 v1, 0x3e8
-
-    const/16 v5, 0x14
-
-    const/16 v16, 0x1
-
-    goto :goto_d
-
-    :cond_1e
-    move/from16 v25, v2
-
-    const/16 v18, 0x0
-
-    cmpg-float v1, v12, v18
-
-    if-gez v1, :cond_1f
-
-    move/from16 v20, v21
-
-    :cond_1f
-    invoke-static {v12}, Ljava/lang/Math;->abs(F)F
-
-    move-result v1
-
-    mul-float v1, v1, v17
-
-    float-to-double v1, v1
-
-    invoke-static {v1, v2}, Ljava/lang/Math;->sqrt(D)D
-
-    move-result-wide v1
-
-    double-to-float v1, v1
-
-    mul-float v1, v1, v20
-
-    const/16 v2, 0x3e8
-
-    :goto_f
-    int-to-float v2, v2
-
-    mul-float/2addr v1, v2
-
-    iput v1, v6, La1/o;->c:F
-
-    invoke-static/range {p1 .. p1}, Ljava/lang/Math;->abs(F)F
-
-    move-result v2
-
-    neg-float v2, v2
-
-    cmpg-float v1, v1, v2
-
-    if-gez v1, :cond_20
-
-    invoke-static/range {p1 .. p1}, Ljava/lang/Math;->abs(F)F
-
-    move-result v1
-
-    neg-float v1, v1
-
-    iput v1, v6, La1/o;->c:F
-
-    goto :goto_10
-
-    :cond_20
-    iget v1, v6, La1/o;->c:F
-
-    invoke-static/range {p1 .. p1}, Ljava/lang/Math;->abs(F)F
-
-    move-result v2
-
-    cmpl-float v1, v1, v2
-
-    if-lez v1, :cond_22
-
-    invoke-static/range {p1 .. p1}, Ljava/lang/Math;->abs(F)F
-
-    move-result v1
-
-    iput v1, v6, La1/o;->c:F
-
-    goto :goto_10
-
-    :cond_21
-    move/from16 v25, v2
-
-    :cond_22
-    :goto_10
-    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v15, 0x22
-
-    if-lt v1, v15, :cond_23
-
-    move/from16 v2, v25
-
-    invoke-static {v0, v2}, La1/m;->a(Landroid/view/VelocityTracker;I)F
-
-    move-result v0
-
-    goto :goto_12
-
-    :cond_23
-    move/from16 v2, v25
-
-    if-nez v2, :cond_24
-
-    invoke-virtual {v0}, Landroid/view/VelocityTracker;->getXVelocity()F
-
-    move-result v0
-
-    goto :goto_12
-
-    :cond_24
-    const/4 v1, 0x1
-
-    if-ne v2, v1, :cond_25
-
-    invoke-virtual {v0}, Landroid/view/VelocityTracker;->getYVelocity()F
-
-    move-result v0
-
-    goto :goto_12
-
-    :cond_25
-    sget-object v1, La1/n;->a:Ljava/util/Map;
-
-    invoke-interface {v1, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, La1/o;
-
-    if-eqz v0, :cond_27
-
-    const/16 v14, 0x1a
-
-    if-eq v2, v14, :cond_26
-
-    goto :goto_11
-
-    :cond_26
-    iget v0, v0, La1/o;->c:F
-
-    goto :goto_12
-
-    :cond_27
-    :goto_11
-    const/4 v0, 0x0
-
-    :goto_12
-    invoke-virtual {v9}, Landroidx/core/widget/NestedScrollView;->getVerticalScrollFactorCompat()F
-
-    move-result v1
-
-    neg-float v1, v1
-
+    .line 71
     mul-float/2addr v0, v1
 
-    invoke-static {v0}, Ljava/lang/Math;->signum(F)F
+    .line 72
+    float-to-int v0, v0
 
-    move-result v1
+    .line 73
+    const/16 v1, 0x2002
 
-    if-nez v4, :cond_28
+    .line 74
+    .line 75
+    invoke-static {p1, v1}, Lvj1;->x(Landroid/view/MotionEvent;I)Z
 
-    iget v2, v8, La1/c;->d:F
+    .line 76
+    .line 77
+    .line 78
+    move-result v11
 
-    invoke-static {v2}, Ljava/lang/Math;->signum(F)F
+    .line 79
+    neg-int v6, v0
 
-    move-result v2
+    .line 80
+    const/4 v10, 0x1
 
-    cmpl-float v2, v1, v2
+    .line 81
+    move-object v5, p0
 
-    if-eqz v2, :cond_29
+    .line 82
+    move-object v8, p1
 
-    const/16 v18, 0x0
+    .line 83
+    invoke-virtual/range {v5 .. v11}, Landroidx/core/widget/NestedScrollView;->l(IILandroid/view/MotionEvent;IIZ)I
 
-    cmpl-float v1, v1, v18
+    .line 84
+    .line 85
+    .line 86
+    if-eqz v7, :cond_2
 
-    if-eqz v1, :cond_29
+    .line 87
+    .line 88
+    iget-object p0, v5, Landroidx/core/widget/NestedScrollView;->z:Ltb0;
 
-    :cond_28
-    iget-object v1, v9, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
+    .line 89
+    .line 90
+    invoke-virtual {p0, v8, v7}, Ltb0;->xwzp(Landroid/view/MotionEvent;I)V
 
-    invoke-virtual {v1}, Landroid/widget/OverScroller;->abortAnimation()V
+    .line 91
+    .line 92
+    .line 93
+    :cond_2
+    const/4 p0, 0x1
 
-    :cond_29
-    invoke-static {v0}, Ljava/lang/Math;->abs(F)F
+    .line 94
+    return p0
 
-    move-result v1
-
-    const/16 v19, 0x0
-
-    aget v2, v10, v19
-
-    int-to-float v2, v2
-
-    cmpg-float v1, v1, v2
-
-    if-gez v1, :cond_2a
-
-    const/16 v16, 0x1
-
-    goto :goto_14
-
-    :cond_2a
-    const/16 v16, 0x1
-
-    aget v1, v10, v16
-
-    neg-int v2, v1
-
-    int-to-float v2, v2
-
-    int-to-float v1, v1
-
-    invoke-static {v0, v1}, Ljava/lang/Math;->min(FF)F
-
-    move-result v0
-
-    invoke-static {v2, v0}, Ljava/lang/Math;->max(FF)F
-
-    move-result v0
-
-    const/16 v18, 0x0
-
-    cmpl-float v1, v0, v18
-
-    if-nez v1, :cond_2b
-
-    move/from16 v6, v18
-
-    goto :goto_13
-
-    :cond_2b
-    iget-object v1, v9, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
-
-    invoke-virtual {v1}, Landroid/widget/OverScroller;->abortAnimation()V
-
-    float-to-int v1, v0
-
-    invoke-virtual {v9, v1}, Landroidx/core/widget/NestedScrollView;->i(I)V
-
-    move v6, v0
-
-    :goto_13
-    iput v6, v8, La1/c;->d:F
-
-    const/16 v16, 0x1
-
-    return v16
-
-    :cond_2c
-    move/from16 v16, v12
-
-    :cond_2d
-    :goto_14
-    return v16
-
-    :cond_2e
-    const/16 v19, 0x0
-
-    return v19
+    .line 95
+    :cond_3
+    return v2
 .end method
 
 .method public final onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
     .locals 12
 
+    .line 1
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
 
+    .line 2
+    .line 3
+    .line 4
     move-result v0
 
+    .line 5
     const/4 v1, 0x1
 
+    .line 6
     const/4 v2, 0x2
 
+    .line 7
     if-ne v0, v2, :cond_0
 
-    iget-boolean v3, p0, Landroidx/core/widget/NestedScrollView;->s:Z
+    .line 8
+    .line 9
+    iget-boolean v3, p0, Landroidx/core/widget/NestedScrollView;->j:Z
 
+    .line 10
+    .line 11
     if-eqz v3, :cond_0
 
+    .line 12
+    .line 13
     return v1
 
+    .line 14
     :cond_0
     and-int/lit16 v0, v0, 0xff
 
+    .line 15
+    .line 16
     const/4 v3, 0x0
 
+    .line 17
     const/4 v4, 0x0
 
+    .line 18
     if-eqz v0, :cond_9
 
+    .line 19
+    .line 20
     const/4 v5, -0x1
 
+    .line 21
     if-eq v0, v1, :cond_6
 
+    .line 22
+    .line 23
     if-eq v0, v2, :cond_2
 
+    .line 24
+    .line 25
     const/4 v1, 0x3
 
+    .line 26
     if-eq v0, v1, :cond_6
 
+    .line 27
+    .line 28
     const/4 v1, 0x6
 
+    .line 29
     if-eq v0, v1, :cond_1
 
+    .line 30
+    .line 31
     goto/16 :goto_3
 
+    .line 32
+    .line 33
     :cond_1
-    invoke-virtual {p0, p1}, Landroidx/core/widget/NestedScrollView;->n(Landroid/view/MotionEvent;)V
+    invoke-virtual {p0, p1}, Landroidx/core/widget/NestedScrollView;->h(Landroid/view/MotionEvent;)V
 
+    .line 34
+    .line 35
+    .line 36
     goto/16 :goto_3
 
+    .line 37
+    .line 38
     :cond_2
-    iget v0, p0, Landroidx/core/widget/NestedScrollView;->z:I
+    iget v0, p0, Landroidx/core/widget/NestedScrollView;->q:I
 
+    .line 39
+    .line 40
     if-ne v0, v5, :cond_3
 
+    .line 41
+    .line 42
     goto/16 :goto_3
 
+    .line 43
+    .line 44
     :cond_3
     invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->findPointerIndex(I)I
 
-    move-result v3
-
-    if-ne v3, v5, :cond_4
-
-    new-instance p1, Ljava/lang/StringBuilder;
-
-    const-string v1, "Invalid pointerId="
-
-    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v0, " in onInterceptTouchEvent"
-
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    const-string v0, "NestedScrollView"
-
-    invoke-static {v0, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
-
-    goto/16 :goto_3
-
-    :cond_4
-    invoke-virtual {p1, v3}, Landroid/view/MotionEvent;->getY(I)F
-
+    .line 45
+    .line 46
+    .line 47
     move-result v0
 
-    float-to-int v0, v0
+    .line 48
+    if-ne v0, v5, :cond_4
 
-    iget v3, p0, Landroidx/core/widget/NestedScrollView;->o:I
-
-    sub-int v3, v0, v3
-
-    invoke-static {v3}, Ljava/lang/Math;->abs(I)I
-
-    move-result v3
-
-    iget v5, p0, Landroidx/core/widget/NestedScrollView;->w:I
-
-    if-le v3, v5, :cond_10
-
-    invoke-virtual {p0}, Landroidx/core/widget/NestedScrollView;->getNestedScrollAxes()I
-
-    move-result v3
-
-    and-int/2addr v2, v3
-
-    if-nez v2, :cond_10
-
-    iput-boolean v1, p0, Landroidx/core/widget/NestedScrollView;->s:Z
-
-    iput v0, p0, Landroidx/core/widget/NestedScrollView;->o:I
-
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
-
-    if-nez v0, :cond_5
-
-    invoke-static {}, Landroid/view/VelocityTracker;->obtain()Landroid/view/VelocityTracker;
-
-    move-result-object v0
-
-    iput-object v0, p0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
-
-    :cond_5
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
-
-    invoke-virtual {v0, p1}, Landroid/view/VelocityTracker;->addMovement(Landroid/view/MotionEvent;)V
-
-    iput v4, p0, Landroidx/core/widget/NestedScrollView;->C:I
-
-    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    move-result-object p1
-
-    if-eqz p1, :cond_10
-
-    invoke-interface {p1, v1}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
-
+    .line 49
+    .line 50
     goto/16 :goto_3
 
+    .line 51
+    .line 52
+    :cond_4
+    invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getY(I)F
+
+    .line 53
+    .line 54
+    .line 55
+    move-result v0
+
+    .line 56
+    float-to-int v0, v0
+
+    .line 57
+    iget v3, p0, Landroidx/core/widget/NestedScrollView;->f:I
+
+    .line 58
+    .line 59
+    sub-int v3, v0, v3
+
+    .line 60
+    .line 61
+    invoke-static {v3}, Ljava/lang/Math;->abs(I)I
+
+    .line 62
+    .line 63
+    .line 64
+    move-result v3
+
+    .line 65
+    iget v5, p0, Landroidx/core/widget/NestedScrollView;->n:I
+
+    .line 66
+    .line 67
+    if-le v3, v5, :cond_10
+
+    .line 68
+    .line 69
+    invoke-virtual {p0}, Landroidx/core/widget/NestedScrollView;->getNestedScrollAxes()I
+
+    .line 70
+    .line 71
+    .line 72
+    move-result v3
+
+    .line 73
+    and-int/2addr v2, v3
+
+    .line 74
+    if-nez v2, :cond_10
+
+    .line 75
+    .line 76
+    iput-boolean v1, p0, Landroidx/core/widget/NestedScrollView;->j:Z
+
+    .line 77
+    .line 78
+    iput v0, p0, Landroidx/core/widget/NestedScrollView;->f:I
+
+    .line 79
+    .line 80
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
+
+    .line 81
+    .line 82
+    if-nez v0, :cond_5
+
+    .line 83
+    .line 84
+    invoke-static {}, Landroid/view/VelocityTracker;->obtain()Landroid/view/VelocityTracker;
+
+    .line 85
+    .line 86
+    .line 87
+    move-result-object v0
+
+    .line 88
+    iput-object v0, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
+
+    .line 89
+    .line 90
+    :cond_5
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
+
+    .line 91
+    .line 92
+    invoke-virtual {v0, p1}, Landroid/view/VelocityTracker;->addMovement(Landroid/view/MotionEvent;)V
+
+    .line 93
+    .line 94
+    .line 95
+    iput v4, p0, Landroidx/core/widget/NestedScrollView;->t:I
+
+    .line 96
+    .line 97
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    .line 98
+    .line 99
+    .line 100
+    move-result-object p1
+
+    .line 101
+    if-eqz p1, :cond_10
+
+    .line 102
+    .line 103
+    invoke-interface {p1, v1}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
+
+    .line 104
+    .line 105
+    .line 106
+    goto/16 :goto_3
+
+    .line 107
+    .line 108
     :cond_6
-    iput-boolean v4, p0, Landroidx/core/widget/NestedScrollView;->s:Z
+    iput-boolean v4, p0, Landroidx/core/widget/NestedScrollView;->j:Z
 
-    iput v5, p0, Landroidx/core/widget/NestedScrollView;->z:I
+    .line 109
+    .line 110
+    iput v5, p0, Landroidx/core/widget/NestedScrollView;->q:I
 
-    iget-object p1, p0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
+    .line 111
+    .line 112
+    iget-object p1, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
 
+    .line 113
+    .line 114
     if-eqz p1, :cond_7
 
+    .line 115
+    .line 116
     invoke-virtual {p1}, Landroid/view/VelocityTracker;->recycle()V
 
-    iput-object v3, p0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
+    .line 117
+    .line 118
+    .line 119
+    iput-object v3, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
 
+    .line 120
+    .line 121
     :cond_7
     invoke-virtual {p0}, Landroid/view/View;->getScrollX()I
 
+    .line 122
+    .line 123
+    .line 124
     move-result v6
 
+    .line 125
     invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
 
+    .line 126
+    .line 127
+    .line 128
     move-result v7
 
+    .line 129
     const/4 v10, 0x0
 
+    .line 130
     invoke-virtual {p0}, Landroidx/core/widget/NestedScrollView;->getScrollRange()I
 
+    .line 131
+    .line 132
+    .line 133
     move-result v11
 
-    iget-object v5, p0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
+    .line 134
+    iget-object v5, p0, Landroidx/core/widget/NestedScrollView;->b:Landroid/widget/OverScroller;
 
+    .line 135
+    .line 136
     const/4 v8, 0x0
 
+    .line 137
     const/4 v9, 0x0
 
+    .line 138
     invoke-virtual/range {v5 .. v11}, Landroid/widget/OverScroller;->springBack(IIIIII)Z
 
+    .line 139
+    .line 140
+    .line 141
     move-result p1
 
+    .line 142
     if-eqz p1, :cond_8
 
+    .line 143
+    .line 144
     invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
 
+    .line 145
+    .line 146
+    .line 147
     :cond_8
-    invoke-virtual {p0, v4}, Landroidx/core/widget/NestedScrollView;->w(I)V
+    invoke-virtual {p0, v4}, Landroidx/core/widget/NestedScrollView;->p(I)V
 
+    .line 148
+    .line 149
+    .line 150
     goto/16 :goto_3
 
+    .line 151
+    .line 152
     :cond_9
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
 
+    .line 153
+    .line 154
+    .line 155
     move-result v0
 
+    .line 156
     float-to-int v0, v0
 
+    .line 157
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
 
+    .line 158
+    .line 159
+    .line 160
     move-result v5
 
+    .line 161
     float-to-int v5, v5
 
+    .line 162
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
+    .line 163
+    .line 164
+    .line 165
     move-result v6
 
+    .line 166
+    iget-object v7, p0, Landroidx/core/widget/NestedScrollView;->b:Landroid/widget/OverScroller;
+
+    .line 167
+    .line 168
     if-lez v6, :cond_d
 
+    .line 169
+    .line 170
     invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
 
+    .line 171
+    .line 172
+    .line 173
     move-result v6
 
+    .line 174
     invoke-virtual {p0, v4}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v7
+    .line 175
+    .line 176
+    .line 177
+    move-result-object v8
 
-    invoke-virtual {v7}, Landroid/view/View;->getTop()I
+    .line 178
+    invoke-virtual {v8}, Landroid/view/View;->getTop()I
 
-    move-result v8
+    .line 179
+    .line 180
+    .line 181
+    move-result v9
 
-    sub-int/2addr v8, v6
+    .line 182
+    sub-int/2addr v9, v6
 
-    if-lt v0, v8, :cond_d
+    .line 183
+    if-lt v0, v9, :cond_d
 
-    invoke-virtual {v7}, Landroid/view/View;->getBottom()I
+    .line 184
+    .line 185
+    invoke-virtual {v8}, Landroid/view/View;->getBottom()I
 
-    move-result v8
+    .line 186
+    .line 187
+    .line 188
+    move-result v9
 
-    sub-int/2addr v8, v6
+    .line 189
+    sub-int/2addr v9, v6
 
-    if-ge v0, v8, :cond_d
+    .line 190
+    if-ge v0, v9, :cond_d
 
-    invoke-virtual {v7}, Landroid/view/View;->getLeft()I
+    .line 191
+    .line 192
+    invoke-virtual {v8}, Landroid/view/View;->getLeft()I
 
+    .line 193
+    .line 194
+    .line 195
     move-result v6
 
+    .line 196
     if-lt v5, v6, :cond_d
 
-    invoke-virtual {v7}, Landroid/view/View;->getRight()I
+    .line 197
+    .line 198
+    invoke-virtual {v8}, Landroid/view/View;->getRight()I
 
+    .line 199
+    .line 200
+    .line 201
     move-result v6
 
+    .line 202
     if-ge v5, v6, :cond_d
 
-    iput v0, p0, Landroidx/core/widget/NestedScrollView;->o:I
+    .line 203
+    .line 204
+    iput v0, p0, Landroidx/core/widget/NestedScrollView;->f:I
 
+    .line 205
+    .line 206
     invoke-virtual {p1, v4}, Landroid/view/MotionEvent;->getPointerId(I)I
 
+    .line 207
+    .line 208
+    .line 209
     move-result v0
 
-    iput v0, p0, Landroidx/core/widget/NestedScrollView;->z:I
+    .line 210
+    iput v0, p0, Landroidx/core/widget/NestedScrollView;->q:I
 
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
+    .line 211
+    .line 212
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
 
+    .line 213
+    .line 214
     if-nez v0, :cond_a
 
+    .line 215
+    .line 216
     invoke-static {}, Landroid/view/VelocityTracker;->obtain()Landroid/view/VelocityTracker;
 
+    .line 217
+    .line 218
+    .line 219
     move-result-object v0
 
-    iput-object v0, p0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
+    .line 220
+    iput-object v0, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
 
+    .line 221
+    .line 222
     goto :goto_0
 
+    .line 223
     :cond_a
     invoke-virtual {v0}, Landroid/view/VelocityTracker;->clear()V
 
+    .line 224
+    .line 225
+    .line 226
     :goto_0
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
 
+    .line 227
+    .line 228
     invoke-virtual {v0, p1}, Landroid/view/VelocityTracker;->addMovement(Landroid/view/MotionEvent;)V
 
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
+    .line 229
+    .line 230
+    .line 231
+    invoke-virtual {v7}, Landroid/widget/OverScroller;->computeScrollOffset()Z
 
-    invoke-virtual {v0}, Landroid/widget/OverScroller;->computeScrollOffset()Z
+    .line 232
+    .line 233
+    .line 234
+    invoke-virtual {p0, p1}, Landroidx/core/widget/NestedScrollView;->o(Landroid/view/MotionEvent;)Z
 
-    invoke-virtual {p0, p1}, Landroidx/core/widget/NestedScrollView;->v(Landroid/view/MotionEvent;)Z
-
+    .line 235
+    .line 236
+    .line 237
     move-result p1
 
+    .line 238
     if-nez p1, :cond_c
 
-    iget-object p1, p0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
+    .line 239
+    .line 240
+    invoke-virtual {v7}, Landroid/widget/OverScroller;->isFinished()Z
 
-    invoke-virtual {p1}, Landroid/widget/OverScroller;->isFinished()Z
-
+    .line 241
+    .line 242
+    .line 243
     move-result p1
 
+    .line 244
     if-nez p1, :cond_b
 
+    .line 245
+    .line 246
     goto :goto_1
 
+    .line 247
     :cond_b
     move v1, v4
 
+    .line 248
     :cond_c
     :goto_1
-    iput-boolean v1, p0, Landroidx/core/widget/NestedScrollView;->s:Z
+    iput-boolean v1, p0, Landroidx/core/widget/NestedScrollView;->j:Z
 
-    invoke-virtual {p0, v2, v4}, Landroidx/core/widget/NestedScrollView;->u(II)V
+    .line 249
+    .line 250
+    iget-object p1, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
 
+    .line 251
+    .line 252
+    invoke-virtual {p1, v2, v4}, Ltu1;->mpow(II)Z
+
+    .line 253
+    .line 254
+    .line 255
     goto :goto_3
 
+    .line 256
     :cond_d
-    invoke-virtual {p0, p1}, Landroidx/core/widget/NestedScrollView;->v(Landroid/view/MotionEvent;)Z
+    invoke-virtual {p0, p1}, Landroidx/core/widget/NestedScrollView;->o(Landroid/view/MotionEvent;)Z
 
+    .line 257
+    .line 258
+    .line 259
     move-result p1
 
+    .line 260
     if-nez p1, :cond_f
 
-    iget-object p1, p0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
+    .line 261
+    .line 262
+    invoke-virtual {v7}, Landroid/widget/OverScroller;->isFinished()Z
 
-    invoke-virtual {p1}, Landroid/widget/OverScroller;->isFinished()Z
-
+    .line 263
+    .line 264
+    .line 265
     move-result p1
 
+    .line 266
     if-nez p1, :cond_e
 
+    .line 267
+    .line 268
     goto :goto_2
 
+    .line 269
     :cond_e
     move v1, v4
 
+    .line 270
     :cond_f
     :goto_2
-    iput-boolean v1, p0, Landroidx/core/widget/NestedScrollView;->s:Z
+    iput-boolean v1, p0, Landroidx/core/widget/NestedScrollView;->j:Z
 
-    iget-object p1, p0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
+    .line 271
+    .line 272
+    iget-object p1, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
 
+    .line 273
+    .line 274
     if-eqz p1, :cond_10
 
+    .line 275
+    .line 276
     invoke-virtual {p1}, Landroid/view/VelocityTracker;->recycle()V
 
-    iput-object v3, p0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
+    .line 277
+    .line 278
+    .line 279
+    iput-object v3, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
 
+    .line 280
+    .line 281
     :cond_10
     :goto_3
-    iget-boolean p1, p0, Landroidx/core/widget/NestedScrollView;->s:Z
+    iget-boolean p0, p0, Landroidx/core/widget/NestedScrollView;->j:Z
 
-    return p1
+    .line 282
+    .line 283
+    return p0
 .end method
 
 .method public final onLayout(ZIIII)V
-    .locals 2
+    .locals 1
 
+    .line 1
     invoke-super/range {p0 .. p5}, Landroid/widget/FrameLayout;->onLayout(ZIIII)V
 
-    move-object p1, p0
+    .line 2
+    .line 3
+    .line 4
+    const/4 p1, 0x0
 
+    .line 5
+    iput-boolean p1, p0, Landroidx/core/widget/NestedScrollView;->g:Z
+
+    .line 6
+    .line 7
+    iget-object p2, p0, Landroidx/core/widget/NestedScrollView;->i:Landroid/view/View;
+
+    .line 8
+    .line 9
+    if-eqz p2, :cond_0
+
+    .line 10
+    .line 11
+    invoke-static {p2, p0}, Landroidx/core/widget/NestedScrollView;->e(Landroid/view/View;Landroidx/core/widget/NestedScrollView;)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p2
+
+    .line 15
+    if-eqz p2, :cond_0
+
+    .line 16
+    .line 17
+    iget-object p2, p0, Landroidx/core/widget/NestedScrollView;->i:Landroid/view/View;
+
+    .line 18
+    .line 19
+    iget-object p4, p0, Landroidx/core/widget/NestedScrollView;->a:Landroid/graphics/Rect;
+
+    .line 20
+    .line 21
+    invoke-virtual {p2, p4}, Landroid/view/View;->getDrawingRect(Landroid/graphics/Rect;)V
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-virtual {p0, p2, p4}, Landroid/view/ViewGroup;->offsetDescendantRectToMyCoords(Landroid/view/View;Landroid/graphics/Rect;)V
+
+    .line 25
+    .line 26
+    .line 27
+    invoke-virtual {p0, p4}, Landroidx/core/widget/NestedScrollView;->bgdu(Landroid/graphics/Rect;)I
+
+    .line 28
+    .line 29
+    .line 30
+    move-result p2
+
+    .line 31
+    if-eqz p2, :cond_0
+
+    .line 32
+    .line 33
+    invoke-virtual {p0, p1, p2}, Landroid/view/View;->scrollBy(II)V
+
+    .line 34
+    .line 35
+    .line 36
+    :cond_0
     const/4 p2, 0x0
 
-    iput-boolean p2, p1, Landroidx/core/widget/NestedScrollView;->p:Z
+    .line 37
+    iput-object p2, p0, Landroidx/core/widget/NestedScrollView;->i:Landroid/view/View;
 
-    iget-object p4, p1, Landroidx/core/widget/NestedScrollView;->r:Landroid/view/View;
+    .line 38
+    .line 39
+    iget-boolean p4, p0, Landroidx/core/widget/NestedScrollView;->h:Z
 
-    if-eqz p4, :cond_0
+    .line 40
+    .line 41
+    if-nez p4, :cond_6
 
-    invoke-static {p4, p0}, Landroidx/core/widget/NestedScrollView;->k(Landroid/view/View;Landroidx/core/widget/NestedScrollView;)Z
+    .line 42
+    .line 43
+    iget-object p4, p0, Landroidx/core/widget/NestedScrollView;->v:Lru1;
 
-    move-result p4
+    .line 44
+    .line 45
+    if-eqz p4, :cond_1
 
-    if-eqz p4, :cond_0
-
-    iget-object p4, p1, Landroidx/core/widget/NestedScrollView;->r:Landroid/view/View;
-
-    iget-object v0, p1, Landroidx/core/widget/NestedScrollView;->k:Landroid/graphics/Rect;
-
-    invoke-virtual {p4, v0}, Landroid/view/View;->getDrawingRect(Landroid/graphics/Rect;)V
-
-    invoke-virtual {p0, p4, v0}, Landroid/view/ViewGroup;->offsetDescendantRectToMyCoords(Landroid/view/View;Landroid/graphics/Rect;)V
-
-    invoke-virtual {p0, v0}, Landroidx/core/widget/NestedScrollView;->h(Landroid/graphics/Rect;)I
-
-    move-result p4
-
-    if-eqz p4, :cond_0
-
-    invoke-virtual {p0, p2, p4}, Landroid/view/View;->scrollBy(II)V
-
-    :cond_0
-    const/4 p4, 0x0
-
-    iput-object p4, p1, Landroidx/core/widget/NestedScrollView;->r:Landroid/view/View;
-
-    iget-boolean v0, p1, Landroidx/core/widget/NestedScrollView;->q:Z
-
-    if-nez v0, :cond_6
-
-    iget-object v0, p1, Landroidx/core/widget/NestedScrollView;->E:Le1/j;
-
-    if-eqz v0, :cond_1
-
+    .line 46
+    .line 47
     invoke-virtual {p0}, Landroid/view/View;->getScrollX()I
 
-    move-result v0
+    .line 48
+    .line 49
+    .line 50
+    move-result p4
 
-    iget-object v1, p1, Landroidx/core/widget/NestedScrollView;->E:Le1/j;
+    .line 51
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->v:Lru1;
 
-    iget v1, v1, Le1/j;->i:I
+    .line 52
+    .line 53
+    iget v0, v0, Lru1;->cjea:I
 
-    invoke-virtual {p0, v0, v1}, Landroidx/core/widget/NestedScrollView;->scrollTo(II)V
+    .line 54
+    .line 55
+    invoke-virtual {p0, p4, v0}, Landroidx/core/widget/NestedScrollView;->scrollTo(II)V
 
-    iput-object p4, p1, Landroidx/core/widget/NestedScrollView;->E:Le1/j;
+    .line 56
+    .line 57
+    .line 58
+    iput-object p2, p0, Landroidx/core/widget/NestedScrollView;->v:Lru1;
 
+    .line 59
+    .line 60
     :cond_1
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
-    move-result p4
+    .line 61
+    .line 62
+    .line 63
+    move-result p2
 
-    if-lez p4, :cond_2
+    .line 64
+    if-lez p2, :cond_2
 
-    invoke-virtual {p0, p2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    .line 65
+    .line 66
+    invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
+    .line 67
+    .line 68
+    .line 69
+    move-result-object p2
+
+    .line 70
+    invoke-virtual {p2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 71
+    .line 72
+    .line 73
     move-result-object p4
 
-    invoke-virtual {p4}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    .line 74
+    check-cast p4, Landroid/widget/FrameLayout$LayoutParams;
 
-    move-result-object v0
+    .line 75
+    .line 76
+    invoke-virtual {p2}, Landroid/view/View;->getMeasuredHeight()I
 
-    check-cast v0, Landroid/widget/FrameLayout$LayoutParams;
+    .line 77
+    .line 78
+    .line 79
+    move-result p2
 
-    invoke-virtual {p4}, Landroid/view/View;->getMeasuredHeight()I
+    .line 80
+    iget v0, p4, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    move-result p4
+    .line 81
+    .line 82
+    add-int/2addr p2, v0
 
-    iget v1, v0, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+    .line 83
+    iget p4, p4, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
-    add-int/2addr p4, v1
+    .line 84
+    .line 85
+    add-int/2addr p2, p4
 
-    iget v0, v0, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
-
-    add-int/2addr p4, v0
-
+    .line 86
     goto :goto_0
 
+    .line 87
     :cond_2
-    move p4, p2
+    move p2, p1
 
+    .line 88
     :goto_0
     sub-int/2addr p5, p3
 
+    .line 89
     invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
 
+    .line 90
+    .line 91
+    .line 92
     move-result p3
 
+    .line 93
     sub-int/2addr p5, p3
 
+    .line 94
     invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
 
+    .line 95
+    .line 96
+    .line 97
     move-result p3
 
+    .line 98
     sub-int/2addr p5, p3
 
+    .line 99
     invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
 
+    .line 100
+    .line 101
+    .line 102
     move-result p3
 
-    if-ge p5, p4, :cond_5
+    .line 103
+    if-ge p5, p2, :cond_5
 
+    .line 104
+    .line 105
     if-gez p3, :cond_3
 
+    .line 106
+    .line 107
     goto :goto_1
 
+    .line 108
     :cond_3
-    add-int p2, p5, p3
+    add-int p1, p5, p3
 
-    if-le p2, p4, :cond_4
+    .line 109
+    .line 110
+    if-le p1, p2, :cond_4
 
-    sub-int p2, p4, p5
+    .line 111
+    .line 112
+    sub-int p1, p2, p5
 
+    .line 113
+    .line 114
     goto :goto_1
 
+    .line 115
     :cond_4
-    move p2, p3
+    move p1, p3
 
+    .line 116
     :cond_5
     :goto_1
-    if-eq p2, p3, :cond_6
+    if-eq p1, p3, :cond_6
 
+    .line 117
+    .line 118
     invoke-virtual {p0}, Landroid/view/View;->getScrollX()I
 
-    move-result p3
+    .line 119
+    .line 120
+    .line 121
+    move-result p2
 
-    invoke-virtual {p0, p3, p2}, Landroidx/core/widget/NestedScrollView;->scrollTo(II)V
+    .line 122
+    invoke-virtual {p0, p2, p1}, Landroidx/core/widget/NestedScrollView;->scrollTo(II)V
 
+    .line 123
+    .line 124
+    .line 125
     :cond_6
     invoke-virtual {p0}, Landroid/view/View;->getScrollX()I
 
-    move-result p2
+    .line 126
+    .line 127
+    .line 128
+    move-result p1
 
+    .line 129
     invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
 
-    move-result p3
+    .line 130
+    .line 131
+    .line 132
+    move-result p2
 
-    invoke-virtual {p0, p2, p3}, Landroidx/core/widget/NestedScrollView;->scrollTo(II)V
+    .line 133
+    invoke-virtual {p0, p1, p2}, Landroidx/core/widget/NestedScrollView;->scrollTo(II)V
 
-    const/4 p2, 0x1
+    .line 134
+    .line 135
+    .line 136
+    const/4 p1, 0x1
 
-    iput-boolean p2, p1, Landroidx/core/widget/NestedScrollView;->q:Z
+    .line 137
+    iput-boolean p1, p0, Landroidx/core/widget/NestedScrollView;->h:Z
 
+    .line 138
+    .line 139
     return-void
 .end method
 
 .method public final onMeasure(II)V
     .locals 4
 
+    .line 1
     invoke-super {p0, p1, p2}, Landroid/widget/FrameLayout;->onMeasure(II)V
 
-    iget-boolean v0, p0, Landroidx/core/widget/NestedScrollView;->u:Z
+    .line 2
+    .line 3
+    .line 4
+    iget-boolean v0, p0, Landroidx/core/widget/NestedScrollView;->l:Z
 
+    .line 5
+    .line 6
     if-nez v0, :cond_0
 
+    .line 7
+    .line 8
     goto :goto_0
 
+    .line 9
     :cond_0
     invoke-static {p2}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
+    .line 10
+    .line 11
+    .line 12
     move-result p2
 
+    .line 13
     if-nez p2, :cond_1
 
+    .line 14
+    .line 15
     goto :goto_0
 
+    .line 16
     :cond_1
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
+    .line 17
+    .line 18
+    .line 19
     move-result p2
 
+    .line 20
     if-lez p2, :cond_2
 
+    .line 21
+    .line 22
     const/4 p2, 0x0
 
+    .line 23
     invoke-virtual {p0, p2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
+    .line 24
+    .line 25
+    .line 26
     move-result-object p2
 
+    .line 27
     invoke-virtual {p2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
+    .line 28
+    .line 29
+    .line 30
     move-result-object v0
 
+    .line 31
     check-cast v0, Landroid/widget/FrameLayout$LayoutParams;
 
+    .line 32
+    .line 33
     invoke-virtual {p2}, Landroid/view/View;->getMeasuredHeight()I
 
+    .line 34
+    .line 35
+    .line 36
     move-result v1
 
+    .line 37
     invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
 
+    .line 38
+    .line 39
+    .line 40
     move-result v2
 
+    .line 41
     invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
 
+    .line 42
+    .line 43
+    .line 44
     move-result v3
 
+    .line 45
     sub-int/2addr v2, v3
 
+    .line 46
     invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
 
+    .line 47
+    .line 48
+    .line 49
     move-result v3
 
+    .line 50
     sub-int/2addr v2, v3
 
+    .line 51
     iget v3, v0, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
+    .line 52
+    .line 53
     sub-int/2addr v2, v3
 
+    .line 54
     iget v3, v0, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
+    .line 55
+    .line 56
     sub-int/2addr v2, v3
 
+    .line 57
     if-ge v1, v2, :cond_2
 
+    .line 58
+    .line 59
     invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
 
+    .line 60
+    .line 61
+    .line 62
     move-result v1
 
+    .line 63
     invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
 
-    move-result v3
+    .line 64
+    .line 65
+    .line 66
+    move-result p0
 
-    add-int/2addr v3, v1
+    .line 67
+    add-int/2addr p0, v1
 
+    .line 68
     iget v1, v0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    add-int/2addr v3, v1
+    .line 69
+    .line 70
+    add-int/2addr p0, v1
 
+    .line 71
     iget v1, v0, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
-    add-int/2addr v3, v1
+    .line 72
+    .line 73
+    add-int/2addr p0, v1
 
+    .line 74
     iget v0, v0, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
-    invoke-static {p1, v3, v0}, Landroid/view/ViewGroup;->getChildMeasureSpec(III)I
+    .line 75
+    .line 76
+    invoke-static {p1, p0, v0}, Landroid/view/ViewGroup;->getChildMeasureSpec(III)I
 
+    .line 77
+    .line 78
+    .line 79
+    move-result p0
+
+    .line 80
+    const/high16 p1, 0x40000000    # 2.0f
+
+    .line 81
+    .line 82
+    invoke-static {v2, p1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    .line 83
+    .line 84
+    .line 85
     move-result p1
 
-    const/high16 v0, 0x40000000    # 2.0f
+    .line 86
+    invoke-virtual {p2, p0, p1}, Landroid/view/View;->measure(II)V
 
-    invoke-static {v2, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result v0
-
-    invoke-virtual {p2, p1, v0}, Landroid/view/View;->measure(II)V
-
+    .line 87
+    .line 88
+    .line 89
     :cond_2
     :goto_0
     return-void
@@ -4196,262 +7305,448 @@
 .method public final onNestedFling(Landroid/view/View;FFZ)Z
     .locals 0
 
+    .line 1
     if-nez p4, :cond_0
 
+    .line 2
+    .line 3
     const/4 p1, 0x0
 
+    .line 4
     const/4 p2, 0x1
 
+    .line 5
     invoke-virtual {p0, p1, p3, p2}, Landroidx/core/widget/NestedScrollView;->dispatchNestedFling(FFZ)Z
 
+    .line 6
+    .line 7
+    .line 8
     float-to-int p1, p3
 
-    invoke-virtual {p0, p1}, Landroidx/core/widget/NestedScrollView;->i(I)V
+    .line 9
+    invoke-virtual {p0, p1}, Landroidx/core/widget/NestedScrollView;->c(I)V
 
+    .line 10
+    .line 11
+    .line 12
     return p2
 
+    .line 13
     :cond_0
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    return p1
+    .line 14
+    return p0
 .end method
 
 .method public final onNestedPreFling(Landroid/view/View;FF)Z
     .locals 0
 
-    iget-object p1, p0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
+    .line 1
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
 
-    invoke-virtual {p1, p2, p3}, La1/g;->b(FF)Z
+    .line 2
+    .line 3
+    invoke-virtual {p0, p2, p3}, Ltu1;->rqym(FF)Z
 
-    move-result p1
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    return p1
+    .line 7
+    return p0
 .end method
 
 .method public final onNestedPreScroll(Landroid/view/View;II[I)V
     .locals 6
 
+    .line 1
+    const/4 v2, 0x0
+
+    .line 2
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
+
+    .line 3
+    .line 4
     const/4 v5, 0x0
 
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
+    .line 5
+    move v3, p2
 
-    const/4 v3, 0x0
+    .line 6
+    move v4, p3
 
-    move v1, p2
+    .line 7
+    move-object v1, p4
 
-    move v2, p3
+    .line 8
+    invoke-virtual/range {v0 .. v5}, Ltu1;->nvkl([I[IIII)Z
 
-    move-object v4, p4
-
-    invoke-virtual/range {v0 .. v5}, La1/g;->c(III[I[I)Z
-
+    .line 9
+    .line 10
+    .line 11
     return-void
 .end method
 
 .method public final onNestedScroll(Landroid/view/View;IIII)V
     .locals 0
 
+    .line 1
     const/4 p1, 0x0
 
+    .line 2
     const/4 p2, 0x0
 
-    invoke-virtual {p0, p5, p1, p2}, Landroidx/core/widget/NestedScrollView;->m(II[I)V
+    .line 3
+    invoke-virtual {p0, p2, p5, p1}, Landroidx/core/widget/NestedScrollView;->g([III)V
 
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method
 
 .method public final onNestedScrollAccepted(Landroid/view/View;Landroid/view/View;I)V
     .locals 1
 
+    .line 1
     const/4 v0, 0x0
 
-    invoke-virtual {p0, p1, p2, p3, v0}, Landroidx/core/widget/NestedScrollView;->a(Landroid/view/View;Landroid/view/View;II)V
+    .line 2
+    invoke-virtual {p0, p1, p2, p3, v0}, Landroidx/core/widget/NestedScrollView;->xwzp(Landroid/view/View;Landroid/view/View;II)V
 
+    .line 3
+    .line 4
+    .line 5
     return-void
 .end method
 
 .method public final onOverScrolled(IIZZ)V
     .locals 0
 
+    .line 1
     invoke-super {p0, p1, p2}, Landroid/view/View;->scrollTo(II)V
 
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
 .method public final onRequestFocusInDescendants(ILandroid/graphics/Rect;)Z
     .locals 3
 
+    .line 1
     const/4 v0, 0x2
 
+    .line 2
     if-ne p1, v0, :cond_0
 
+    .line 3
+    .line 4
     const/16 p1, 0x82
 
+    .line 5
+    .line 6
     goto :goto_0
 
+    .line 7
     :cond_0
     const/4 v0, 0x1
 
+    .line 8
     if-ne p1, v0, :cond_1
 
+    .line 9
+    .line 10
     const/16 p1, 0x21
 
+    .line 11
+    .line 12
     :cond_1
     :goto_0
     if-nez p2, :cond_2
 
+    .line 13
+    .line 14
     invoke-static {}, Landroid/view/FocusFinder;->getInstance()Landroid/view/FocusFinder;
 
+    .line 15
+    .line 16
+    .line 17
     move-result-object v0
 
+    .line 18
     const/4 v1, 0x0
 
+    .line 19
     invoke-virtual {v0, p0, v1, p1}, Landroid/view/FocusFinder;->findNextFocus(Landroid/view/ViewGroup;Landroid/view/View;I)Landroid/view/View;
 
+    .line 20
+    .line 21
+    .line 22
     move-result-object v0
 
+    .line 23
     goto :goto_1
 
+    .line 24
     :cond_2
     invoke-static {}, Landroid/view/FocusFinder;->getInstance()Landroid/view/FocusFinder;
 
+    .line 25
+    .line 26
+    .line 27
     move-result-object v0
 
+    .line 28
     invoke-virtual {v0, p0, p2, p1}, Landroid/view/FocusFinder;->findNextFocusFromRect(Landroid/view/ViewGroup;Landroid/graphics/Rect;I)Landroid/view/View;
 
+    .line 29
+    .line 30
+    .line 31
     move-result-object v0
 
+    .line 32
     :goto_1
     const/4 v1, 0x0
 
+    .line 33
     if-nez v0, :cond_3
 
+    .line 34
+    .line 35
     goto :goto_2
 
+    .line 36
     :cond_3
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
+    .line 37
+    .line 38
+    .line 39
     move-result v2
 
-    invoke-virtual {p0, v0, v1, v2}, Landroidx/core/widget/NestedScrollView;->l(Landroid/view/View;II)Z
+    .line 40
+    invoke-virtual {p0, v0, v1, v2}, Landroidx/core/widget/NestedScrollView;->f(Landroid/view/View;II)Z
 
-    move-result v2
+    .line 41
+    .line 42
+    .line 43
+    move-result p0
 
-    if-nez v2, :cond_4
+    .line 44
+    if-nez p0, :cond_4
 
+    .line 45
+    .line 46
     :goto_2
     return v1
 
+    .line 47
     :cond_4
     invoke-virtual {v0, p1, p2}, Landroid/view/View;->requestFocus(ILandroid/graphics/Rect;)Z
 
-    move-result p1
+    .line 48
+    .line 49
+    .line 50
+    move-result p0
 
-    return p1
+    .line 51
+    return p0
 .end method
 
 .method public final onRestoreInstanceState(Landroid/os/Parcelable;)V
     .locals 1
 
-    instance-of v0, p1, Le1/j;
+    .line 1
+    instance-of v0, p1, Lru1;
 
+    .line 2
+    .line 3
     if-nez v0, :cond_0
 
+    .line 4
+    .line 5
     invoke-super {p0, p1}, Landroid/view/View;->onRestoreInstanceState(Landroid/os/Parcelable;)V
 
+    .line 6
+    .line 7
+    .line 8
     return-void
 
+    .line 9
     :cond_0
-    check-cast p1, Le1/j;
+    check-cast p1, Lru1;
 
+    .line 10
+    .line 11
     invoke-virtual {p1}, Landroid/view/AbsSavedState;->getSuperState()Landroid/os/Parcelable;
 
+    .line 12
+    .line 13
+    .line 14
     move-result-object v0
 
+    .line 15
     invoke-super {p0, v0}, Landroid/view/View;->onRestoreInstanceState(Landroid/os/Parcelable;)V
 
-    iput-object p1, p0, Landroidx/core/widget/NestedScrollView;->E:Le1/j;
+    .line 16
+    .line 17
+    .line 18
+    iput-object p1, p0, Landroidx/core/widget/NestedScrollView;->v:Lru1;
 
+    .line 19
+    .line 20
     invoke-virtual {p0}, Landroidx/core/widget/NestedScrollView;->requestLayout()V
 
+    .line 21
+    .line 22
+    .line 23
     return-void
 .end method
 
 .method public final onSaveInstanceState()Landroid/os/Parcelable;
     .locals 2
 
+    .line 1
     invoke-super {p0}, Landroid/view/View;->onSaveInstanceState()Landroid/os/Parcelable;
 
+    .line 2
+    .line 3
+    .line 4
     move-result-object v0
 
-    new-instance v1, Le1/j;
+    .line 5
+    new-instance v1, Lru1;
 
+    .line 6
+    .line 7
     invoke-direct {v1, v0}, Landroid/view/View$BaseSavedState;-><init>(Landroid/os/Parcelable;)V
 
+    .line 8
+    .line 9
+    .line 10
     invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
 
-    move-result v0
+    .line 11
+    .line 12
+    .line 13
+    move-result p0
 
-    iput v0, v1, Le1/j;->i:I
+    .line 14
+    iput p0, v1, Lru1;->cjea:I
 
+    .line 15
+    .line 16
     return-object v1
 .end method
 
 .method public final onScrollChanged(IIII)V
     .locals 0
 
+    .line 1
     invoke-super {p0, p1, p2, p3, p4}, Landroid/view/View;->onScrollChanged(IIII)V
 
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
 .method public final onSizeChanged(IIII)V
     .locals 0
 
+    .line 1
     invoke-super {p0, p1, p2, p3, p4}, Landroid/view/View;->onSizeChanged(IIII)V
 
+    .line 2
+    .line 3
+    .line 4
     invoke-virtual {p0}, Landroid/view/View;->findFocus()Landroid/view/View;
 
+    .line 5
+    .line 6
+    .line 7
     move-result-object p1
 
+    .line 8
     if-eqz p1, :cond_2
 
+    .line 9
+    .line 10
     if-ne p0, p1, :cond_0
 
+    .line 11
+    .line 12
     goto :goto_0
 
+    .line 13
     :cond_0
     const/4 p2, 0x0
 
-    invoke-virtual {p0, p1, p2, p4}, Landroidx/core/widget/NestedScrollView;->l(Landroid/view/View;II)Z
+    .line 14
+    invoke-virtual {p0, p1, p2, p4}, Landroidx/core/widget/NestedScrollView;->f(Landroid/view/View;II)Z
 
+    .line 15
+    .line 16
+    .line 17
     move-result p3
 
+    .line 18
     if-eqz p3, :cond_2
 
-    iget-object p3, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/graphics/Rect;
+    .line 19
+    .line 20
+    iget-object p3, p0, Landroidx/core/widget/NestedScrollView;->a:Landroid/graphics/Rect;
 
+    .line 21
+    .line 22
     invoke-virtual {p1, p3}, Landroid/view/View;->getDrawingRect(Landroid/graphics/Rect;)V
 
+    .line 23
+    .line 24
+    .line 25
     invoke-virtual {p0, p1, p3}, Landroid/view/ViewGroup;->offsetDescendantRectToMyCoords(Landroid/view/View;Landroid/graphics/Rect;)V
 
-    invoke-virtual {p0, p3}, Landroidx/core/widget/NestedScrollView;->h(Landroid/graphics/Rect;)I
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {p0, p3}, Landroidx/core/widget/NestedScrollView;->bgdu(Landroid/graphics/Rect;)I
 
+    .line 29
+    .line 30
+    .line 31
     move-result p1
 
+    .line 32
     if-eqz p1, :cond_2
 
-    iget-boolean p3, p0, Landroidx/core/widget/NestedScrollView;->v:Z
+    .line 33
+    .line 34
+    iget-boolean p3, p0, Landroidx/core/widget/NestedScrollView;->m:Z
 
+    .line 35
+    .line 36
     if-eqz p3, :cond_1
 
-    invoke-virtual {p0, p2, p1, p2}, Landroidx/core/widget/NestedScrollView;->t(IIZ)V
+    .line 37
+    .line 38
+    invoke-virtual {p0, p2, p1, p2}, Landroidx/core/widget/NestedScrollView;->n(IIZ)V
 
+    .line 39
+    .line 40
+    .line 41
     return-void
 
+    .line 42
     :cond_1
     invoke-virtual {p0, p2, p1}, Landroid/view/View;->scrollBy(II)V
 
+    .line 43
+    .line 44
+    .line 45
     :cond_2
     :goto_0
     return-void
@@ -4460,1310 +7755,1314 @@
 .method public final onStartNestedScroll(Landroid/view/View;Landroid/view/View;I)Z
     .locals 1
 
+    .line 1
     const/4 v0, 0x0
 
-    invoke-virtual {p0, p1, p2, p3, v0}, Landroidx/core/widget/NestedScrollView;->f(Landroid/view/View;Landroid/view/View;II)Z
+    .line 2
+    invoke-virtual {p0, p1, p2, p3, v0}, Landroidx/core/widget/NestedScrollView;->a(Landroid/view/View;Landroid/view/View;II)Z
 
-    move-result p1
+    .line 3
+    .line 4
+    .line 5
+    move-result p0
 
-    return p1
+    .line 6
+    return p0
 .end method
 
 .method public final onStopNestedScroll(Landroid/view/View;)V
     .locals 1
 
+    .line 1
     const/4 v0, 0x0
 
-    invoke-virtual {p0, p1, v0}, Landroidx/core/widget/NestedScrollView;->c(Landroid/view/View;I)V
+    .line 2
+    invoke-virtual {p0, p1, v0}, Landroidx/core/widget/NestedScrollView;->rqym(Landroid/view/View;I)V
 
+    .line 3
+    .line 4
+    .line 5
     return-void
 .end method
 
 .method public final onTouchEvent(Landroid/view/MotionEvent;)Z
-    .locals 17
+    .locals 20
 
+    .line 1
     move-object/from16 v0, p0
 
-    move-object/from16 v1, p1
+    .line 2
+    .line 3
+    move-object/from16 v3, p1
 
-    iget-object v2, v0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
+    .line 4
+    .line 5
+    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
 
-    if-nez v2, :cond_0
+    .line 6
+    .line 7
+    if-nez v1, :cond_0
 
+    .line 8
+    .line 9
     invoke-static {}, Landroid/view/VelocityTracker;->obtain()Landroid/view/VelocityTracker;
 
-    move-result-object v2
-
-    iput-object v2, v0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
-
-    :cond_0
-    invoke-virtual {v1}, Landroid/view/MotionEvent;->getActionMasked()I
-
-    move-result v2
-
-    const/4 v3, 0x0
-
-    if-nez v2, :cond_1
-
-    iput v3, v0, Landroidx/core/widget/NestedScrollView;->C:I
-
-    :cond_1
-    invoke-static {v1}, Landroid/view/MotionEvent;->obtain(Landroid/view/MotionEvent;)Landroid/view/MotionEvent;
-
-    move-result-object v4
-
-    iget v5, v0, Landroidx/core/widget/NestedScrollView;->C:I
-
-    int-to-float v5, v5
-
-    const/4 v6, 0x0
-
-    invoke-virtual {v4, v6, v5}, Landroid/view/MotionEvent;->offsetLocation(FF)V
-
-    const/4 v5, 0x2
-
-    const/4 v7, 0x1
-
-    if-eqz v2, :cond_18
-
-    const/4 v8, 0x0
-
-    const/4 v9, -0x1
-
-    iget-object v10, v0, Landroidx/core/widget/NestedScrollView;->m:Landroid/widget/EdgeEffect;
-
-    iget-object v11, v0, Landroidx/core/widget/NestedScrollView;->n:Landroid/widget/EdgeEffect;
-
-    if-eq v2, v7, :cond_10
-
-    if-eq v2, v5, :cond_7
-
-    const/4 v5, 0x3
-
-    if-eq v2, v5, :cond_4
-
-    const/4 v3, 0x5
-
-    if-eq v2, v3, :cond_3
-
-    const/4 v3, 0x6
-
-    if-eq v2, v3, :cond_2
-
-    goto/16 :goto_4
-
-    :cond_2
-    invoke-virtual/range {p0 .. p1}, Landroidx/core/widget/NestedScrollView;->n(Landroid/view/MotionEvent;)V
-
-    iget v2, v0, Landroidx/core/widget/NestedScrollView;->z:I
-
-    invoke-virtual {v1, v2}, Landroid/view/MotionEvent;->findPointerIndex(I)I
-
-    move-result v2
-
-    invoke-virtual {v1, v2}, Landroid/view/MotionEvent;->getY(I)F
-
-    move-result v1
-
-    float-to-int v1, v1
-
-    iput v1, v0, Landroidx/core/widget/NestedScrollView;->o:I
-
-    goto/16 :goto_4
-
-    :cond_3
-    invoke-virtual {v1}, Landroid/view/MotionEvent;->getActionIndex()I
-
-    move-result v2
-
-    invoke-virtual {v1, v2}, Landroid/view/MotionEvent;->getY(I)F
-
-    move-result v3
-
-    float-to-int v3, v3
-
-    iput v3, v0, Landroidx/core/widget/NestedScrollView;->o:I
-
-    invoke-virtual {v1, v2}, Landroid/view/MotionEvent;->getPointerId(I)I
-
-    move-result v1
-
-    iput v1, v0, Landroidx/core/widget/NestedScrollView;->z:I
-
-    goto/16 :goto_4
-
-    :cond_4
-    iget-boolean v1, v0, Landroidx/core/widget/NestedScrollView;->s:Z
-
-    if-eqz v1, :cond_5
-
-    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
-
-    move-result v1
-
-    if-lez v1, :cond_5
-
-    invoke-virtual {v0}, Landroid/view/View;->getScrollX()I
-
-    move-result v11
-
-    invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
-
-    move-result v12
-
-    const/4 v15, 0x0
-
-    invoke-virtual {v0}, Landroidx/core/widget/NestedScrollView;->getScrollRange()I
-
-    move-result v16
-
-    iget-object v10, v0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
-
-    const/4 v13, 0x0
-
-    const/4 v14, 0x0
-
-    invoke-virtual/range {v10 .. v16}, Landroid/widget/OverScroller;->springBack(IIIIII)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_5
-
-    invoke-virtual {v0}, Landroid/view/View;->postInvalidateOnAnimation()V
-
-    :cond_5
-    iput v9, v0, Landroidx/core/widget/NestedScrollView;->z:I
-
-    iput-boolean v3, v0, Landroidx/core/widget/NestedScrollView;->s:Z
-
-    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
-
-    if-eqz v1, :cond_6
-
-    invoke-virtual {v1}, Landroid/view/VelocityTracker;->recycle()V
-
-    iput-object v8, v0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
-
-    :cond_6
-    invoke-virtual {v0, v3}, Landroidx/core/widget/NestedScrollView;->w(I)V
-
-    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->m:Landroid/widget/EdgeEffect;
-
-    invoke-virtual {v1}, Landroid/widget/EdgeEffect;->onRelease()V
-
-    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->n:Landroid/widget/EdgeEffect;
-
-    invoke-virtual {v1}, Landroid/widget/EdgeEffect;->onRelease()V
-
-    goto/16 :goto_4
-
-    :cond_7
-    iget v2, v0, Landroidx/core/widget/NestedScrollView;->z:I
-
-    invoke-virtual {v1, v2}, Landroid/view/MotionEvent;->findPointerIndex(I)I
-
-    move-result v2
-
-    if-ne v2, v9, :cond_8
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    const-string v2, "Invalid pointerId="
-
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v2, v0, Landroidx/core/widget/NestedScrollView;->z:I
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v2, " in onTouchEvent"
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
+    .line 10
+    .line 11
+    .line 12
     move-result-object v1
 
-    const-string v2, "NestedScrollView"
+    .line 13
+    iput-object v1, v0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
 
-    invoke-static {v2, v1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+    .line 14
+    .line 15
+    :cond_0
+    invoke-virtual {v3}, Landroid/view/MotionEvent;->getActionMasked()I
 
+    .line 16
+    .line 17
+    .line 18
+    move-result v1
+
+    .line 19
+    const/4 v2, 0x0
+
+    .line 20
+    if-nez v1, :cond_1
+
+    .line 21
+    .line 22
+    iput v2, v0, Landroidx/core/widget/NestedScrollView;->t:I
+
+    .line 23
+    .line 24
+    :cond_1
+    invoke-static {v3}, Landroid/view/MotionEvent;->obtain(Landroid/view/MotionEvent;)Landroid/view/MotionEvent;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v7
+
+    .line 28
+    iget v4, v0, Landroidx/core/widget/NestedScrollView;->t:I
+
+    .line 29
+    .line 30
+    int-to-float v4, v4
+
+    .line 31
+    const/4 v5, 0x0
+
+    .line 32
+    invoke-virtual {v7, v5, v4}, Landroid/view/MotionEvent;->offsetLocation(FF)V
+
+    .line 33
+    .line 34
+    .line 35
+    iget-object v4, v0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
+
+    .line 36
+    .line 37
+    const/4 v6, 0x2
+
+    .line 38
+    const/4 v8, 0x1
+
+    .line 39
+    if-eqz v1, :cond_18
+
+    .line 40
+    .line 41
+    const/4 v9, 0x0
+
+    .line 42
+    const/4 v10, -0x1
+
+    .line 43
+    iget-object v11, v0, Landroidx/core/widget/NestedScrollView;->c:Landroid/widget/EdgeEffect;
+
+    .line 44
+    .line 45
+    iget-object v12, v0, Landroidx/core/widget/NestedScrollView;->d:Landroid/widget/EdgeEffect;
+
+    .line 46
+    .line 47
+    if-eq v1, v8, :cond_10
+
+    .line 48
+    .line 49
+    if-eq v1, v6, :cond_7
+
+    .line 50
+    .line 51
+    const/4 v4, 0x3
+
+    .line 52
+    if-eq v1, v4, :cond_4
+
+    .line 53
+    .line 54
+    const/4 v2, 0x5
+
+    .line 55
+    if-eq v1, v2, :cond_3
+
+    .line 56
+    .line 57
+    const/4 v2, 0x6
+
+    .line 58
+    if-eq v1, v2, :cond_2
+
+    .line 59
+    .line 60
     goto/16 :goto_4
 
-    :cond_8
-    invoke-virtual {v1, v2}, Landroid/view/MotionEvent;->getY(I)F
+    .line 61
+    .line 62
+    :cond_2
+    invoke-virtual/range {p0 .. p1}, Landroidx/core/widget/NestedScrollView;->h(Landroid/view/MotionEvent;)V
 
-    move-result v5
+    .line 63
+    .line 64
+    .line 65
+    iget v1, v0, Landroidx/core/widget/NestedScrollView;->q:I
 
-    float-to-int v5, v5
+    .line 66
+    .line 67
+    invoke-virtual {v3, v1}, Landroid/view/MotionEvent;->findPointerIndex(I)I
 
-    iget v8, v0, Landroidx/core/widget/NestedScrollView;->o:I
+    .line 68
+    .line 69
+    .line 70
+    move-result v1
 
-    sub-int/2addr v8, v5
+    .line 71
+    invoke-virtual {v3, v1}, Landroid/view/MotionEvent;->getY(I)F
 
-    invoke-virtual {v1, v2}, Landroid/view/MotionEvent;->getX(I)F
+    .line 72
+    .line 73
+    .line 74
+    move-result v1
 
-    move-result v9
+    .line 75
+    float-to-int v1, v1
 
-    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+    .line 76
+    iput v1, v0, Landroidx/core/widget/NestedScrollView;->f:I
 
-    move-result v12
+    .line 77
+    .line 78
+    goto/16 :goto_4
 
-    int-to-float v12, v12
+    .line 79
+    .line 80
+    :cond_3
+    invoke-virtual {v3}, Landroid/view/MotionEvent;->getActionIndex()I
 
-    div-float/2addr v9, v12
+    .line 81
+    .line 82
+    .line 83
+    move-result v1
 
-    int-to-float v12, v8
+    .line 84
+    invoke-virtual {v3, v1}, Landroid/view/MotionEvent;->getY(I)F
 
-    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+    .line 85
+    .line 86
+    .line 87
+    move-result v2
 
-    move-result v13
+    .line 88
+    float-to-int v2, v2
 
-    int-to-float v13, v13
+    .line 89
+    iput v2, v0, Landroidx/core/widget/NestedScrollView;->f:I
 
-    div-float/2addr v12, v13
+    .line 90
+    .line 91
+    invoke-virtual {v3, v1}, Landroid/view/MotionEvent;->getPointerId(I)I
 
-    invoke-static {v10}, Ly3/a;->D(Landroid/widget/EdgeEffect;)F
+    .line 92
+    .line 93
+    .line 94
+    move-result v1
 
-    move-result v13
+    .line 95
+    iput v1, v0, Landroidx/core/widget/NestedScrollView;->q:I
 
-    cmpl-float v13, v13, v6
+    .line 96
+    .line 97
+    goto/16 :goto_4
 
-    if-eqz v13, :cond_a
+    .line 98
+    .line 99
+    :cond_4
+    iget-boolean v1, v0, Landroidx/core/widget/NestedScrollView;->j:Z
 
-    neg-float v11, v12
+    .line 100
+    .line 101
+    if-eqz v1, :cond_5
 
-    invoke-static {v10, v11, v9}, Ly3/a;->I(Landroid/widget/EdgeEffect;FF)F
+    .line 102
+    .line 103
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
 
-    move-result v9
+    .line 104
+    .line 105
+    .line 106
+    move-result v1
 
-    neg-float v9, v9
+    .line 107
+    if-lez v1, :cond_5
 
-    invoke-static {v10}, Ly3/a;->D(Landroid/widget/EdgeEffect;)F
+    .line 108
+    .line 109
+    invoke-virtual {v0}, Landroid/view/View;->getScrollX()I
 
-    move-result v11
+    .line 110
+    .line 111
+    .line 112
+    move-result v14
 
-    cmpl-float v6, v11, v6
+    .line 113
+    invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
 
-    if-nez v6, :cond_9
+    .line 114
+    .line 115
+    .line 116
+    move-result v15
 
-    invoke-virtual {v10}, Landroid/widget/EdgeEffect;->onRelease()V
+    .line 117
+    const/16 v18, 0x0
 
-    :cond_9
-    :goto_0
-    move v6, v9
+    .line 118
+    .line 119
+    invoke-virtual {v0}, Landroidx/core/widget/NestedScrollView;->getScrollRange()I
 
-    goto :goto_1
+    .line 120
+    .line 121
+    .line 122
+    move-result v19
 
-    :cond_a
-    invoke-static {v11}, Ly3/a;->D(Landroid/widget/EdgeEffect;)F
+    .line 123
+    iget-object v13, v0, Landroidx/core/widget/NestedScrollView;->b:Landroid/widget/OverScroller;
 
-    move-result v10
+    .line 124
+    .line 125
+    const/16 v16, 0x0
 
-    cmpl-float v10, v10, v6
+    .line 126
+    .line 127
+    const/16 v17, 0x0
 
-    if-eqz v10, :cond_b
+    .line 128
+    .line 129
+    invoke-virtual/range {v13 .. v19}, Landroid/widget/OverScroller;->springBack(IIIIII)Z
 
-    const/high16 v10, 0x3f800000    # 1.0f
+    .line 130
+    .line 131
+    .line 132
+    move-result v1
 
-    sub-float/2addr v10, v9
+    .line 133
+    if-eqz v1, :cond_5
 
-    invoke-static {v11, v12, v10}, Ly3/a;->I(Landroid/widget/EdgeEffect;FF)F
+    .line 134
+    .line 135
+    invoke-virtual {v0}, Landroid/view/View;->postInvalidateOnAnimation()V
 
-    move-result v9
+    .line 136
+    .line 137
+    .line 138
+    :cond_5
+    iput v10, v0, Landroidx/core/widget/NestedScrollView;->q:I
 
-    invoke-static {v11}, Ly3/a;->D(Landroid/widget/EdgeEffect;)F
+    .line 139
+    .line 140
+    iput-boolean v2, v0, Landroidx/core/widget/NestedScrollView;->j:Z
 
-    move-result v10
+    .line 141
+    .line 142
+    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
 
-    cmpl-float v6, v10, v6
+    .line 143
+    .line 144
+    if-eqz v1, :cond_6
 
-    if-nez v6, :cond_9
+    .line 145
+    .line 146
+    invoke-virtual {v1}, Landroid/view/VelocityTracker;->recycle()V
 
+    .line 147
+    .line 148
+    .line 149
+    iput-object v9, v0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
+
+    .line 150
+    .line 151
+    :cond_6
+    invoke-virtual {v0, v2}, Landroidx/core/widget/NestedScrollView;->p(I)V
+
+    .line 152
+    .line 153
+    .line 154
     invoke-virtual {v11}, Landroid/widget/EdgeEffect;->onRelease()V
 
+    .line 155
+    .line 156
+    .line 157
+    invoke-virtual {v12}, Landroid/widget/EdgeEffect;->onRelease()V
+
+    .line 158
+    .line 159
+    .line 160
+    goto/16 :goto_4
+
+    .line 161
+    .line 162
+    :cond_7
+    iget v1, v0, Landroidx/core/widget/NestedScrollView;->q:I
+
+    .line 163
+    .line 164
+    invoke-virtual {v3, v1}, Landroid/view/MotionEvent;->findPointerIndex(I)I
+
+    .line 165
+    .line 166
+    .line 167
+    move-result v1
+
+    .line 168
+    if-ne v1, v10, :cond_8
+
+    .line 169
+    .line 170
+    goto/16 :goto_4
+
+    .line 171
+    .line 172
+    :cond_8
+    invoke-virtual {v3, v1}, Landroid/view/MotionEvent;->getY(I)F
+
+    .line 173
+    .line 174
+    .line 175
+    move-result v2
+
+    .line 176
+    float-to-int v9, v2
+
+    .line 177
+    iget v2, v0, Landroidx/core/widget/NestedScrollView;->f:I
+
+    .line 178
+    .line 179
+    sub-int/2addr v2, v9
+
+    .line 180
+    invoke-virtual {v3, v1}, Landroid/view/MotionEvent;->getX(I)F
+
+    .line 181
+    .line 182
+    .line 183
+    move-result v4
+
+    .line 184
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+
+    .line 185
+    .line 186
+    .line 187
+    move-result v6
+
+    .line 188
+    int-to-float v6, v6
+
+    .line 189
+    div-float/2addr v4, v6
+
+    .line 190
+    int-to-float v6, v2
+
+    .line 191
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+
+    .line 192
+    .line 193
+    .line 194
+    move-result v10
+
+    .line 195
+    int-to-float v10, v10
+
+    .line 196
+    div-float/2addr v6, v10
+
+    .line 197
+    invoke-static {v11}, Lu61;->e(Landroid/widget/EdgeEffect;)F
+
+    .line 198
+    .line 199
+    .line 200
+    move-result v10
+
+    .line 201
+    cmpl-float v10, v10, v5
+
+    .line 202
+    .line 203
+    if-eqz v10, :cond_a
+
+    .line 204
+    .line 205
+    neg-float v6, v6
+
+    .line 206
+    invoke-static {v11, v6, v4}, Lu61;->p(Landroid/widget/EdgeEffect;FF)F
+
+    .line 207
+    .line 208
+    .line 209
+    move-result v4
+
+    .line 210
+    neg-float v4, v4
+
+    .line 211
+    invoke-static {v11}, Lu61;->e(Landroid/widget/EdgeEffect;)F
+
+    .line 212
+    .line 213
+    .line 214
+    move-result v6
+
+    .line 215
+    cmpl-float v5, v6, v5
+
+    .line 216
+    .line 217
+    if-nez v5, :cond_9
+
+    .line 218
+    .line 219
+    invoke-virtual {v11}, Landroid/widget/EdgeEffect;->onRelease()V
+
+    .line 220
+    .line 221
+    .line 222
+    :cond_9
+    :goto_0
+    move v5, v4
+
+    .line 223
+    goto :goto_1
+
+    .line 224
+    :cond_a
+    invoke-static {v12}, Lu61;->e(Landroid/widget/EdgeEffect;)F
+
+    .line 225
+    .line 226
+    .line 227
+    move-result v10
+
+    .line 228
+    cmpl-float v10, v10, v5
+
+    .line 229
+    .line 230
+    if-eqz v10, :cond_b
+
+    .line 231
+    .line 232
+    const/high16 v10, 0x3f800000    # 1.0f
+
+    .line 233
+    .line 234
+    sub-float/2addr v10, v4
+
+    .line 235
+    invoke-static {v12, v6, v10}, Lu61;->p(Landroid/widget/EdgeEffect;FF)F
+
+    .line 236
+    .line 237
+    .line 238
+    move-result v4
+
+    .line 239
+    invoke-static {v12}, Lu61;->e(Landroid/widget/EdgeEffect;)F
+
+    .line 240
+    .line 241
+    .line 242
+    move-result v6
+
+    .line 243
+    cmpl-float v5, v6, v5
+
+    .line 244
+    .line 245
+    if-nez v5, :cond_9
+
+    .line 246
+    .line 247
+    invoke-virtual {v12}, Landroid/widget/EdgeEffect;->onRelease()V
+
+    .line 248
+    .line 249
+    .line 250
     goto :goto_0
 
+    .line 251
     :cond_b
     :goto_1
     invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
-    move-result v9
+    .line 252
+    .line 253
+    .line 254
+    move-result v4
 
-    int-to-float v9, v9
+    .line 255
+    int-to-float v4, v4
 
-    mul-float/2addr v6, v9
+    .line 256
+    mul-float/2addr v5, v4
 
-    invoke-static {v6}, Ljava/lang/Math;->round(F)I
+    .line 257
+    invoke-static {v5}, Ljava/lang/Math;->round(F)I
 
-    move-result v6
+    .line 258
+    .line 259
+    .line 260
+    move-result v4
 
-    if-eqz v6, :cond_c
+    .line 261
+    if-eqz v4, :cond_c
 
+    .line 262
+    .line 263
     invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
+    .line 264
+    .line 265
+    .line 266
     :cond_c
-    sub-int/2addr v8, v6
+    sub-int/2addr v2, v4
 
-    iget-boolean v6, v0, Landroidx/core/widget/NestedScrollView;->s:Z
+    .line 267
+    iget-boolean v4, v0, Landroidx/core/widget/NestedScrollView;->j:Z
 
-    if-nez v6, :cond_f
+    .line 268
+    .line 269
+    if-nez v4, :cond_f
 
-    invoke-static {v8}, Ljava/lang/Math;->abs(I)I
+    .line 270
+    .line 271
+    invoke-static {v2}, Ljava/lang/Math;->abs(I)I
 
-    move-result v6
+    .line 272
+    .line 273
+    .line 274
+    move-result v4
 
-    iget v9, v0, Landroidx/core/widget/NestedScrollView;->w:I
+    .line 275
+    iget v5, v0, Landroidx/core/widget/NestedScrollView;->n:I
 
-    if-le v6, v9, :cond_f
+    .line 276
+    .line 277
+    if-le v4, v5, :cond_f
 
+    .line 278
+    .line 279
     invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
-    move-result-object v6
+    .line 280
+    .line 281
+    .line 282
+    move-result-object v4
 
-    if-eqz v6, :cond_d
+    .line 283
+    if-eqz v4, :cond_d
 
-    invoke-interface {v6, v7}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
+    .line 284
+    .line 285
+    invoke-interface {v4, v8}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
 
+    .line 286
+    .line 287
+    .line 288
     :cond_d
-    iput-boolean v7, v0, Landroidx/core/widget/NestedScrollView;->s:Z
+    iput-boolean v8, v0, Landroidx/core/widget/NestedScrollView;->j:Z
 
-    if-lez v8, :cond_e
+    .line 289
+    .line 290
+    if-lez v2, :cond_e
 
-    iget v6, v0, Landroidx/core/widget/NestedScrollView;->w:I
+    .line 291
+    .line 292
+    sub-int/2addr v2, v5
 
-    sub-int/2addr v8, v6
-
+    .line 293
     goto :goto_2
 
+    .line 294
     :cond_e
-    iget v6, v0, Landroidx/core/widget/NestedScrollView;->w:I
+    add-int/2addr v2, v5
 
-    add-int/2addr v8, v6
-
+    .line 295
     :cond_f
     :goto_2
-    iget-boolean v6, v0, Landroidx/core/widget/NestedScrollView;->s:Z
+    iget-boolean v4, v0, Landroidx/core/widget/NestedScrollView;->j:Z
 
-    if-eqz v6, :cond_1c
+    .line 296
+    .line 297
+    if-eqz v4, :cond_1c
 
-    invoke-virtual {v1, v2}, Landroid/view/MotionEvent;->getX(I)F
+    .line 298
+    .line 299
+    invoke-virtual {v3, v1}, Landroid/view/MotionEvent;->getX(I)F
 
+    .line 300
+    .line 301
+    .line 302
     move-result v1
 
-    float-to-int v1, v1
+    .line 303
+    float-to-int v4, v1
 
-    invoke-virtual {v0, v8, v1, v3, v3}, Landroidx/core/widget/NestedScrollView;->r(IIIZ)I
+    .line 304
+    const/4 v5, 0x0
 
+    .line 305
+    const/4 v6, 0x0
+
+    .line 306
+    move v1, v2
+
+    .line 307
+    const/4 v2, 0x1
+
+    .line 308
+    invoke-virtual/range {v0 .. v6}, Landroidx/core/widget/NestedScrollView;->l(IILandroid/view/MotionEvent;IIZ)I
+
+    .line 309
+    .line 310
+    .line 311
     move-result v1
 
-    sub-int/2addr v5, v1
+    .line 312
+    sub-int/2addr v9, v1
 
-    iput v5, v0, Landroidx/core/widget/NestedScrollView;->o:I
+    .line 313
+    iput v9, v0, Landroidx/core/widget/NestedScrollView;->f:I
 
-    iget v2, v0, Landroidx/core/widget/NestedScrollView;->C:I
+    .line 314
+    .line 315
+    iget v2, v0, Landroidx/core/widget/NestedScrollView;->t:I
 
+    .line 316
+    .line 317
     add-int/2addr v2, v1
 
-    iput v2, v0, Landroidx/core/widget/NestedScrollView;->C:I
+    .line 318
+    iput v2, v0, Landroidx/core/widget/NestedScrollView;->t:I
 
+    .line 319
+    .line 320
     goto/16 :goto_4
 
+    .line 321
+    .line 322
     :cond_10
-    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
+    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
 
-    iget v2, v0, Landroidx/core/widget/NestedScrollView;->y:I
+    .line 323
+    .line 324
+    iget v3, v0, Landroidx/core/widget/NestedScrollView;->p:I
 
-    int-to-float v2, v2
+    .line 325
+    .line 326
+    int-to-float v3, v3
 
-    const/16 v5, 0x3e8
+    .line 327
+    const/16 v6, 0x3e8
 
-    invoke-virtual {v1, v5, v2}, Landroid/view/VelocityTracker;->computeCurrentVelocity(IF)V
+    .line 328
+    .line 329
+    invoke-virtual {v1, v6, v3}, Landroid/view/VelocityTracker;->computeCurrentVelocity(IF)V
 
-    iget v2, v0, Landroidx/core/widget/NestedScrollView;->z:I
+    .line 330
+    .line 331
+    .line 332
+    iget v3, v0, Landroidx/core/widget/NestedScrollView;->q:I
 
-    invoke-virtual {v1, v2}, Landroid/view/VelocityTracker;->getYVelocity(I)F
+    .line 333
+    .line 334
+    invoke-virtual {v1, v3}, Landroid/view/VelocityTracker;->getYVelocity(I)F
 
+    .line 335
+    .line 336
+    .line 337
     move-result v1
 
+    .line 338
     float-to-int v1, v1
 
+    .line 339
     invoke-static {v1}, Ljava/lang/Math;->abs(I)I
 
-    move-result v2
+    .line 340
+    .line 341
+    .line 342
+    move-result v3
 
-    iget v5, v0, Landroidx/core/widget/NestedScrollView;->x:I
+    .line 343
+    iget v6, v0, Landroidx/core/widget/NestedScrollView;->o:I
 
-    if-lt v2, v5, :cond_15
+    .line 344
+    .line 345
+    if-lt v3, v6, :cond_15
 
-    invoke-static {v10}, Ly3/a;->D(Landroid/widget/EdgeEffect;)F
+    .line 346
+    .line 347
+    invoke-static {v11}, Lu61;->e(Landroid/widget/EdgeEffect;)F
 
-    move-result v2
+    .line 348
+    .line 349
+    .line 350
+    move-result v3
 
-    cmpl-float v2, v2, v6
+    .line 351
+    cmpl-float v3, v3, v5
 
-    if-eqz v2, :cond_12
+    .line 352
+    .line 353
+    if-eqz v3, :cond_12
 
-    invoke-virtual {v0, v10, v1}, Landroidx/core/widget/NestedScrollView;->s(Landroid/widget/EdgeEffect;I)Z
+    .line 354
+    .line 355
+    invoke-virtual {v0, v11, v1}, Landroidx/core/widget/NestedScrollView;->m(Landroid/widget/EdgeEffect;I)Z
 
-    move-result v2
+    .line 356
+    .line 357
+    .line 358
+    move-result v3
 
-    if-eqz v2, :cond_11
+    .line 359
+    if-eqz v3, :cond_11
 
-    invoke-virtual {v10, v1}, Landroid/widget/EdgeEffect;->onAbsorb(I)V
+    .line 360
+    .line 361
+    invoke-virtual {v11, v1}, Landroid/widget/EdgeEffect;->onAbsorb(I)V
 
+    .line 362
+    .line 363
+    .line 364
     goto :goto_3
 
+    .line 365
     :cond_11
     neg-int v1, v1
 
-    invoke-virtual {v0, v1}, Landroidx/core/widget/NestedScrollView;->i(I)V
+    .line 366
+    invoke-virtual {v0, v1}, Landroidx/core/widget/NestedScrollView;->c(I)V
 
+    .line 367
+    .line 368
+    .line 369
     goto :goto_3
 
+    .line 370
     :cond_12
-    invoke-static {v11}, Ly3/a;->D(Landroid/widget/EdgeEffect;)F
+    invoke-static {v12}, Lu61;->e(Landroid/widget/EdgeEffect;)F
 
-    move-result v2
+    .line 371
+    .line 372
+    .line 373
+    move-result v3
 
-    cmpl-float v2, v2, v6
+    .line 374
+    cmpl-float v3, v3, v5
 
-    if-eqz v2, :cond_14
+    .line 375
+    .line 376
+    if-eqz v3, :cond_14
 
+    .line 377
+    .line 378
     neg-int v1, v1
 
-    invoke-virtual {v0, v11, v1}, Landroidx/core/widget/NestedScrollView;->s(Landroid/widget/EdgeEffect;I)Z
+    .line 379
+    invoke-virtual {v0, v12, v1}, Landroidx/core/widget/NestedScrollView;->m(Landroid/widget/EdgeEffect;I)Z
 
-    move-result v2
+    .line 380
+    .line 381
+    .line 382
+    move-result v3
 
-    if-eqz v2, :cond_13
+    .line 383
+    if-eqz v3, :cond_13
 
-    invoke-virtual {v11, v1}, Landroid/widget/EdgeEffect;->onAbsorb(I)V
+    .line 384
+    .line 385
+    invoke-virtual {v12, v1}, Landroid/widget/EdgeEffect;->onAbsorb(I)V
 
+    .line 386
+    .line 387
+    .line 388
     goto :goto_3
 
+    .line 389
     :cond_13
-    invoke-virtual {v0, v1}, Landroidx/core/widget/NestedScrollView;->i(I)V
+    invoke-virtual {v0, v1}, Landroidx/core/widget/NestedScrollView;->c(I)V
 
+    .line 390
+    .line 391
+    .line 392
     goto :goto_3
 
+    .line 393
     :cond_14
     neg-int v1, v1
 
-    int-to-float v2, v1
+    .line 394
+    int-to-float v3, v1
 
-    iget-object v5, v0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
+    .line 395
+    invoke-virtual {v4, v5, v3}, Ltu1;->rqym(FF)Z
 
-    invoke-virtual {v5, v6, v2}, La1/g;->b(FF)Z
+    .line 396
+    .line 397
+    .line 398
+    move-result v4
 
-    move-result v5
+    .line 399
+    if-nez v4, :cond_16
 
-    if-nez v5, :cond_16
+    .line 400
+    .line 401
+    invoke-virtual {v0, v5, v3, v8}, Landroidx/core/widget/NestedScrollView;->dispatchNestedFling(FFZ)Z
 
-    invoke-virtual {v0, v6, v2, v7}, Landroidx/core/widget/NestedScrollView;->dispatchNestedFling(FFZ)Z
+    .line 402
+    .line 403
+    .line 404
+    invoke-virtual {v0, v1}, Landroidx/core/widget/NestedScrollView;->c(I)V
 
-    invoke-virtual {v0, v1}, Landroidx/core/widget/NestedScrollView;->i(I)V
-
+    .line 405
+    .line 406
+    .line 407
     goto :goto_3
 
+    .line 408
     :cond_15
     invoke-virtual {v0}, Landroid/view/View;->getScrollX()I
 
-    move-result v11
+    .line 409
+    .line 410
+    .line 411
+    move-result v14
 
+    .line 412
     invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
 
-    move-result v12
+    .line 413
+    .line 414
+    .line 415
+    move-result v15
 
-    const/4 v15, 0x0
+    .line 416
+    const/16 v18, 0x0
 
+    .line 417
+    .line 418
     invoke-virtual {v0}, Landroidx/core/widget/NestedScrollView;->getScrollRange()I
 
-    move-result v16
+    .line 419
+    .line 420
+    .line 421
+    move-result v19
 
-    iget-object v10, v0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
+    .line 422
+    iget-object v13, v0, Landroidx/core/widget/NestedScrollView;->b:Landroid/widget/OverScroller;
 
-    const/4 v13, 0x0
+    .line 423
+    .line 424
+    const/16 v16, 0x0
 
-    const/4 v14, 0x0
+    .line 425
+    .line 426
+    const/16 v17, 0x0
 
-    invoke-virtual/range {v10 .. v16}, Landroid/widget/OverScroller;->springBack(IIIIII)Z
+    .line 427
+    .line 428
+    invoke-virtual/range {v13 .. v19}, Landroid/widget/OverScroller;->springBack(IIIIII)Z
 
+    .line 429
+    .line 430
+    .line 431
     move-result v1
 
+    .line 432
     if-eqz v1, :cond_16
 
+    .line 433
+    .line 434
     invoke-virtual {v0}, Landroid/view/View;->postInvalidateOnAnimation()V
 
+    .line 435
+    .line 436
+    .line 437
     :cond_16
     :goto_3
-    iput v9, v0, Landroidx/core/widget/NestedScrollView;->z:I
+    iput v10, v0, Landroidx/core/widget/NestedScrollView;->q:I
 
-    iput-boolean v3, v0, Landroidx/core/widget/NestedScrollView;->s:Z
+    .line 438
+    .line 439
+    iput-boolean v2, v0, Landroidx/core/widget/NestedScrollView;->j:Z
 
-    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
+    .line 440
+    .line 441
+    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
 
+    .line 442
+    .line 443
     if-eqz v1, :cond_17
 
+    .line 444
+    .line 445
     invoke-virtual {v1}, Landroid/view/VelocityTracker;->recycle()V
 
-    iput-object v8, v0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
+    .line 446
+    .line 447
+    .line 448
+    iput-object v9, v0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
 
+    .line 449
+    .line 450
     :cond_17
-    invoke-virtual {v0, v3}, Landroidx/core/widget/NestedScrollView;->w(I)V
+    invoke-virtual {v0, v2}, Landroidx/core/widget/NestedScrollView;->p(I)V
 
-    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->m:Landroid/widget/EdgeEffect;
+    .line 451
+    .line 452
+    .line 453
+    invoke-virtual {v11}, Landroid/widget/EdgeEffect;->onRelease()V
 
-    invoke-virtual {v1}, Landroid/widget/EdgeEffect;->onRelease()V
+    .line 454
+    .line 455
+    .line 456
+    invoke-virtual {v12}, Landroid/widget/EdgeEffect;->onRelease()V
 
-    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->n:Landroid/widget/EdgeEffect;
-
-    invoke-virtual {v1}, Landroid/widget/EdgeEffect;->onRelease()V
-
+    .line 457
+    .line 458
+    .line 459
     goto :goto_4
 
+    .line 460
     :cond_18
     invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
 
-    move-result v2
-
-    if-nez v2, :cond_19
-
-    return v3
-
-    :cond_19
-    iget-boolean v2, v0, Landroidx/core/widget/NestedScrollView;->s:Z
-
-    if-eqz v2, :cond_1a
-
-    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_1a
-
-    invoke-interface {v2, v7}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
-
-    :cond_1a
-    iget-object v2, v0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
-
-    invoke-virtual {v2}, Landroid/widget/OverScroller;->isFinished()Z
-
-    move-result v2
-
-    if-nez v2, :cond_1b
-
-    iget-object v2, v0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
-
-    invoke-virtual {v2}, Landroid/widget/OverScroller;->abortAnimation()V
-
-    invoke-virtual {v0, v7}, Landroidx/core/widget/NestedScrollView;->w(I)V
-
-    :cond_1b
-    invoke-virtual {v1}, Landroid/view/MotionEvent;->getY()F
-
-    move-result v2
-
-    float-to-int v2, v2
-
-    invoke-virtual {v1, v3}, Landroid/view/MotionEvent;->getPointerId(I)I
-
+    .line 461
+    .line 462
+    .line 463
     move-result v1
 
-    iput v2, v0, Landroidx/core/widget/NestedScrollView;->o:I
+    .line 464
+    if-nez v1, :cond_19
 
-    iput v1, v0, Landroidx/core/widget/NestedScrollView;->z:I
+    .line 465
+    .line 466
+    return v2
 
-    invoke-virtual {v0, v5, v3}, Landroidx/core/widget/NestedScrollView;->u(II)V
+    .line 467
+    :cond_19
+    iget-boolean v1, v0, Landroidx/core/widget/NestedScrollView;->j:Z
 
+    .line 468
+    .line 469
+    if-eqz v1, :cond_1a
+
+    .line 470
+    .line 471
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    .line 472
+    .line 473
+    .line 474
+    move-result-object v1
+
+    .line 475
+    if-eqz v1, :cond_1a
+
+    .line 476
+    .line 477
+    invoke-interface {v1, v8}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
+
+    .line 478
+    .line 479
+    .line 480
+    :cond_1a
+    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->b:Landroid/widget/OverScroller;
+
+    .line 481
+    .line 482
+    invoke-virtual {v1}, Landroid/widget/OverScroller;->isFinished()Z
+
+    .line 483
+    .line 484
+    .line 485
+    move-result v5
+
+    .line 486
+    if-nez v5, :cond_1b
+
+    .line 487
+    .line 488
+    invoke-virtual {v1}, Landroid/widget/OverScroller;->abortAnimation()V
+
+    .line 489
+    .line 490
+    .line 491
+    invoke-virtual {v0, v8}, Landroidx/core/widget/NestedScrollView;->p(I)V
+
+    .line 492
+    .line 493
+    .line 494
+    :cond_1b
+    invoke-virtual {v3}, Landroid/view/MotionEvent;->getY()F
+
+    .line 495
+    .line 496
+    .line 497
+    move-result v1
+
+    .line 498
+    float-to-int v1, v1
+
+    .line 499
+    invoke-virtual {v3, v2}, Landroid/view/MotionEvent;->getPointerId(I)I
+
+    .line 500
+    .line 501
+    .line 502
+    move-result v3
+
+    .line 503
+    iput v1, v0, Landroidx/core/widget/NestedScrollView;->f:I
+
+    .line 504
+    .line 505
+    iput v3, v0, Landroidx/core/widget/NestedScrollView;->q:I
+
+    .line 506
+    .line 507
+    invoke-virtual {v4, v6, v2}, Ltu1;->mpow(II)Z
+
+    .line 508
+    .line 509
+    .line 510
     :cond_1c
     :goto_4
-    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
+    iget-object v0, v0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
 
-    if-eqz v1, :cond_1d
+    .line 511
+    .line 512
+    if-eqz v0, :cond_1d
 
-    invoke-virtual {v1, v4}, Landroid/view/VelocityTracker;->addMovement(Landroid/view/MotionEvent;)V
+    .line 513
+    .line 514
+    invoke-virtual {v0, v7}, Landroid/view/VelocityTracker;->addMovement(Landroid/view/MotionEvent;)V
 
+    .line 515
+    .line 516
+    .line 517
     :cond_1d
-    invoke-virtual {v4}, Landroid/view/MotionEvent;->recycle()V
+    invoke-virtual {v7}, Landroid/view/MotionEvent;->recycle()V
 
-    return v7
+    .line 518
+    .line 519
+    .line 520
+    return v8
 .end method
 
 .method public final p(I)V
-    .locals 5
+    .locals 0
 
-    const/16 v0, 0x82
+    .line 1
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
 
-    const/4 v1, 0x0
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Ltu1;->a(I)V
 
-    const/4 v2, 0x1
-
-    if-ne p1, v0, :cond_0
-
-    move v0, v2
-
-    goto :goto_0
-
-    :cond_0
-    move v0, v1
-
-    :goto_0
-    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
-
-    move-result v3
-
-    iget-object v4, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/graphics/Rect;
-
-    if-eqz v0, :cond_1
-
-    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
-
-    move-result v0
-
-    add-int/2addr v0, v3
-
-    iput v0, v4, Landroid/graphics/Rect;->top:I
-
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
-
-    move-result v0
-
-    if-lez v0, :cond_2
-
-    sub-int/2addr v0, v2
-
-    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/widget/FrameLayout$LayoutParams;
-
-    invoke-virtual {v0}, Landroid/view/View;->getBottom()I
-
-    move-result v0
-
-    iget v1, v1, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
-
-    add-int/2addr v0, v1
-
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
-
-    move-result v1
-
-    add-int/2addr v1, v0
-
-    iget v0, v4, Landroid/graphics/Rect;->top:I
-
-    add-int/2addr v0, v3
-
-    if-le v0, v1, :cond_2
-
-    sub-int/2addr v1, v3
-
-    iput v1, v4, Landroid/graphics/Rect;->top:I
-
-    goto :goto_1
-
-    :cond_1
-    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
-
-    move-result v0
-
-    sub-int/2addr v0, v3
-
-    iput v0, v4, Landroid/graphics/Rect;->top:I
-
-    if-gez v0, :cond_2
-
-    iput v1, v4, Landroid/graphics/Rect;->top:I
-
-    :cond_2
-    :goto_1
-    iget v0, v4, Landroid/graphics/Rect;->top:I
-
-    add-int/2addr v3, v0
-
-    iput v3, v4, Landroid/graphics/Rect;->bottom:I
-
-    invoke-virtual {p0, p1, v0, v3}, Landroidx/core/widget/NestedScrollView;->q(III)Z
-
+    .line 4
+    .line 5
+    .line 6
     return-void
-.end method
-
-.method public final q(III)Z
-    .locals 17
-
-    move-object/from16 v0, p0
-
-    move/from16 v1, p1
-
-    move/from16 v2, p2
-
-    move/from16 v3, p3
-
-    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
-
-    move-result v4
-
-    invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
-
-    move-result v5
-
-    add-int/2addr v4, v5
-
-    const/16 v6, 0x21
-
-    if-ne v1, v6, :cond_0
-
-    const/4 v6, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v6, 0x0
-
-    :goto_0
-    const/4 v9, 0x2
-
-    invoke-virtual {v0, v9}, Landroid/view/View;->getFocusables(I)Ljava/util/ArrayList;
-
-    move-result-object v9
-
-    invoke-interface {v9}, Ljava/util/List;->size()I
-
-    move-result v10
-
-    const/4 v11, 0x0
-
-    const/4 v12, 0x0
-
-    const/4 v13, 0x0
-
-    :goto_1
-    if-ge v12, v10, :cond_9
-
-    invoke-interface {v9, v12}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v14
-
-    check-cast v14, Landroid/view/View;
-
-    invoke-virtual {v14}, Landroid/view/View;->getTop()I
-
-    move-result v15
-
-    invoke-virtual {v14}, Landroid/view/View;->getBottom()I
-
-    move-result v7
-
-    if-ge v2, v7, :cond_8
-
-    if-ge v15, v3, :cond_8
-
-    if-ge v2, v15, :cond_1
-
-    if-ge v7, v3, :cond_1
-
-    const/16 v16, 0x1
-
-    goto :goto_2
-
-    :cond_1
-    const/16 v16, 0x0
-
-    :goto_2
-    if-nez v11, :cond_2
-
-    move-object v11, v14
-
-    move/from16 v13, v16
-
-    goto :goto_5
-
-    :cond_2
-    if-eqz v6, :cond_3
-
-    invoke-virtual {v11}, Landroid/view/View;->getTop()I
-
-    move-result v8
-
-    if-lt v15, v8, :cond_4
-
-    :cond_3
-    if-nez v6, :cond_5
-
-    invoke-virtual {v11}, Landroid/view/View;->getBottom()I
-
-    move-result v8
-
-    if-le v7, v8, :cond_5
-
-    :cond_4
-    const/4 v7, 0x1
-
-    goto :goto_3
-
-    :cond_5
-    const/4 v7, 0x0
-
-    :goto_3
-    if-eqz v13, :cond_6
-
-    if-eqz v16, :cond_8
-
-    if-eqz v7, :cond_8
-
-    goto :goto_4
-
-    :cond_6
-    if-eqz v16, :cond_7
-
-    move-object v11, v14
-
-    const/4 v13, 0x1
-
-    goto :goto_5
-
-    :cond_7
-    if-eqz v7, :cond_8
-
-    :goto_4
-    move-object v11, v14
-
-    :cond_8
-    :goto_5
-    add-int/lit8 v12, v12, 0x1
-
-    goto :goto_1
-
-    :cond_9
-    if-nez v11, :cond_a
-
-    move-object v11, v0
-
-    :cond_a
-    if-lt v2, v5, :cond_b
-
-    if-gt v3, v4, :cond_b
-
-    const/4 v7, 0x0
-
-    goto :goto_8
-
-    :cond_b
-    if-eqz v6, :cond_c
-
-    sub-int/2addr v2, v5
-
-    :goto_6
-    const/4 v3, 0x0
-
-    const/4 v4, 0x1
-
-    goto :goto_7
-
-    :cond_c
-    sub-int v2, v3, v4
-
-    goto :goto_6
-
-    :goto_7
-    invoke-virtual {v0, v2, v3, v4, v4}, Landroidx/core/widget/NestedScrollView;->r(IIIZ)I
-
-    move v7, v4
-
-    :goto_8
-    invoke-virtual {v0}, Landroid/view/View;->findFocus()Landroid/view/View;
-
-    move-result-object v2
-
-    if-eq v11, v2, :cond_d
-
-    invoke-virtual {v11, v1}, Landroid/view/View;->requestFocus(I)Z
-
-    :cond_d
-    return v7
-.end method
-
-.method public final r(IIIZ)I
-    .locals 18
-
-    move-object/from16 v0, p0
-
-    move/from16 v1, p2
-
-    move/from16 v5, p3
-
-    const/4 v10, 0x1
-
-    if-ne v5, v10, :cond_0
-
-    const/4 v2, 0x2
-
-    invoke-virtual {v0, v2, v5}, Landroidx/core/widget/NestedScrollView;->u(II)V
-
-    :cond_0
-    iget-object v7, v0, Landroidx/core/widget/NestedScrollView;->A:[I
-
-    iget-object v2, v0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
-
-    const/4 v3, 0x0
-
-    iget-object v6, v0, Landroidx/core/widget/NestedScrollView;->B:[I
-
-    move/from16 v4, p1
-
-    invoke-virtual/range {v2 .. v7}, La1/g;->c(III[I[I)Z
-
-    move-result v2
-
-    iget-object v11, v0, Landroidx/core/widget/NestedScrollView;->A:[I
-
-    iget-object v9, v0, Landroidx/core/widget/NestedScrollView;->B:[I
-
-    const/4 v12, 0x0
-
-    if-eqz v2, :cond_1
-
-    aget v2, v9, v10
-
-    sub-int v2, p1, v2
-
-    aget v3, v11, v10
-
-    move v13, v2
-
-    move v14, v3
-
-    goto :goto_0
-
-    :cond_1
-    move/from16 v13, p1
-
-    move v14, v12
-
-    :goto_0
-    invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
-
-    move-result v15
-
-    invoke-virtual {v0}, Landroidx/core/widget/NestedScrollView;->getScrollRange()I
-
-    move-result v2
-
-    invoke-virtual {v0}, Landroid/view/View;->getOverScrollMode()I
-
-    move-result v3
-
-    if-eqz v3, :cond_2
-
-    if-ne v3, v10, :cond_3
-
-    invoke-virtual {v0}, Landroidx/core/widget/NestedScrollView;->getScrollRange()I
-
-    move-result v3
-
-    if-lez v3, :cond_3
-
-    :cond_2
-    if-nez p4, :cond_3
-
-    move/from16 v16, v10
-
-    goto :goto_1
-
-    :cond_3
-    move/from16 v16, v12
-
-    :goto_1
-    invoke-virtual {v0, v13, v12, v15, v2}, Landroidx/core/widget/NestedScrollView;->o(IIII)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_4
-
-    iget-object v3, v0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
-
-    invoke-virtual {v3, v5}, La1/g;->f(I)Z
-
-    move-result v3
-
-    if-nez v3, :cond_4
-
-    move/from16 v17, v10
-
-    goto :goto_2
-
-    :cond_4
-    move/from16 v17, v12
-
-    :goto_2
-    invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
-
-    move-result v3
-
-    sub-int v4, v3, v15
-
-    sub-int v6, v13, v4
-
-    aput v12, v9, v10
-
-    const/4 v5, 0x0
-
-    move v3, v2
-
-    iget-object v2, v0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
-
-    move v7, v3
-
-    const/4 v3, 0x0
-
-    move v8, v7
-
-    iget-object v7, v0, Landroidx/core/widget/NestedScrollView;->A:[I
-
-    move v12, v8
-
-    move/from16 v8, p3
-
-    invoke-virtual/range {v2 .. v9}, La1/g;->d(IIII[II[I)Z
-
-    move v5, v8
-
-    aget v2, v11, v10
-
-    add-int/2addr v14, v2
-
-    aget v2, v9, v10
-
-    sub-int/2addr v13, v2
-
-    add-int/2addr v15, v13
-
-    iget-object v2, v0, Landroidx/core/widget/NestedScrollView;->n:Landroid/widget/EdgeEffect;
-
-    iget-object v3, v0, Landroidx/core/widget/NestedScrollView;->m:Landroid/widget/EdgeEffect;
-
-    if-gez v15, :cond_5
-
-    if-eqz v16, :cond_6
-
-    neg-int v4, v13
-
-    int-to-float v4, v4
-
-    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
-
-    move-result v6
-
-    int-to-float v6, v6
-
-    div-float/2addr v4, v6
-
-    int-to-float v1, v1
-
-    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
-
-    move-result v6
-
-    int-to-float v6, v6
-
-    div-float/2addr v1, v6
-
-    invoke-static {v3, v4, v1}, Ly3/a;->I(Landroid/widget/EdgeEffect;FF)F
-
-    invoke-virtual {v2}, Landroid/widget/EdgeEffect;->isFinished()Z
-
-    move-result v1
-
-    if-nez v1, :cond_6
-
-    invoke-virtual {v2}, Landroid/widget/EdgeEffect;->onRelease()V
-
-    goto :goto_3
-
-    :cond_5
-    if-le v15, v12, :cond_6
-
-    if-eqz v16, :cond_6
-
-    int-to-float v4, v13
-
-    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
-
-    move-result v6
-
-    int-to-float v6, v6
-
-    div-float/2addr v4, v6
-
-    int-to-float v1, v1
-
-    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
-
-    move-result v6
-
-    int-to-float v6, v6
-
-    div-float/2addr v1, v6
-
-    const/high16 v6, 0x3f800000    # 1.0f
-
-    sub-float/2addr v6, v1
-
-    invoke-static {v2, v4, v6}, Ly3/a;->I(Landroid/widget/EdgeEffect;FF)F
-
-    invoke-virtual {v3}, Landroid/widget/EdgeEffect;->isFinished()Z
-
-    move-result v1
-
-    if-nez v1, :cond_6
-
-    invoke-virtual {v3}, Landroid/widget/EdgeEffect;->onRelease()V
-
-    :cond_6
-    :goto_3
-    invoke-virtual {v3}, Landroid/widget/EdgeEffect;->isFinished()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_8
-
-    invoke-virtual {v2}, Landroid/widget/EdgeEffect;->isFinished()Z
-
-    move-result v1
-
-    if-nez v1, :cond_7
-
-    goto :goto_4
-
-    :cond_7
-    move/from16 v12, v17
-
-    goto :goto_5
-
-    :cond_8
-    :goto_4
-    invoke-virtual {v0}, Landroid/view/View;->postInvalidateOnAnimation()V
-
-    const/4 v12, 0x0
-
-    :goto_5
-    if-eqz v12, :cond_9
-
-    if-nez v5, :cond_9
-
-    iget-object v1, v0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
-
-    if-eqz v1, :cond_9
-
-    invoke-virtual {v1}, Landroid/view/VelocityTracker;->clear()V
-
-    :cond_9
-    if-ne v5, v10, :cond_a
-
-    invoke-virtual {v0, v5}, Landroidx/core/widget/NestedScrollView;->w(I)V
-
-    invoke-virtual {v3}, Landroid/widget/EdgeEffect;->onRelease()V
-
-    invoke-virtual {v2}, Landroid/widget/EdgeEffect;->onRelease()V
-
-    :cond_a
-    return v14
 .end method
 
 .method public final requestChildFocus(Landroid/view/View;Landroid/view/View;)V
     .locals 2
 
-    iget-boolean v0, p0, Landroidx/core/widget/NestedScrollView;->p:Z
+    .line 1
+    iget-boolean v0, p0, Landroidx/core/widget/NestedScrollView;->g:Z
 
+    .line 2
+    .line 3
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/graphics/Rect;
+    .line 4
+    .line 5
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->a:Landroid/graphics/Rect;
 
+    .line 6
+    .line 7
     invoke-virtual {p2, v0}, Landroid/view/View;->getDrawingRect(Landroid/graphics/Rect;)V
 
+    .line 8
+    .line 9
+    .line 10
     invoke-virtual {p0, p2, v0}, Landroid/view/ViewGroup;->offsetDescendantRectToMyCoords(Landroid/view/View;Landroid/graphics/Rect;)V
 
-    invoke-virtual {p0, v0}, Landroidx/core/widget/NestedScrollView;->h(Landroid/graphics/Rect;)I
+    .line 11
+    .line 12
+    .line 13
+    invoke-virtual {p0, v0}, Landroidx/core/widget/NestedScrollView;->bgdu(Landroid/graphics/Rect;)I
 
+    .line 14
+    .line 15
+    .line 16
     move-result v0
 
+    .line 17
     if-eqz v0, :cond_1
 
+    .line 18
+    .line 19
     const/4 v1, 0x0
 
+    .line 20
     invoke-virtual {p0, v1, v0}, Landroid/view/View;->scrollBy(II)V
 
+    .line 21
+    .line 22
+    .line 23
     goto :goto_0
 
+    .line 24
     :cond_0
-    iput-object p2, p0, Landroidx/core/widget/NestedScrollView;->r:Landroid/view/View;
+    iput-object p2, p0, Landroidx/core/widget/NestedScrollView;->i:Landroid/view/View;
 
+    .line 25
+    .line 26
     :cond_1
     :goto_0
     invoke-super {p0, p1, p2}, Landroid/view/ViewGroup;->requestChildFocus(Landroid/view/View;Landroid/view/View;)V
 
+    .line 27
+    .line 28
+    .line 29
     return-void
 .end method
 
 .method public final requestChildRectangleOnScreen(Landroid/view/View;Landroid/graphics/Rect;Z)Z
     .locals 2
 
+    .line 1
     invoke-virtual {p1}, Landroid/view/View;->getLeft()I
 
+    .line 2
+    .line 3
+    .line 4
     move-result v0
 
+    .line 5
     invoke-virtual {p1}, Landroid/view/View;->getScrollX()I
 
+    .line 6
+    .line 7
+    .line 8
     move-result v1
 
+    .line 9
     sub-int/2addr v0, v1
 
+    .line 10
     invoke-virtual {p1}, Landroid/view/View;->getTop()I
 
+    .line 11
+    .line 12
+    .line 13
     move-result v1
 
+    .line 14
     invoke-virtual {p1}, Landroid/view/View;->getScrollY()I
 
+    .line 15
+    .line 16
+    .line 17
     move-result p1
 
+    .line 18
     sub-int/2addr v1, p1
 
+    .line 19
     invoke-virtual {p2, v0, v1}, Landroid/graphics/Rect;->offset(II)V
 
-    invoke-virtual {p0, p2}, Landroidx/core/widget/NestedScrollView;->h(Landroid/graphics/Rect;)I
+    .line 20
+    .line 21
+    .line 22
+    invoke-virtual {p0, p2}, Landroidx/core/widget/NestedScrollView;->bgdu(Landroid/graphics/Rect;)I
 
+    .line 23
+    .line 24
+    .line 25
     move-result p1
 
+    .line 26
     const/4 p2, 0x0
 
+    .line 27
     if-eqz p1, :cond_0
 
+    .line 28
+    .line 29
     const/4 v0, 0x1
 
+    .line 30
     goto :goto_0
 
+    .line 31
     :cond_0
     move v0, p2
 
+    .line 32
     :goto_0
     if-eqz v0, :cond_2
 
+    .line 33
+    .line 34
     if-eqz p3, :cond_1
 
+    .line 35
+    .line 36
     invoke-virtual {p0, p2, p1}, Landroid/view/View;->scrollBy(II)V
 
+    .line 37
+    .line 38
+    .line 39
     return v0
 
+    .line 40
     :cond_1
-    invoke-virtual {p0, p2, p1, p2}, Landroidx/core/widget/NestedScrollView;->t(IIZ)V
+    invoke-virtual {p0, p2, p1, p2}, Landroidx/core/widget/NestedScrollView;->n(IIZ)V
 
+    .line 41
+    .line 42
+    .line 43
     :cond_2
     return v0
 .end method
@@ -5771,252 +9070,339 @@
 .method public final requestDisallowInterceptTouchEvent(Z)V
     .locals 1
 
+    .line 1
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
+    .line 2
+    .line 3
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
 
+    .line 4
+    .line 5
     if-eqz v0, :cond_0
 
+    .line 6
+    .line 7
     invoke-virtual {v0}, Landroid/view/VelocityTracker;->recycle()V
 
+    .line 8
+    .line 9
+    .line 10
     const/4 v0, 0x0
 
-    iput-object v0, p0, Landroidx/core/widget/NestedScrollView;->t:Landroid/view/VelocityTracker;
+    .line 11
+    iput-object v0, p0, Landroidx/core/widget/NestedScrollView;->k:Landroid/view/VelocityTracker;
 
+    .line 12
+    .line 13
     :cond_0
     invoke-super {p0, p1}, Landroid/view/ViewGroup;->requestDisallowInterceptTouchEvent(Z)V
 
+    .line 14
+    .line 15
+    .line 16
     return-void
 .end method
 
 .method public final requestLayout()V
     .locals 1
 
+    .line 1
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, Landroidx/core/widget/NestedScrollView;->p:Z
+    .line 2
+    iput-boolean v0, p0, Landroidx/core/widget/NestedScrollView;->g:Z
 
+    .line 3
+    .line 4
     invoke-super {p0}, Landroid/view/View;->requestLayout()V
 
+    .line 5
+    .line 6
+    .line 7
     return-void
 .end method
 
-.method public final s(Landroid/widget/EdgeEffect;I)Z
-    .locals 9
+.method public final rqym(Landroid/view/View;I)V
+    .locals 2
 
-    const/4 v0, 0x1
+    .line 1
+    const/4 p1, 0x1
 
-    if-lez p2, :cond_0
+    .line 2
+    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->w:Lwu1;
 
-    return v0
+    .line 3
+    .line 4
+    const/4 v1, 0x0
 
+    .line 5
+    if-ne p2, p1, :cond_0
+
+    .line 6
+    .line 7
+    iput v1, v0, Lwu1;->rqym:I
+
+    .line 8
+    .line 9
+    goto :goto_0
+
+    .line 10
     :cond_0
-    invoke-static {p1}, Ly3/a;->D(Landroid/widget/EdgeEffect;)F
+    iput v1, v0, Lwu1;->xwzp:I
 
-    move-result p1
+    .line 11
+    .line 12
+    :goto_0
+    invoke-virtual {p0, p2}, Landroidx/core/widget/NestedScrollView;->p(I)V
 
-    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
-
-    move-result v1
-
-    int-to-float v1, v1
-
-    mul-float/2addr p1, v1
-
-    neg-int p2, p2
-
-    invoke-static {p2}, Ljava/lang/Math;->abs(I)I
-
-    move-result p2
-
-    int-to-float p2, p2
-
-    const v1, 0x3eb33333    # 0.35f
-
-    mul-float/2addr p2, v1
-
-    const v1, 0x3c75c28f    # 0.015f
-
-    iget v2, p0, Landroidx/core/widget/NestedScrollView;->i:F
-
-    mul-float/2addr v2, v1
-
-    div-float/2addr p2, v2
-
-    float-to-double v3, p2
-
-    invoke-static {v3, v4}, Ljava/lang/Math;->log(D)D
-
-    move-result-wide v3
-
-    sget p2, Landroidx/core/widget/NestedScrollView;->J:F
-
-    float-to-double v5, p2
-
-    const-wide/high16 v7, 0x3ff0000000000000L    # 1.0
-
-    sub-double v7, v5, v7
-
-    float-to-double v1, v2
-
-    div-double/2addr v5, v7
-
-    mul-double/2addr v5, v3
-
-    invoke-static {v5, v6}, Ljava/lang/Math;->exp(D)D
-
-    move-result-wide v3
-
-    mul-double/2addr v3, v1
-
-    double-to-float p2, v3
-
-    cmpg-float p1, p2, p1
-
-    if-gez p1, :cond_1
-
-    return v0
-
-    :cond_1
-    const/4 p1, 0x0
-
-    return p1
+    .line 13
+    .line 14
+    .line 15
+    return-void
 .end method
 
 .method public final scrollTo(II)V
     .locals 7
 
+    .line 1
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
+    .line 2
+    .line 3
+    .line 4
     move-result v0
 
+    .line 5
     if-lez v0, :cond_7
 
+    .line 6
+    .line 7
     const/4 v0, 0x0
 
+    .line 8
     invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
+    .line 9
+    .line 10
+    .line 11
     move-result-object v1
 
+    .line 12
     invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
+    .line 13
+    .line 14
+    .line 15
     move-result-object v2
 
+    .line 16
     check-cast v2, Landroid/widget/FrameLayout$LayoutParams;
 
+    .line 17
+    .line 18
     invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
+    .line 19
+    .line 20
+    .line 21
     move-result v3
 
+    .line 22
     invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
 
+    .line 23
+    .line 24
+    .line 25
     move-result v4
 
+    .line 26
     sub-int/2addr v3, v4
 
+    .line 27
     invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
 
+    .line 28
+    .line 29
+    .line 30
     move-result v4
 
+    .line 31
     sub-int/2addr v3, v4
 
+    .line 32
     invoke-virtual {v1}, Landroid/view/View;->getWidth()I
 
+    .line 33
+    .line 34
+    .line 35
     move-result v4
 
+    .line 36
     iget v5, v2, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
+    .line 37
+    .line 38
     add-int/2addr v4, v5
 
+    .line 39
     iget v5, v2, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
+    .line 40
+    .line 41
     add-int/2addr v4, v5
 
+    .line 42
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
+    .line 43
+    .line 44
+    .line 45
     move-result v5
 
+    .line 46
     invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
 
+    .line 47
+    .line 48
+    .line 49
     move-result v6
 
+    .line 50
     sub-int/2addr v5, v6
 
+    .line 51
     invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
 
+    .line 52
+    .line 53
+    .line 54
     move-result v6
 
+    .line 55
     sub-int/2addr v5, v6
 
+    .line 56
     invoke-virtual {v1}, Landroid/view/View;->getHeight()I
 
+    .line 57
+    .line 58
+    .line 59
     move-result v1
 
+    .line 60
     iget v6, v2, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
+    .line 61
+    .line 62
     add-int/2addr v1, v6
 
+    .line 63
     iget v2, v2, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
+    .line 64
+    .line 65
     add-int/2addr v1, v2
 
+    .line 66
     if-ge v3, v4, :cond_1
 
+    .line 67
+    .line 68
     if-gez p1, :cond_0
 
+    .line 69
+    .line 70
     goto :goto_0
 
+    .line 71
     :cond_0
     add-int v2, v3, p1
 
+    .line 72
+    .line 73
     if-le v2, v4, :cond_2
 
+    .line 74
+    .line 75
     sub-int p1, v4, v3
 
+    .line 76
+    .line 77
     goto :goto_1
 
+    .line 78
     :cond_1
     :goto_0
     move p1, v0
 
+    .line 79
     :cond_2
     :goto_1
     if-ge v5, v1, :cond_4
 
+    .line 80
+    .line 81
     if-gez p2, :cond_3
 
+    .line 82
+    .line 83
     goto :goto_2
 
+    .line 84
     :cond_3
     add-int v0, v5, p2
 
+    .line 85
+    .line 86
     if-le v0, v1, :cond_5
 
+    .line 87
+    .line 88
     sub-int p2, v1, v5
 
+    .line 89
+    .line 90
     goto :goto_3
 
+    .line 91
     :cond_4
     :goto_2
     move p2, v0
 
+    .line 92
     :cond_5
     :goto_3
     invoke-virtual {p0}, Landroid/view/View;->getScrollX()I
 
+    .line 93
+    .line 94
+    .line 95
     move-result v0
 
+    .line 96
     if-ne p1, v0, :cond_6
 
+    .line 97
+    .line 98
     invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
 
+    .line 99
+    .line 100
+    .line 101
     move-result v0
 
+    .line 102
     if-eq p2, v0, :cond_7
 
+    .line 103
+    .line 104
     :cond_6
     invoke-super {p0, p1, p2}, Landroid/view/View;->scrollTo(II)V
 
+    .line 105
+    .line 106
+    .line 107
     :cond_7
     return-void
 .end method
@@ -6024,328 +9410,541 @@
 .method public setFillViewport(Z)V
     .locals 1
 
-    iget-boolean v0, p0, Landroidx/core/widget/NestedScrollView;->u:Z
+    .line 1
+    iget-boolean v0, p0, Landroidx/core/widget/NestedScrollView;->l:Z
 
+    .line 2
+    .line 3
     if-eq p1, v0, :cond_0
 
-    iput-boolean p1, p0, Landroidx/core/widget/NestedScrollView;->u:Z
+    .line 4
+    .line 5
+    iput-boolean p1, p0, Landroidx/core/widget/NestedScrollView;->l:Z
 
+    .line 6
+    .line 7
     invoke-virtual {p0}, Landroidx/core/widget/NestedScrollView;->requestLayout()V
 
+    .line 8
+    .line 9
+    .line 10
     :cond_0
     return-void
 .end method
 
 .method public setNestedScrollingEnabled(Z)V
-    .locals 3
+    .locals 2
 
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
+    .line 1
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
 
-    iget-boolean v1, v0, La1/g;->d:Z
+    .line 2
+    .line 3
+    iget-boolean v0, p0, Ltu1;->tfhs:Z
 
-    if-eqz v1, :cond_0
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
 
-    iget-object v1, v0, La1/g;->c:Landroid/view/ViewGroup;
+    .line 6
+    .line 7
+    iget-object v0, p0, Ltu1;->nvkl:Landroid/view/View;
 
-    sget-object v2, La1/A;->a:Ljava/lang/reflect/Field;
+    .line 8
+    .line 9
+    sget-object v1, Lxe3;->xwzp:Ljava/util/WeakHashMap;
 
-    invoke-static {v1}, La1/r;->z(Landroid/view/View;)V
+    .line 10
+    .line 11
+    invoke-virtual {v0}, Landroid/view/View;->stopNestedScroll()V
 
+    .line 12
+    .line 13
+    .line 14
     :cond_0
-    iput-boolean p1, v0, La1/g;->d:Z
+    iput-boolean p1, p0, Ltu1;->tfhs:Z
 
+    .line 15
+    .line 16
     return-void
 .end method
 
-.method public setOnScrollChangeListener(Le1/i;)V
+.method public setOnScrollChangeListener(Lqu1;)V
     .locals 0
 
+    .line 1
     return-void
 .end method
 
 .method public setSmoothScrollingEnabled(Z)V
     .locals 0
 
-    iput-boolean p1, p0, Landroidx/core/widget/NestedScrollView;->v:Z
+    .line 1
+    iput-boolean p1, p0, Landroidx/core/widget/NestedScrollView;->m:Z
 
+    .line 2
+    .line 3
     return-void
 .end method
 
 .method public final shouldDelayChildPressedState()Z
-    .locals 1
+    .locals 0
 
-    const/4 v0, 0x1
+    .line 1
+    const/4 p0, 0x1
 
-    return v0
+    .line 2
+    return p0
 .end method
 
 .method public final startNestedScroll(I)Z
-    .locals 2
+    .locals 1
 
+    .line 1
     const/4 v0, 0x0
 
-    iget-object v1, p0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
+    .line 2
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
 
-    invoke-virtual {v1, p1, v0}, La1/g;->g(II)Z
+    .line 3
+    .line 4
+    invoke-virtual {p0, p1, v0}, Ltu1;->mpow(II)Z
 
-    move-result p1
+    .line 5
+    .line 6
+    .line 7
+    move-result p0
 
-    return p1
+    .line 8
+    return p0
 .end method
 
 .method public final stopNestedScroll()V
     .locals 1
 
+    .line 1
     const/4 v0, 0x0
 
-    invoke-virtual {p0, v0}, Landroidx/core/widget/NestedScrollView;->w(I)V
+    .line 2
+    invoke-virtual {p0, v0}, Landroidx/core/widget/NestedScrollView;->p(I)V
 
+    .line 3
+    .line 4
+    .line 5
     return-void
 .end method
 
-.method public final t(IIZ)V
-    .locals 9
+.method public final tfhs(I)Z
+    .locals 10
 
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->findFocus()Landroid/view/View;
 
-    move-result v0
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v1
 
-    if-nez v0, :cond_0
+    .line 5
+    if-ne v1, p0, :cond_0
 
-    return-void
+    .line 6
+    .line 7
+    const/4 v1, 0x0
 
+    .line 8
     :cond_0
-    invoke-static {}, Landroid/view/animation/AnimationUtils;->currentAnimationTimeMillis()J
+    move-object v7, v1
 
-    move-result-wide v0
+    .line 9
+    invoke-static {}, Landroid/view/FocusFinder;->getInstance()Landroid/view/FocusFinder;
 
-    iget-wide v2, p0, Landroidx/core/widget/NestedScrollView;->j:J
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v1
 
-    sub-long/2addr v0, v2
+    .line 13
+    invoke-virtual {v1, p0, v7, p1}, Landroid/view/FocusFinder;->findNextFocus(Landroid/view/ViewGroup;Landroid/view/View;I)Landroid/view/View;
 
-    const-wide/16 v2, 0xfa
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v8
 
-    cmp-long v0, v0, v2
+    .line 17
+    invoke-virtual {p0}, Landroidx/core/widget/NestedScrollView;->getMaxScrollAmount()I
 
-    const/4 v1, 0x1
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
 
-    if-lez v0, :cond_2
+    .line 21
+    const/4 v9, 0x0
 
-    const/4 p1, 0x0
+    .line 22
+    if-eqz v8, :cond_1
 
-    invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v2
-
-    check-cast v2, Landroid/widget/FrameLayout$LayoutParams;
-
-    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
-
-    move-result v0
-
-    iget v3, v2, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
-
-    add-int/2addr v0, v3
-
-    iget v2, v2, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
-
-    add-int/2addr v0, v2
-
+    .line 23
+    .line 24
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
+    .line 25
+    .line 26
+    .line 27
     move-result v2
 
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
+    .line 28
+    invoke-virtual {p0, v8, v1, v2}, Landroidx/core/widget/NestedScrollView;->f(Landroid/view/View;II)Z
 
-    move-result v3
+    .line 29
+    .line 30
+    .line 31
+    move-result v2
 
-    sub-int/2addr v2, v3
+    .line 32
+    if-eqz v2, :cond_1
 
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
+    .line 33
+    .line 34
+    iget-object v1, p0, Landroidx/core/widget/NestedScrollView;->a:Landroid/graphics/Rect;
 
-    move-result v3
+    .line 35
+    .line 36
+    invoke-virtual {v8, v1}, Landroid/view/View;->getDrawingRect(Landroid/graphics/Rect;)V
 
-    sub-int/2addr v2, v3
+    .line 37
+    .line 38
+    .line 39
+    invoke-virtual {p0, v8, v1}, Landroid/view/ViewGroup;->offsetDescendantRectToMyCoords(Landroid/view/View;Landroid/graphics/Rect;)V
 
+    .line 40
+    .line 41
+    .line 42
+    invoke-virtual {p0, v1}, Landroidx/core/widget/NestedScrollView;->bgdu(Landroid/graphics/Rect;)I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v1
+
+    .line 46
+    const/4 v2, -0x1
+
+    .line 47
+    const/4 v3, 0x0
+
+    .line 48
+    const/4 v4, 0x0
+
+    .line 49
+    const/4 v5, 0x1
+
+    .line 50
+    const/4 v6, 0x1
+
+    .line 51
+    move-object v0, p0
+
+    .line 52
+    invoke-virtual/range {v0 .. v6}, Landroidx/core/widget/NestedScrollView;->l(IILandroid/view/MotionEvent;IIZ)I
+
+    .line 53
+    .line 54
+    .line 55
+    invoke-virtual {v8, p1}, Landroid/view/View;->requestFocus(I)Z
+
+    .line 56
+    .line 57
+    .line 58
+    goto :goto_2
+
+    .line 59
+    :cond_1
+    const/16 v2, 0x21
+
+    .line 60
+    .line 61
+    const/16 v3, 0x82
+
+    .line 62
+    .line 63
+    if-ne p1, v2, :cond_2
+
+    .line 64
+    .line 65
     invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
 
+    .line 66
+    .line 67
+    .line 68
+    move-result v2
+
+    .line 69
+    if-ge v2, v1, :cond_2
+
+    .line 70
+    .line 71
+    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+
+    .line 72
+    .line 73
+    .line 74
+    move-result v1
+
+    .line 75
+    goto :goto_0
+
+    .line 76
+    :cond_2
+    if-ne p1, v3, :cond_3
+
+    .line 77
+    .line 78
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 79
+    .line 80
+    .line 81
+    move-result v2
+
+    .line 82
+    if-lez v2, :cond_3
+
+    .line 83
+    .line 84
+    invoke-virtual {p0, v9}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 85
+    .line 86
+    .line 87
+    move-result-object v2
+
+    .line 88
+    invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 89
+    .line 90
+    .line 91
+    move-result-object v4
+
+    .line 92
+    check-cast v4, Landroid/widget/FrameLayout$LayoutParams;
+
+    .line 93
+    .line 94
+    invoke-virtual {v2}, Landroid/view/View;->getBottom()I
+
+    .line 95
+    .line 96
+    .line 97
+    move-result v2
+
+    .line 98
+    iget v4, v4, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
+
+    .line 99
+    .line 100
+    add-int/2addr v2, v4
+
+    .line 101
+    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+
+    .line 102
+    .line 103
+    .line 104
+    move-result v4
+
+    .line 105
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    .line 106
+    .line 107
+    .line 108
     move-result v5
 
-    sub-int/2addr v0, v2
+    .line 109
+    add-int/2addr v5, v4
 
-    invoke-static {p1, v0}, Ljava/lang/Math;->max(II)I
+    .line 110
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
 
-    move-result v0
-
-    add-int/2addr p2, v5
-
-    invoke-static {p2, v0}, Ljava/lang/Math;->min(II)I
-
-    move-result p2
-
-    invoke-static {p1, p2}, Ljava/lang/Math;->max(II)I
-
-    move-result p1
-
-    sub-int v7, p1, v5
-
-    invoke-virtual {p0}, Landroid/view/View;->getScrollX()I
-
+    .line 111
+    .line 112
+    .line 113
     move-result v4
 
-    const/4 v6, 0x0
+    .line 114
+    sub-int/2addr v5, v4
 
-    iget-object v3, p0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
+    .line 115
+    sub-int/2addr v2, v5
 
-    const/16 v8, 0xfa
+    .line 116
+    invoke-static {v2, v1}, Ljava/lang/Math;->min(II)I
 
-    invoke-virtual/range {v3 .. v8}, Landroid/widget/OverScroller;->startScroll(IIIII)V
+    .line 117
+    .line 118
+    .line 119
+    move-result v1
 
-    if-eqz p3, :cond_1
-
-    const/4 p1, 0x2
-
-    invoke-virtual {p0, p1, v1}, Landroidx/core/widget/NestedScrollView;->u(II)V
-
-    goto :goto_0
-
-    :cond_1
-    invoke-virtual {p0, v1}, Landroidx/core/widget/NestedScrollView;->w(I)V
-
+    .line 120
+    :cond_3
     :goto_0
-    invoke-virtual {p0}, Landroid/view/View;->getScrollY()I
+    if-nez v1, :cond_4
 
-    move-result p1
+    .line 121
+    .line 122
+    return v9
 
-    iput p1, p0, Landroidx/core/widget/NestedScrollView;->D:I
+    .line 123
+    :cond_4
+    if-ne p1, v3, :cond_5
 
-    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
-
+    .line 124
+    .line 125
     goto :goto_1
 
-    :cond_2
-    iget-object p3, p0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
+    .line 126
+    :cond_5
+    neg-int v1, v1
 
-    invoke-virtual {p3}, Landroid/widget/OverScroller;->isFinished()Z
-
-    move-result p3
-
-    if-nez p3, :cond_3
-
-    iget-object p3, p0, Landroidx/core/widget/NestedScrollView;->l:Landroid/widget/OverScroller;
-
-    invoke-virtual {p3}, Landroid/widget/OverScroller;->abortAnimation()V
-
-    invoke-virtual {p0, v1}, Landroidx/core/widget/NestedScrollView;->w(I)V
-
-    :cond_3
-    invoke-virtual {p0, p1, p2}, Landroid/view/View;->scrollBy(II)V
-
+    .line 127
     :goto_1
-    invoke-static {}, Landroid/view/animation/AnimationUtils;->currentAnimationTimeMillis()J
+    const/4 v2, -0x1
 
-    move-result-wide p1
+    .line 128
+    const/4 v3, 0x0
 
-    iput-wide p1, p0, Landroidx/core/widget/NestedScrollView;->j:J
+    .line 129
+    const/4 v4, 0x0
 
-    return-void
+    .line 130
+    const/4 v5, 0x1
+
+    .line 131
+    const/4 v6, 0x1
+
+    .line 132
+    move-object v0, p0
+
+    .line 133
+    invoke-virtual/range {v0 .. v6}, Landroidx/core/widget/NestedScrollView;->l(IILandroid/view/MotionEvent;IIZ)I
+
+    .line 134
+    .line 135
+    .line 136
+    :goto_2
+    const/4 v1, 0x1
+
+    .line 137
+    if-eqz v7, :cond_6
+
+    .line 138
+    .line 139
+    invoke-virtual {v7}, Landroid/view/View;->isFocused()Z
+
+    .line 140
+    .line 141
+    .line 142
+    move-result v2
+
+    .line 143
+    if-eqz v2, :cond_6
+
+    .line 144
+    .line 145
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    .line 146
+    .line 147
+    .line 148
+    move-result v2
+
+    .line 149
+    invoke-virtual {p0, v7, v9, v2}, Landroidx/core/widget/NestedScrollView;->f(Landroid/view/View;II)Z
+
+    .line 150
+    .line 151
+    .line 152
+    move-result v2
+
+    .line 153
+    if-nez v2, :cond_6
+
+    .line 154
+    .line 155
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getDescendantFocusability()I
+
+    .line 156
+    .line 157
+    .line 158
+    move-result v2
+
+    .line 159
+    const/high16 v3, 0x20000
+
+    .line 160
+    .line 161
+    invoke-virtual {p0, v3}, Landroid/view/ViewGroup;->setDescendantFocusability(I)V
+
+    .line 162
+    .line 163
+    .line 164
+    invoke-virtual {p0}, Landroid/view/View;->requestFocus()Z
+
+    .line 165
+    .line 166
+    .line 167
+    invoke-virtual {p0, v2}, Landroid/view/ViewGroup;->setDescendantFocusability(I)V
+
+    .line 168
+    .line 169
+    .line 170
+    :cond_6
+    return v1
 .end method
 
-.method public final u(II)V
-    .locals 1
+.method public final xwzp(Landroid/view/View;Landroid/view/View;II)V
+    .locals 0
 
-    const/4 p1, 0x2
+    .line 1
+    const/4 p1, 0x1
 
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
+    .line 2
+    iget-object p2, p0, Landroidx/core/widget/NestedScrollView;->w:Lwu1;
 
-    invoke-virtual {v0, p1, p2}, La1/g;->g(II)Z
+    .line 3
+    .line 4
+    if-ne p4, p1, :cond_0
 
-    return-void
-.end method
+    .line 5
+    .line 6
+    iput p3, p2, Lwu1;->rqym:I
 
-.method public final v(Landroid/view/MotionEvent;)Z
-    .locals 5
-
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->m:Landroid/widget/EdgeEffect;
-
-    invoke-static {v0}, Ly3/a;->D(Landroid/widget/EdgeEffect;)F
-
-    move-result v1
-
-    const/4 v2, 0x0
-
-    cmpl-float v1, v1, v2
-
-    const/4 v3, 0x1
-
-    if-eqz v1, :cond_0
-
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
-
-    move-result v1
-
-    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
-
-    move-result v4
-
-    int-to-float v4, v4
-
-    div-float/2addr v1, v4
-
-    invoke-static {v0, v2, v1}, Ly3/a;->I(Landroid/widget/EdgeEffect;FF)F
-
-    move v0, v3
-
+    .line 7
+    .line 8
     goto :goto_0
 
+    .line 9
     :cond_0
-    const/4 v0, 0x0
+    iput p3, p2, Lwu1;->xwzp:I
 
+    .line 10
+    .line 11
     :goto_0
-    iget-object v1, p0, Landroidx/core/widget/NestedScrollView;->n:Landroid/widget/EdgeEffect;
+    const/4 p1, 0x2
 
-    invoke-static {v1}, Ly3/a;->D(Landroid/widget/EdgeEffect;)F
+    .line 12
+    iget-object p0, p0, Landroidx/core/widget/NestedScrollView;->x:Ltu1;
 
-    move-result v4
+    .line 13
+    .line 14
+    invoke-virtual {p0, p1, p4}, Ltu1;->mpow(II)Z
 
-    cmpl-float v4, v4, v2
-
-    if-eqz v4, :cond_1
-
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
-
-    move-result p1
-
-    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
-
-    move-result v0
-
-    int-to-float v0, v0
-
-    div-float/2addr p1, v0
-
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    sub-float/2addr v0, p1
-
-    invoke-static {v1, v2, v0}, Ly3/a;->I(Landroid/widget/EdgeEffect;FF)F
-
-    return v3
-
-    :cond_1
-    return v0
-.end method
-
-.method public final w(I)V
-    .locals 1
-
-    iget-object v0, p0, Landroidx/core/widget/NestedScrollView;->G:La1/g;
-
-    invoke-virtual {v0, p1}, La1/g;->h(I)V
-
+    .line 15
+    .line 16
+    .line 17
     return-void
 .end method

@@ -31,14 +31,14 @@ jobs:
           mkdir -p /tmp/apktool-fw /tmp/ut-classes /tmp/ut-dex dist
           curl -fsSL -L -o /tmp/apktool.jar https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar
 
-      - name: Compile ubikitouch-module to classes2.dex
+      - name: Compile ubikitouch-module to classes4.dex
         run: |
           PLATFORM_JAR=$(ls -1 "$ANDROID_HOME"/platforms/android-*/android.jar | sort -V | tail -n 1)
           BUILD_TOOLS=$(ls -1d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)
           echo "Compiling ubikitouch-module against $PLATFORM_JAR"
           javac --release 17 -cp "$PLATFORM_JAR" -d /tmp/ut-classes ubikitouch-module/src/com/venomx00e/ubikitouch/*.java
-          "$BUILD_TOOLS/d8" --lib "$PLATFORM_JAR" --min-api 26 --output /tmp/ut-dex /tmp/ut-classes/com/venomx00e/ubikitouch/*.class
-          mv /tmp/ut-dex/classes.dex /tmp/ut-dex/classes2.dex
+          "$BUILD_TOOLS/d8" --lib "$PLATFORM_JAR" --min-api 24 --output /tmp/ut-dex /tmp/ut-classes/com/venomx00e/ubikitouch/*.class
+          mv /tmp/ut-dex/classes.dex /tmp/ut-dex/classes4.dex
 
       - name: Install Android framework & Rebuild APK
         run: |
@@ -46,7 +46,7 @@ jobs:
           echo "Using framework: $FRAMEWORK_JAR"
           java -jar /tmp/apktool.jar if -p /tmp/apktool-fw "$FRAMEWORK_JAR"
           java -jar /tmp/apktool.jar b -p /tmp/apktool-fw apktool-decoded -o dist/DroidTouch-unsigned.apk
-          zip -j dist/DroidTouch-unsigned.apk /tmp/ut-dex/classes2.dex
+          zip -j dist/DroidTouch-unsigned.apk /tmp/ut-dex/classes4.dex
 
       - name: Align & Sign with Fixed Keystore
         run: |

@@ -1,123 +1,212 @@
 .class public Landroidx/appcompat/widget/ActionBarContainer;
 .super Landroid/widget/FrameLayout;
-.source "SourceFile"
+.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
 
 
 # instance fields
-.field public i:Z
+.field public a:Landroid/view/View;
 
-.field public j:Landroid/view/View;
+.field public b:Landroid/graphics/drawable/Drawable;
 
-.field public k:Landroid/view/View;
+.field public c:Landroid/graphics/drawable/Drawable;
 
-.field public l:Landroid/graphics/drawable/Drawable;
+.field public cjea:Z
 
-.field public m:Landroid/graphics/drawable/Drawable;
+.field public d:Landroid/graphics/drawable/Drawable;
 
-.field public n:Landroid/graphics/drawable/Drawable;
+.field public final e:Z
 
-.field public final o:Z
+.field public f:Z
 
-.field public p:Z
+.field public final g:I
 
-.field public final q:I
+.field public mpow:Landroid/view/View;
 
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 3
+    .locals 2
 
+    .line 1
     invoke-direct {p0, p1, p2}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
-    new-instance v0, LD2/G2;
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Lx2;
 
-    invoke-direct {v0, p0}, LD2/G2;-><init>(Landroidx/appcompat/widget/ActionBarContainer;)V
+    .line 5
+    .line 6
+    invoke-direct {v0, p0}, Lx2;-><init>(Landroidx/appcompat/widget/ActionBarContainer;)V
 
-    sget-object v1, La1/A;->a:Ljava/lang/reflect/Field;
-
+    .line 7
+    .line 8
+    .line 9
     invoke-virtual {p0, v0}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    sget-object v0, Lg/a;->a:[I
+    .line 10
+    .line 11
+    .line 12
+    sget-object v0, Lxc2;->ActionBar:[I
 
+    .line 13
+    .line 14
     invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
+    .line 15
+    .line 16
+    .line 17
     move-result-object p1
 
-    const/4 p2, 0x0
+    .line 18
+    sget p2, Lxc2;->ActionBar_background:I
 
+    .line 19
+    .line 20
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
-    move-result-object v0
+    .line 21
+    .line 22
+    .line 23
+    move-result-object p2
 
-    iput-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
+    .line 24
+    iput-object p2, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
 
-    const/4 v0, 0x2
+    .line 25
+    .line 26
+    sget p2, Lxc2;->ActionBar_backgroundStacked:I
 
-    invoke-virtual {p1, v0}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    .line 27
+    .line 28
+    invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
-    move-result-object v0
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p2
 
-    iput-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->m:Landroid/graphics/drawable/Drawable;
+    .line 32
+    iput-object p2, p0, Landroidx/appcompat/widget/ActionBarContainer;->c:Landroid/graphics/drawable/Drawable;
 
-    const/16 v0, 0xd
+    .line 33
+    .line 34
+    sget p2, Lxc2;->ActionBar_height:I
 
-    const/4 v1, -0x1
+    .line 35
+    .line 36
+    const/4 v0, -0x1
 
-    invoke-virtual {p1, v0, v1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    .line 37
+    invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result v0
+    .line 38
+    .line 39
+    .line 40
+    move-result p2
 
-    iput v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->q:I
+    .line 41
+    iput p2, p0, Landroidx/appcompat/widget/ActionBarContainer;->g:I
 
+    .line 42
+    .line 43
     invoke-virtual {p0}, Landroid/view/View;->getId()I
 
-    move-result v0
+    .line 44
+    .line 45
+    .line 46
+    move-result p2
 
-    const v1, 0x7f0800c9
+    .line 47
+    sget v0, Lpa2;->split_action_bar:I
 
-    const/4 v2, 0x1
+    .line 48
+    .line 49
+    const/4 v1, 0x1
 
-    if-ne v0, v1, :cond_0
+    .line 50
+    if-ne p2, v0, :cond_0
 
-    iput-boolean v2, p0, Landroidx/appcompat/widget/ActionBarContainer;->o:Z
+    .line 51
+    .line 52
+    iput-boolean v1, p0, Landroidx/appcompat/widget/ActionBarContainer;->e:Z
 
-    invoke-virtual {p1, v2}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    .line 53
+    .line 54
+    sget p2, Lxc2;->ActionBar_backgroundSplit:I
 
-    move-result-object v0
+    .line 55
+    .line 56
+    invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
-    iput-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->n:Landroid/graphics/drawable/Drawable;
+    .line 57
+    .line 58
+    .line 59
+    move-result-object p2
 
+    .line 60
+    iput-object p2, p0, Landroidx/appcompat/widget/ActionBarContainer;->d:Landroid/graphics/drawable/Drawable;
+
+    .line 61
+    .line 62
     :cond_0
     invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
 
-    iget-boolean p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->o:Z
+    .line 63
+    .line 64
+    .line 65
+    iget-boolean p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->e:Z
 
-    if-eqz p1, :cond_1
+    .line 66
+    .line 67
+    const/4 p2, 0x0
 
-    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->n:Landroid/graphics/drawable/Drawable;
+    .line 68
+    if-eqz p1, :cond_2
 
-    if-nez p1, :cond_2
+    .line 69
+    .line 70
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->d:Landroid/graphics/drawable/Drawable;
 
-    :goto_0
-    move p2, v2
+    .line 71
+    .line 72
+    if-nez p1, :cond_1
 
-    goto :goto_1
-
-    :cond_1
-    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
-
-    if-nez p1, :cond_2
-
-    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->m:Landroid/graphics/drawable/Drawable;
-
-    if-nez p1, :cond_2
-
+    .line 73
+    .line 74
     goto :goto_0
 
-    :cond_2
-    :goto_1
-    invoke-virtual {p0, p2}, Landroid/view/View;->setWillNotDraw(Z)V
+    .line 75
+    :cond_1
+    move v1, p2
 
+    .line 76
+    goto :goto_0
+
+    .line 77
+    :cond_2
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
+
+    .line 78
+    .line 79
+    if-nez p1, :cond_1
+
+    .line 80
+    .line 81
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->c:Landroid/graphics/drawable/Drawable;
+
+    .line 82
+    .line 83
+    if-nez p1, :cond_1
+
+    .line 84
+    .line 85
+    :goto_0
+    invoke-virtual {p0, v1}, Landroid/view/View;->setWillNotDraw(Z)V
+
+    .line 86
+    .line 87
+    .line 88
     return-void
 .end method
 
@@ -126,101 +215,189 @@
 .method public final drawableStateChanged()V
     .locals 2
 
+    .line 1
     invoke-super {p0}, Landroid/view/View;->drawableStateChanged()V
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
 
+    .line 5
+    .line 6
     if-eqz v0, :cond_0
 
+    .line 7
+    .line 8
     invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->isStateful()Z
 
+    .line 9
+    .line 10
+    .line 11
     move-result v0
 
+    .line 12
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
+    .line 13
+    .line 14
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
 
+    .line 15
+    .line 16
     invoke-virtual {p0}, Landroid/view/View;->getDrawableState()[I
 
+    .line 17
+    .line 18
+    .line 19
     move-result-object v1
 
+    .line 20
     invoke-virtual {v0, v1}, Landroid/graphics/drawable/Drawable;->setState([I)Z
 
+    .line 21
+    .line 22
+    .line 23
     :cond_0
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->m:Landroid/graphics/drawable/Drawable;
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->c:Landroid/graphics/drawable/Drawable;
 
+    .line 24
+    .line 25
     if-eqz v0, :cond_1
 
+    .line 26
+    .line 27
     invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->isStateful()Z
 
+    .line 28
+    .line 29
+    .line 30
     move-result v0
 
+    .line 31
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->m:Landroid/graphics/drawable/Drawable;
+    .line 32
+    .line 33
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->c:Landroid/graphics/drawable/Drawable;
 
+    .line 34
+    .line 35
     invoke-virtual {p0}, Landroid/view/View;->getDrawableState()[I
 
+    .line 36
+    .line 37
+    .line 38
     move-result-object v1
 
+    .line 39
     invoke-virtual {v0, v1}, Landroid/graphics/drawable/Drawable;->setState([I)Z
 
+    .line 40
+    .line 41
+    .line 42
     :cond_1
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->n:Landroid/graphics/drawable/Drawable;
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->d:Landroid/graphics/drawable/Drawable;
 
+    .line 43
+    .line 44
     if-eqz v0, :cond_2
 
+    .line 45
+    .line 46
     invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->isStateful()Z
 
+    .line 47
+    .line 48
+    .line 49
     move-result v0
 
+    .line 50
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->n:Landroid/graphics/drawable/Drawable;
+    .line 51
+    .line 52
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->d:Landroid/graphics/drawable/Drawable;
 
+    .line 53
+    .line 54
     invoke-virtual {p0}, Landroid/view/View;->getDrawableState()[I
 
-    move-result-object v1
+    .line 55
+    .line 56
+    .line 57
+    move-result-object p0
 
-    invoke-virtual {v0, v1}, Landroid/graphics/drawable/Drawable;->setState([I)Z
+    .line 58
+    invoke-virtual {v0, p0}, Landroid/graphics/drawable/Drawable;->setState([I)Z
 
+    .line 59
+    .line 60
+    .line 61
     :cond_2
     return-void
 .end method
 
 .method public getTabContainer()Landroid/view/View;
-    .locals 1
+    .locals 0
 
-    const/4 v0, 0x0
+    .line 1
+    const/4 p0, 0x0
 
-    return-object v0
+    .line 2
+    return-object p0
 .end method
 
 .method public final jumpDrawablesToCurrentState()V
     .locals 1
 
+    .line 1
     invoke-super {p0}, Landroid/view/View;->jumpDrawablesToCurrentState()V
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
 
+    .line 5
+    .line 6
     if-eqz v0, :cond_0
 
+    .line 7
+    .line 8
     invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->jumpToCurrentState()V
 
+    .line 9
+    .line 10
+    .line 11
     :cond_0
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->m:Landroid/graphics/drawable/Drawable;
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->c:Landroid/graphics/drawable/Drawable;
 
+    .line 12
+    .line 13
     if-eqz v0, :cond_1
 
+    .line 14
+    .line 15
     invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->jumpToCurrentState()V
 
+    .line 16
+    .line 17
+    .line 18
     :cond_1
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->n:Landroid/graphics/drawable/Drawable;
+    iget-object p0, p0, Landroidx/appcompat/widget/ActionBarContainer;->d:Landroid/graphics/drawable/Drawable;
 
-    if-eqz v0, :cond_2
+    .line 19
+    .line 20
+    if-eqz p0, :cond_2
 
-    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->jumpToCurrentState()V
+    .line 21
+    .line 22
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->jumpToCurrentState()V
 
+    .line 23
+    .line 24
+    .line 25
     :cond_2
     return-void
 .end method
@@ -228,202 +405,364 @@
 .method public final onFinishInflate()V
     .locals 1
 
+    .line 1
     invoke-super {p0}, Landroid/view/View;->onFinishInflate()V
 
-    const v0, 0x7f080027
+    .line 2
+    .line 3
+    .line 4
+    sget v0, Lpa2;->action_bar:I
 
+    .line 5
+    .line 6
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
+    .line 7
+    .line 8
+    .line 9
     move-result-object v0
 
-    iput-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->j:Landroid/view/View;
+    .line 10
+    iput-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->mpow:Landroid/view/View;
 
-    const v0, 0x7f08002f
+    .line 11
+    .line 12
+    sget v0, Lpa2;->action_context_bar:I
 
+    .line 13
+    .line 14
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
+    .line 15
+    .line 16
+    .line 17
     move-result-object v0
 
-    iput-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->k:Landroid/view/View;
+    .line 18
+    iput-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->a:Landroid/view/View;
 
+    .line 19
+    .line 20
     return-void
 .end method
 
 .method public final onHoverEvent(Landroid/view/MotionEvent;)Z
     .locals 0
 
+    .line 1
     invoke-super {p0, p1}, Landroid/view/View;->onHoverEvent(Landroid/view/MotionEvent;)Z
 
-    const/4 p1, 0x1
+    .line 2
+    .line 3
+    .line 4
+    const/4 p0, 0x1
 
-    return p1
+    .line 5
+    return p0
 .end method
 
 .method public final onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
     .locals 1
 
-    iget-boolean v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->i:Z
+    .line 1
+    iget-boolean v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->cjea:Z
 
+    .line 2
+    .line 3
     if-nez v0, :cond_1
 
+    .line 4
+    .line 5
     invoke-super {p0, p1}, Landroid/view/ViewGroup;->onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
 
-    move-result p1
+    .line 6
+    .line 7
+    .line 8
+    move-result p0
 
-    if-eqz p1, :cond_0
+    .line 9
+    if-eqz p0, :cond_0
 
+    .line 10
+    .line 11
     goto :goto_0
 
+    .line 12
     :cond_0
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    return p1
+    .line 13
+    return p0
 
+    .line 14
     :cond_1
     :goto_0
-    const/4 p1, 0x1
+    const/4 p0, 0x1
 
-    return p1
+    .line 15
+    return p0
 .end method
 
 .method public final onLayout(ZIIII)V
-    .locals 3
+    .locals 2
 
+    .line 1
     invoke-super/range {p0 .. p5}, Landroid/widget/FrameLayout;->onLayout(ZIIII)V
 
-    move-object p1, p0
+    .line 2
+    .line 3
+    .line 4
+    iget-boolean p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->e:Z
 
-    iget-boolean p2, p1, Landroidx/appcompat/widget/ActionBarContainer;->o:Z
+    .line 5
+    .line 6
+    const/4 p2, 0x1
 
-    const/4 p3, 0x1
+    .line 7
+    const/4 p3, 0x0
 
-    const/4 p4, 0x0
+    .line 8
+    if-eqz p1, :cond_1
 
-    if-eqz p2, :cond_1
+    .line 9
+    .line 10
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->d:Landroid/graphics/drawable/Drawable;
 
-    iget-object p2, p1, Landroidx/appcompat/widget/ActionBarContainer;->n:Landroid/graphics/drawable/Drawable;
+    .line 11
+    .line 12
+    if-eqz p1, :cond_0
 
-    if-eqz p2, :cond_0
-
+    .line 13
+    .line 14
     invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
 
-    move-result p5
+    .line 15
+    .line 16
+    .line 17
+    move-result p4
 
+    .line 18
     invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
 
-    move-result v0
+    .line 19
+    .line 20
+    .line 21
+    move-result p5
 
-    invoke-virtual {p2, p4, p4, p5, v0}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+    .line 22
+    invoke-virtual {p1, p3, p3, p4, p5}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
+    .line 23
+    .line 24
+    .line 25
     goto :goto_1
 
+    .line 26
     :cond_0
-    move p3, p4
+    move p2, p3
 
+    .line 27
     goto :goto_1
 
+    .line 28
     :cond_1
-    iget-object p2, p1, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
 
-    if-eqz p2, :cond_4
+    .line 29
+    .line 30
+    if-eqz p1, :cond_4
 
-    iget-object p2, p1, Landroidx/appcompat/widget/ActionBarContainer;->j:Landroid/view/View;
+    .line 31
+    .line 32
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->mpow:Landroid/view/View;
 
-    invoke-virtual {p2}, Landroid/view/View;->getVisibility()I
+    .line 33
+    .line 34
+    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
 
-    move-result p2
+    .line 35
+    .line 36
+    .line 37
+    move-result p1
 
-    if-nez p2, :cond_2
+    .line 38
+    if-nez p1, :cond_2
 
-    iget-object p2, p1, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
+    .line 39
+    .line 40
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
 
-    iget-object p5, p1, Landroidx/appcompat/widget/ActionBarContainer;->j:Landroid/view/View;
+    .line 41
+    .line 42
+    iget-object p4, p0, Landroidx/appcompat/widget/ActionBarContainer;->mpow:Landroid/view/View;
 
-    invoke-virtual {p5}, Landroid/view/View;->getLeft()I
+    .line 43
+    .line 44
+    invoke-virtual {p4}, Landroid/view/View;->getLeft()I
 
+    .line 45
+    .line 46
+    .line 47
+    move-result p4
+
+    .line 48
+    iget-object p5, p0, Landroidx/appcompat/widget/ActionBarContainer;->mpow:Landroid/view/View;
+
+    .line 49
+    .line 50
+    invoke-virtual {p5}, Landroid/view/View;->getTop()I
+
+    .line 51
+    .line 52
+    .line 53
     move-result p5
 
-    iget-object v0, p1, Landroidx/appcompat/widget/ActionBarContainer;->j:Landroid/view/View;
+    .line 54
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->mpow:Landroid/view/View;
 
-    invoke-virtual {v0}, Landroid/view/View;->getTop()I
+    .line 55
+    .line 56
+    invoke-virtual {v0}, Landroid/view/View;->getRight()I
 
+    .line 57
+    .line 58
+    .line 59
     move-result v0
 
-    iget-object v1, p1, Landroidx/appcompat/widget/ActionBarContainer;->j:Landroid/view/View;
+    .line 60
+    iget-object v1, p0, Landroidx/appcompat/widget/ActionBarContainer;->mpow:Landroid/view/View;
 
-    invoke-virtual {v1}, Landroid/view/View;->getRight()I
+    .line 61
+    .line 62
+    invoke-virtual {v1}, Landroid/view/View;->getBottom()I
 
+    .line 63
+    .line 64
+    .line 65
     move-result v1
 
-    iget-object v2, p1, Landroidx/appcompat/widget/ActionBarContainer;->j:Landroid/view/View;
+    .line 66
+    invoke-virtual {p1, p4, p5, v0, v1}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
-    invoke-virtual {v2}, Landroid/view/View;->getBottom()I
-
-    move-result v2
-
-    invoke-virtual {p2, p5, v0, v1, v2}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
-
+    .line 67
+    .line 68
+    .line 69
     goto :goto_0
 
+    .line 70
     :cond_2
-    iget-object p2, p1, Landroidx/appcompat/widget/ActionBarContainer;->k:Landroid/view/View;
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->a:Landroid/view/View;
 
-    if-eqz p2, :cond_3
+    .line 71
+    .line 72
+    if-eqz p1, :cond_3
 
-    invoke-virtual {p2}, Landroid/view/View;->getVisibility()I
+    .line 73
+    .line 74
+    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
 
-    move-result p2
+    .line 75
+    .line 76
+    .line 77
+    move-result p1
 
-    if-nez p2, :cond_3
+    .line 78
+    if-nez p1, :cond_3
 
-    iget-object p2, p1, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
+    .line 79
+    .line 80
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
 
-    iget-object p5, p1, Landroidx/appcompat/widget/ActionBarContainer;->k:Landroid/view/View;
+    .line 81
+    .line 82
+    iget-object p4, p0, Landroidx/appcompat/widget/ActionBarContainer;->a:Landroid/view/View;
 
-    invoke-virtual {p5}, Landroid/view/View;->getLeft()I
+    .line 83
+    .line 84
+    invoke-virtual {p4}, Landroid/view/View;->getLeft()I
 
+    .line 85
+    .line 86
+    .line 87
+    move-result p4
+
+    .line 88
+    iget-object p5, p0, Landroidx/appcompat/widget/ActionBarContainer;->a:Landroid/view/View;
+
+    .line 89
+    .line 90
+    invoke-virtual {p5}, Landroid/view/View;->getTop()I
+
+    .line 91
+    .line 92
+    .line 93
     move-result p5
 
-    iget-object v0, p1, Landroidx/appcompat/widget/ActionBarContainer;->k:Landroid/view/View;
+    .line 94
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->a:Landroid/view/View;
 
-    invoke-virtual {v0}, Landroid/view/View;->getTop()I
+    .line 95
+    .line 96
+    invoke-virtual {v0}, Landroid/view/View;->getRight()I
 
+    .line 97
+    .line 98
+    .line 99
     move-result v0
 
-    iget-object v1, p1, Landroidx/appcompat/widget/ActionBarContainer;->k:Landroid/view/View;
+    .line 100
+    iget-object v1, p0, Landroidx/appcompat/widget/ActionBarContainer;->a:Landroid/view/View;
 
-    invoke-virtual {v1}, Landroid/view/View;->getRight()I
+    .line 101
+    .line 102
+    invoke-virtual {v1}, Landroid/view/View;->getBottom()I
 
+    .line 103
+    .line 104
+    .line 105
     move-result v1
 
-    iget-object v2, p1, Landroidx/appcompat/widget/ActionBarContainer;->k:Landroid/view/View;
+    .line 106
+    invoke-virtual {p1, p4, p5, v0, v1}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
-    invoke-virtual {v2}, Landroid/view/View;->getBottom()I
-
-    move-result v2
-
-    invoke-virtual {p2, p5, v0, v1, v2}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
-
+    .line 107
+    .line 108
+    .line 109
     goto :goto_0
 
+    .line 110
     :cond_3
-    iget-object p2, p1, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
 
-    invoke-virtual {p2, p4, p4, p4, p4}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+    .line 111
+    .line 112
+    invoke-virtual {p1, p3, p3, p3, p3}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
+    .line 113
+    .line 114
+    .line 115
     goto :goto_0
 
+    .line 116
     :cond_4
-    move p3, p4
+    move p2, p3
 
+    .line 117
     :goto_0
-    iput-boolean p4, p1, Landroidx/appcompat/widget/ActionBarContainer;->p:Z
+    iput-boolean p3, p0, Landroidx/appcompat/widget/ActionBarContainer;->f:Z
 
+    .line 118
+    .line 119
     :goto_1
-    if-eqz p3, :cond_5
+    if-eqz p2, :cond_5
 
+    .line 120
+    .line 121
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
+    .line 122
+    .line 123
+    .line 124
     :cond_5
     return-void
 .end method
@@ -431,368 +770,669 @@
 .method public final onMeasure(II)V
     .locals 2
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->j:Landroid/view/View;
+    .line 1
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->mpow:Landroid/view/View;
 
+    .line 2
+    .line 3
     if-nez v0, :cond_0
 
+    .line 4
+    .line 5
     invoke-static {p2}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
+    .line 6
+    .line 7
+    .line 8
     move-result v0
 
+    .line 9
     const/high16 v1, -0x80000000
 
+    .line 10
+    .line 11
     if-ne v0, v1, :cond_0
 
-    iget v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->q:I
+    .line 12
+    .line 13
+    iget v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->g:I
 
+    .line 14
+    .line 15
     if-ltz v0, :cond_0
 
+    .line 16
+    .line 17
     invoke-static {p2}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
+    .line 18
+    .line 19
+    .line 20
     move-result p2
 
+    .line 21
     invoke-static {v0, p2}, Ljava/lang/Math;->min(II)I
 
+    .line 22
+    .line 23
+    .line 24
     move-result p2
 
+    .line 25
     invoke-static {p2, v1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
+    .line 26
+    .line 27
+    .line 28
     move-result p2
 
+    .line 29
     :cond_0
     invoke-super {p0, p1, p2}, Landroid/widget/FrameLayout;->onMeasure(II)V
 
-    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->j:Landroid/view/View;
+    .line 30
+    .line 31
+    .line 32
+    iget-object p0, p0, Landroidx/appcompat/widget/ActionBarContainer;->mpow:Landroid/view/View;
 
-    if-nez p1, :cond_1
+    .line 33
+    .line 34
+    if-nez p0, :cond_1
 
+    .line 35
+    .line 36
     return-void
 
+    .line 37
     :cond_1
     invoke-static {p2}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
+    .line 38
+    .line 39
+    .line 40
     return-void
 .end method
 
 .method public final onTouchEvent(Landroid/view/MotionEvent;)Z
     .locals 0
 
+    .line 1
     invoke-super {p0, p1}, Landroid/view/View;->onTouchEvent(Landroid/view/MotionEvent;)Z
 
-    const/4 p1, 0x1
+    .line 2
+    .line 3
+    .line 4
+    const/4 p0, 0x1
 
-    return p1
+    .line 5
+    return p0
 .end method
 
 .method public setPrimaryBackground(Landroid/graphics/drawable/Drawable;)V
     .locals 4
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
+    .line 1
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
 
+    .line 2
+    .line 3
     if-eqz v0, :cond_0
 
+    .line 4
+    .line 5
     const/4 v1, 0x0
 
+    .line 6
     invoke-virtual {v0, v1}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
+    .line 7
+    .line 8
+    .line 9
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
 
+    .line 10
+    .line 11
     invoke-virtual {p0, v0}, Landroid/view/View;->unscheduleDrawable(Landroid/graphics/drawable/Drawable;)V
 
+    .line 12
+    .line 13
+    .line 14
     :cond_0
-    iput-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
+    iput-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
 
+    .line 15
+    .line 16
     if-eqz p1, :cond_1
 
+    .line 17
+    .line 18
     invoke-virtual {p1, p0}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
-    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->j:Landroid/view/View;
+    .line 19
+    .line 20
+    .line 21
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->mpow:Landroid/view/View;
 
+    .line 22
+    .line 23
     if-eqz p1, :cond_1
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
+    .line 24
+    .line 25
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
 
+    .line 26
+    .line 27
     invoke-virtual {p1}, Landroid/view/View;->getLeft()I
 
+    .line 28
+    .line 29
+    .line 30
     move-result p1
 
-    iget-object v1, p0, Landroidx/appcompat/widget/ActionBarContainer;->j:Landroid/view/View;
+    .line 31
+    iget-object v1, p0, Landroidx/appcompat/widget/ActionBarContainer;->mpow:Landroid/view/View;
 
+    .line 32
+    .line 33
     invoke-virtual {v1}, Landroid/view/View;->getTop()I
 
+    .line 34
+    .line 35
+    .line 36
     move-result v1
 
-    iget-object v2, p0, Landroidx/appcompat/widget/ActionBarContainer;->j:Landroid/view/View;
+    .line 37
+    iget-object v2, p0, Landroidx/appcompat/widget/ActionBarContainer;->mpow:Landroid/view/View;
 
+    .line 38
+    .line 39
     invoke-virtual {v2}, Landroid/view/View;->getRight()I
 
+    .line 40
+    .line 41
+    .line 42
     move-result v2
 
-    iget-object v3, p0, Landroidx/appcompat/widget/ActionBarContainer;->j:Landroid/view/View;
+    .line 43
+    iget-object v3, p0, Landroidx/appcompat/widget/ActionBarContainer;->mpow:Landroid/view/View;
 
+    .line 44
+    .line 45
     invoke-virtual {v3}, Landroid/view/View;->getBottom()I
 
+    .line 46
+    .line 47
+    .line 48
     move-result v3
 
+    .line 49
     invoke-virtual {v0, p1, v1, v2, v3}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
+    .line 50
+    .line 51
+    .line 52
     :cond_1
-    iget-boolean p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->o:Z
+    iget-boolean p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->e:Z
 
+    .line 53
+    .line 54
     const/4 v0, 0x0
 
+    .line 55
     const/4 v1, 0x1
 
+    .line 56
     if-eqz p1, :cond_2
 
-    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->n:Landroid/graphics/drawable/Drawable;
+    .line 57
+    .line 58
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->d:Landroid/graphics/drawable/Drawable;
 
+    .line 59
+    .line 60
     if-nez p1, :cond_3
 
+    .line 61
+    .line 62
     :goto_0
     move v0, v1
 
+    .line 63
     goto :goto_1
 
+    .line 64
     :cond_2
-    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
 
+    .line 65
+    .line 66
     if-nez p1, :cond_3
 
-    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->m:Landroid/graphics/drawable/Drawable;
+    .line 67
+    .line 68
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->c:Landroid/graphics/drawable/Drawable;
 
+    .line 69
+    .line 70
     if-nez p1, :cond_3
 
+    .line 71
+    .line 72
     goto :goto_0
 
+    .line 73
     :cond_3
     :goto_1
     invoke-virtual {p0, v0}, Landroid/view/View;->setWillNotDraw(Z)V
 
+    .line 74
+    .line 75
+    .line 76
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
+    .line 77
+    .line 78
+    .line 79
     invoke-virtual {p0}, Landroid/view/View;->invalidateOutline()V
 
+    .line 80
+    .line 81
+    .line 82
     return-void
 .end method
 
 .method public setSplitBackground(Landroid/graphics/drawable/Drawable;)V
     .locals 4
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->n:Landroid/graphics/drawable/Drawable;
+    .line 1
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->d:Landroid/graphics/drawable/Drawable;
 
+    .line 2
+    .line 3
     if-eqz v0, :cond_0
 
+    .line 4
+    .line 5
     const/4 v1, 0x0
 
+    .line 6
     invoke-virtual {v0, v1}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->n:Landroid/graphics/drawable/Drawable;
+    .line 7
+    .line 8
+    .line 9
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->d:Landroid/graphics/drawable/Drawable;
 
+    .line 10
+    .line 11
     invoke-virtual {p0, v0}, Landroid/view/View;->unscheduleDrawable(Landroid/graphics/drawable/Drawable;)V
 
+    .line 12
+    .line 13
+    .line 14
     :cond_0
-    iput-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->n:Landroid/graphics/drawable/Drawable;
+    iput-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->d:Landroid/graphics/drawable/Drawable;
 
-    iget-boolean v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->o:Z
+    .line 15
+    .line 16
+    iget-boolean v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->e:Z
 
+    .line 17
+    .line 18
     const/4 v1, 0x0
 
+    .line 19
     if-eqz p1, :cond_1
 
+    .line 20
+    .line 21
     invoke-virtual {p1, p0}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
+    .line 22
+    .line 23
+    .line 24
     if-eqz v0, :cond_1
 
-    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->n:Landroid/graphics/drawable/Drawable;
+    .line 25
+    .line 26
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->d:Landroid/graphics/drawable/Drawable;
 
+    .line 27
+    .line 28
     if-eqz p1, :cond_1
 
+    .line 29
+    .line 30
     invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
 
+    .line 31
+    .line 32
+    .line 33
     move-result v2
 
+    .line 34
     invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
 
+    .line 35
+    .line 36
+    .line 37
     move-result v3
 
+    .line 38
     invoke-virtual {p1, v1, v1, v2, v3}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
+    .line 39
+    .line 40
+    .line 41
     :cond_1
     const/4 p1, 0x1
 
+    .line 42
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->n:Landroid/graphics/drawable/Drawable;
+    .line 43
+    .line 44
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->d:Landroid/graphics/drawable/Drawable;
 
+    .line 45
+    .line 46
     if-nez v0, :cond_3
 
+    .line 47
+    .line 48
     :goto_0
     move v1, p1
 
+    .line 49
     goto :goto_1
 
+    .line 50
     :cond_2
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
 
+    .line 51
+    .line 52
     if-nez v0, :cond_3
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->m:Landroid/graphics/drawable/Drawable;
+    .line 53
+    .line 54
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->c:Landroid/graphics/drawable/Drawable;
 
+    .line 55
+    .line 56
     if-nez v0, :cond_3
 
+    .line 57
+    .line 58
     goto :goto_0
 
+    .line 59
     :cond_3
     :goto_1
     invoke-virtual {p0, v1}, Landroid/view/View;->setWillNotDraw(Z)V
 
+    .line 60
+    .line 61
+    .line 62
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
+    .line 63
+    .line 64
+    .line 65
     invoke-virtual {p0}, Landroid/view/View;->invalidateOutline()V
 
+    .line 66
+    .line 67
+    .line 68
     return-void
 .end method
 
 .method public setStackedBackground(Landroid/graphics/drawable/Drawable;)V
     .locals 2
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->m:Landroid/graphics/drawable/Drawable;
+    .line 1
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->c:Landroid/graphics/drawable/Drawable;
 
+    .line 2
+    .line 3
     const/4 v1, 0x0
 
+    .line 4
     if-eqz v0, :cond_0
 
+    .line 5
+    .line 6
     invoke-virtual {v0, v1}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->m:Landroid/graphics/drawable/Drawable;
+    .line 7
+    .line 8
+    .line 9
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->c:Landroid/graphics/drawable/Drawable;
 
+    .line 10
+    .line 11
     invoke-virtual {p0, v0}, Landroid/view/View;->unscheduleDrawable(Landroid/graphics/drawable/Drawable;)V
 
+    .line 12
+    .line 13
+    .line 14
     :cond_0
-    iput-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->m:Landroid/graphics/drawable/Drawable;
+    iput-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->c:Landroid/graphics/drawable/Drawable;
 
+    .line 15
+    .line 16
     if-eqz p1, :cond_2
 
+    .line 17
+    .line 18
     invoke-virtual {p1, p0}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
-    iget-boolean p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->p:Z
+    .line 19
+    .line 20
+    .line 21
+    iget-boolean p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->f:Z
 
+    .line 22
+    .line 23
     if-eqz p1, :cond_2
 
-    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->m:Landroid/graphics/drawable/Drawable;
+    .line 24
+    .line 25
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->c:Landroid/graphics/drawable/Drawable;
 
+    .line 26
+    .line 27
     if-nez p1, :cond_1
 
+    .line 28
+    .line 29
     goto :goto_0
 
+    .line 30
     :cond_1
     throw v1
 
+    .line 31
     :cond_2
     :goto_0
-    iget-boolean p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->o:Z
+    iget-boolean p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->e:Z
 
+    .line 32
+    .line 33
     const/4 v0, 0x0
 
+    .line 34
     const/4 v1, 0x1
 
+    .line 35
     if-eqz p1, :cond_3
 
-    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->n:Landroid/graphics/drawable/Drawable;
+    .line 36
+    .line 37
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->d:Landroid/graphics/drawable/Drawable;
 
+    .line 38
+    .line 39
     if-nez p1, :cond_4
 
+    .line 40
+    .line 41
     :goto_1
     move v0, v1
 
+    .line 42
     goto :goto_2
 
+    .line 43
     :cond_3
-    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
 
+    .line 44
+    .line 45
     if-nez p1, :cond_4
 
-    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->m:Landroid/graphics/drawable/Drawable;
+    .line 46
+    .line 47
+    iget-object p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->c:Landroid/graphics/drawable/Drawable;
 
+    .line 48
+    .line 49
     if-nez p1, :cond_4
 
+    .line 50
+    .line 51
     goto :goto_1
 
+    .line 52
     :cond_4
     :goto_2
     invoke-virtual {p0, v0}, Landroid/view/View;->setWillNotDraw(Z)V
 
+    .line 53
+    .line 54
+    .line 55
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
+    .line 56
+    .line 57
+    .line 58
     invoke-virtual {p0}, Landroid/view/View;->invalidateOutline()V
 
+    .line 59
+    .line 60
+    .line 61
     return-void
 .end method
 
-.method public setTabContainer(Ll/P;)V
+.method public setTabContainer(Lao2;)V
     .locals 0
 
+    .line 1
     return-void
 .end method
 
 .method public setTransitioning(Z)V
     .locals 0
 
-    iput-boolean p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->i:Z
+    .line 1
+    iput-boolean p1, p0, Landroidx/appcompat/widget/ActionBarContainer;->cjea:Z
 
+    .line 2
+    .line 3
     if-eqz p1, :cond_0
 
+    .line 4
+    .line 5
     const/high16 p1, 0x60000
 
+    .line 6
+    .line 7
     goto :goto_0
 
+    .line 8
     :cond_0
     const/high16 p1, 0x40000
 
+    .line 9
+    .line 10
     :goto_0
     invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->setDescendantFocusability(I)V
 
+    .line 11
+    .line 12
+    .line 13
     return-void
 .end method
 
 .method public setVisibility(I)V
     .locals 2
 
+    .line 1
     invoke-super {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
+    .line 2
+    .line 3
+    .line 4
     const/4 v0, 0x0
 
+    .line 5
     if-nez p1, :cond_0
 
+    .line 6
+    .line 7
     const/4 p1, 0x1
 
+    .line 8
     goto :goto_0
 
+    .line 9
     :cond_0
     move p1, v0
 
+    .line 10
     :goto_0
-    iget-object v1, p0, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
+    iget-object v1, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
 
+    .line 11
+    .line 12
     if-eqz v1, :cond_1
 
+    .line 13
+    .line 14
     invoke-virtual {v1, p1, v0}, Landroid/graphics/drawable/Drawable;->setVisible(ZZ)Z
 
+    .line 15
+    .line 16
+    .line 17
     :cond_1
-    iget-object v1, p0, Landroidx/appcompat/widget/ActionBarContainer;->m:Landroid/graphics/drawable/Drawable;
+    iget-object v1, p0, Landroidx/appcompat/widget/ActionBarContainer;->c:Landroid/graphics/drawable/Drawable;
 
+    .line 18
+    .line 19
     if-eqz v1, :cond_2
 
+    .line 20
+    .line 21
     invoke-virtual {v1, p1, v0}, Landroid/graphics/drawable/Drawable;->setVisible(ZZ)Z
 
+    .line 22
+    .line 23
+    .line 24
     :cond_2
-    iget-object v1, p0, Landroidx/appcompat/widget/ActionBarContainer;->n:Landroid/graphics/drawable/Drawable;
+    iget-object p0, p0, Landroidx/appcompat/widget/ActionBarContainer;->d:Landroid/graphics/drawable/Drawable;
 
-    if-eqz v1, :cond_3
+    .line 25
+    .line 26
+    if-eqz p0, :cond_3
 
-    invoke-virtual {v1, p1, v0}, Landroid/graphics/drawable/Drawable;->setVisible(ZZ)Z
+    .line 27
+    .line 28
+    invoke-virtual {p0, p1, v0}, Landroid/graphics/drawable/Drawable;->setVisible(ZZ)Z
 
+    .line 29
+    .line 30
+    .line 31
     :cond_3
     return-void
 .end method
@@ -800,71 +1440,111 @@
 .method public final startActionModeForChild(Landroid/view/View;Landroid/view/ActionMode$Callback;)Landroid/view/ActionMode;
     .locals 0
 
-    .line 1
-    const/4 p1, 0x0
+    .line 10
+    const/4 p0, 0x0
 
-    return-object p1
+    return-object p0
 .end method
 
 .method public final startActionModeForChild(Landroid/view/View;Landroid/view/ActionMode$Callback;I)Landroid/view/ActionMode;
     .locals 0
 
+    .line 1
     if-eqz p3, :cond_0
 
     .line 2
+    .line 3
     invoke-super {p0, p1, p2, p3}, Landroid/view/ViewGroup;->startActionModeForChild(Landroid/view/View;Landroid/view/ActionMode$Callback;I)Landroid/view/ActionMode;
 
-    move-result-object p1
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
-    return-object p1
+    .line 7
+    return-object p0
 
+    .line 8
     :cond_0
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    return-object p1
+    .line 9
+    return-object p0
 .end method
 
 .method public final verifyDrawable(Landroid/graphics/drawable/Drawable;)Z
     .locals 2
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->l:Landroid/graphics/drawable/Drawable;
+    .line 1
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->b:Landroid/graphics/drawable/Drawable;
 
-    iget-boolean v1, p0, Landroidx/appcompat/widget/ActionBarContainer;->o:Z
+    .line 2
+    .line 3
+    iget-boolean v1, p0, Landroidx/appcompat/widget/ActionBarContainer;->e:Z
 
+    .line 4
+    .line 5
     if-ne p1, v0, :cond_0
 
+    .line 6
+    .line 7
     if-eqz v1, :cond_3
 
+    .line 8
+    .line 9
     :cond_0
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->m:Landroid/graphics/drawable/Drawable;
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->c:Landroid/graphics/drawable/Drawable;
 
+    .line 10
+    .line 11
     if-ne p1, v0, :cond_1
 
-    iget-boolean v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->p:Z
+    .line 12
+    .line 13
+    iget-boolean v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->f:Z
 
+    .line 14
+    .line 15
     if-nez v0, :cond_3
 
+    .line 16
+    .line 17
     :cond_1
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->n:Landroid/graphics/drawable/Drawable;
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->d:Landroid/graphics/drawable/Drawable;
 
+    .line 18
+    .line 19
     if-ne p1, v0, :cond_2
 
+    .line 20
+    .line 21
     if-nez v1, :cond_3
 
+    .line 22
+    .line 23
     :cond_2
     invoke-super {p0, p1}, Landroid/view/View;->verifyDrawable(Landroid/graphics/drawable/Drawable;)Z
 
-    move-result p1
+    .line 24
+    .line 25
+    .line 26
+    move-result p0
 
-    if-eqz p1, :cond_4
+    .line 27
+    if-eqz p0, :cond_4
 
+    .line 28
+    .line 29
     :cond_3
-    const/4 p1, 0x1
+    const/4 p0, 0x1
 
-    return p1
+    .line 30
+    return p0
 
+    .line 31
     :cond_4
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    return p1
+    .line 32
+    return p0
 .end method

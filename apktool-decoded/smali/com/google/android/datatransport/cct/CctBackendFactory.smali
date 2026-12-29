@@ -1,33 +1,58 @@
 .class public Lcom/google/android/datatransport/cct/CctBackendFactory;
 .super Ljava/lang/Object;
-.source "SourceFile"
+.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
 
 
 # direct methods
 .method public constructor <init>()V
     .locals 0
 
+    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
 
 # virtual methods
-.method public create(LU1/c;)LU1/f;
-    .locals 3
+.method public create(Lu50;)Lc83;
+    .locals 2
 
-    new-instance v0, LR1/c;
+    .line 1
+    new-instance p0, Lnv;
 
-    check-cast p1, LU1/b;
+    .line 2
+    .line 3
+    move-object v0, p1
 
-    iget-object v1, p1, LU1/b;->a:Landroid/content/Context;
+    .line 4
+    check-cast v0, Lan;
 
-    iget-object v2, p1, LU1/b;->b:LY1/d;
+    .line 5
+    .line 6
+    iget-object v0, v0, Lan;->xwzp:Landroid/content/Context;
 
-    iget-object p1, p1, LU1/b;->c:LY1/d;
+    .line 7
+    .line 8
+    check-cast p1, Lan;
 
-    invoke-direct {v0, v1, v2, p1}, LR1/c;-><init>(Landroid/content/Context;LY1/d;LY1/d;)V
+    .line 9
+    .line 10
+    iget-object v1, p1, Lan;->rqym:Ljy;
 
-    return-object v0
+    .line 11
+    .line 12
+    iget-object p1, p1, Lan;->nvkl:Ljy;
+
+    .line 13
+    .line 14
+    invoke-direct {p0, v0, v1, p1}, Lnv;-><init>(Landroid/content/Context;Ljy;Ljy;)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-object p0
 .end method

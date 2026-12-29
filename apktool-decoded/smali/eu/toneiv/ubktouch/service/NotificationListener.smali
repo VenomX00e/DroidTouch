@@ -1,0 +1,116 @@
+.class public Leu/toneiv/ubktouch/service/NotificationListener;
+.super Landroid/service/notification/NotificationListenerService;
+.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+
+
+# instance fields
+.field public cjea:Z
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Landroid/service/notification/NotificationListenerService;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 v0, 0x0
+
+    .line 5
+    iput-boolean v0, p0, Leu/toneiv/ubktouch/service/NotificationListener;->cjea:Z
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onBind(Landroid/content/Intent;)Landroid/os/IBinder;
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Leu/toneiv/ubktouch/service/NotificationListener;->cjea:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p0, 0x0
+
+    .line 6
+    return-object p0
+
+    .line 7
+    :cond_0
+    invoke-super {p0, p1}, Landroid/service/notification/NotificationListenerService;->onBind(Landroid/content/Intent;)Landroid/os/IBinder;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    return-object p0
+.end method
+
+.method public final onCreate()V
+    .locals 1
+
+    .line 1
+    invoke-super {p0}, Landroid/app/Service;->onCreate()V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 v0, 0x0
+
+    .line 5
+    iput-boolean v0, p0, Leu/toneiv/ubktouch/service/NotificationListener;->cjea:Z
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final onDestroy()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    iput-boolean v0, p0, Leu/toneiv/ubktouch/service/NotificationListener;->cjea:Z
+
+    .line 3
+    .line 4
+    :try_start_0
+    invoke-super {p0}, Landroid/service/notification/NotificationListenerService;->onDestroy()V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 5
+    .line 6
+    .line 7
+    :catch_0
+    return-void
+.end method
+
+.method public final onNotificationPosted(Landroid/service/notification/StatusBarNotification;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final onNotificationRemoved(Landroid/service/notification/StatusBarNotification;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method

@@ -1,6 +1,6 @@
 .class public final Lcom/google/android/gms/common/api/Scope;
-.super Ll2/a;
-.source "SourceFile"
+.super La0;
+.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
 
 # interfaces
 .implements Lcom/google/android/gms/common/internal/ReflectedParcelable;
@@ -19,51 +19,82 @@
 
 
 # instance fields
-.field public final i:I
+.field public final cjea:I
 
-.field public final j:Ljava/lang/String;
+.field public final mpow:Ljava/lang/String;
 
 
 # direct methods
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, LD1/a;
+    .line 1
+    new-instance v0, Lpm3;
 
-    const/16 v1, 0xb
+    .line 2
+    .line 3
+    const/16 v1, 0x16
 
-    invoke-direct {v0, v1}, LD1/a;-><init>(I)V
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Lpm3;-><init>(I)V
 
+    .line 6
+    .line 7
+    .line 8
     sput-object v0, Lcom/google/android/gms/common/api/Scope;->CREATOR:Landroid/os/Parcelable$Creator;
 
+    .line 9
+    .line 10
     return-void
 .end method
 
 .method public constructor <init>(ILjava/lang/String;)V
     .locals 1
 
+    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 2
+    .line 3
+    .line 4
     invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
+    .line 5
+    .line 6
+    .line 7
     move-result v0
 
+    .line 8
     if-nez v0, :cond_0
 
-    iput p1, p0, Lcom/google/android/gms/common/api/Scope;->i:I
+    .line 9
+    .line 10
+    iput p1, p0, Lcom/google/android/gms/common/api/Scope;->cjea:I
 
-    iput-object p2, p0, Lcom/google/android/gms/common/api/Scope;->j:Ljava/lang/String;
+    .line 11
+    .line 12
+    iput-object p2, p0, Lcom/google/android/gms/common/api/Scope;->mpow:Ljava/lang/String;
 
+    .line 13
+    .line 14
     return-void
 
+    .line 15
     :cond_0
-    new-instance p1, Ljava/lang/IllegalArgumentException;
+    const-string p0, "scopeUri must not be null or empty"
 
-    const-string p2, "scopeUri must not be null or empty"
+    .line 16
+    .line 17
+    invoke-static {p0}, Lg42;->h(Ljava/lang/String;)V
 
-    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    .line 18
+    .line 19
+    .line 20
+    const/4 p0, 0x0
 
-    throw p1
+    .line 21
+    throw p0
 .end method
 
 
@@ -71,81 +102,138 @@
 .method public final equals(Ljava/lang/Object;)Z
     .locals 1
 
+    .line 1
     if-ne p0, p1, :cond_0
 
-    const/4 p1, 0x1
+    .line 2
+    .line 3
+    const/4 p0, 0x1
 
-    return p1
+    .line 4
+    return p0
 
+    .line 5
     :cond_0
     instance-of v0, p1, Lcom/google/android/gms/common/api/Scope;
 
+    .line 6
+    .line 7
     if-nez v0, :cond_1
 
-    const/4 p1, 0x0
+    .line 8
+    .line 9
+    const/4 p0, 0x0
 
-    return p1
+    .line 10
+    return p0
 
+    .line 11
     :cond_1
     check-cast p1, Lcom/google/android/gms/common/api/Scope;
 
-    iget-object p1, p1, Lcom/google/android/gms/common/api/Scope;->j:Ljava/lang/String;
+    .line 12
+    .line 13
+    iget-object p1, p1, Lcom/google/android/gms/common/api/Scope;->mpow:Ljava/lang/String;
 
-    iget-object v0, p0, Lcom/google/android/gms/common/api/Scope;->j:Ljava/lang/String;
+    .line 14
+    .line 15
+    iget-object p0, p0, Lcom/google/android/gms/common/api/Scope;->mpow:Ljava/lang/String;
 
-    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    .line 16
+    .line 17
+    invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result p1
+    .line 18
+    .line 19
+    .line 20
+    move-result p0
 
-    return p1
+    .line 21
+    return p0
 .end method
 
 .method public final hashCode()I
-    .locals 1
+    .locals 0
 
-    iget-object v0, p0, Lcom/google/android/gms/common/api/Scope;->j:Ljava/lang/String;
+    .line 1
+    iget-object p0, p0, Lcom/google/android/gms/common/api/Scope;->mpow:Ljava/lang/String;
 
-    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
 
-    move-result v0
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
 
-    return v0
+    .line 7
+    return p0
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 1
+    .locals 0
 
-    iget-object v0, p0, Lcom/google/android/gms/common/api/Scope;->j:Ljava/lang/String;
+    .line 1
+    iget-object p0, p0, Lcom/google/android/gms/common/api/Scope;->mpow:Ljava/lang/String;
 
-    return-object v0
+    .line 2
+    .line 3
+    return-object p0
 .end method
 
 .method public final writeToParcel(Landroid/os/Parcel;I)V
     .locals 2
 
+    .line 1
     const/16 p2, 0x4f45
 
-    invoke-static {p1, p2}, Lj3/w;->x(Landroid/os/Parcel;I)I
+    .line 2
+    .line 3
+    invoke-static {p1, p2}, Lel2;->l(Landroid/os/Parcel;I)I
 
+    .line 4
+    .line 5
+    .line 6
     move-result p2
 
+    .line 7
     const/4 v0, 0x1
 
+    .line 8
     const/4 v1, 0x4
 
-    invoke-static {p1, v0, v1}, Lj3/w;->z(Landroid/os/Parcel;II)V
+    .line 9
+    invoke-static {p1, v0, v1}, Lel2;->k(Landroid/os/Parcel;II)V
 
-    iget v0, p0, Lcom/google/android/gms/common/api/Scope;->i:I
+    .line 10
+    .line 11
+    .line 12
+    iget v0, p0, Lcom/google/android/gms/common/api/Scope;->cjea:I
 
+    .line 13
+    .line 14
     invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
 
+    .line 15
+    .line 16
+    .line 17
     const/4 v0, 0x2
 
-    iget-object v1, p0, Lcom/google/android/gms/common/api/Scope;->j:Ljava/lang/String;
+    .line 18
+    iget-object p0, p0, Lcom/google/android/gms/common/api/Scope;->mpow:Ljava/lang/String;
 
-    invoke-static {p1, v0, v1}, Lj3/w;->u(Landroid/os/Parcel;ILjava/lang/String;)V
+    .line 19
+    .line 20
+    invoke-static {p1, v0, p0}, Lel2;->f(Landroid/os/Parcel;ILjava/lang/String;)V
 
-    invoke-static {p1, p2}, Lj3/w;->y(Landroid/os/Parcel;I)V
+    .line 21
+    .line 22
+    .line 23
+    invoke-static {p1, p2}, Lel2;->o(Landroid/os/Parcel;I)V
 
+    .line 24
+    .line 25
+    .line 26
     return-void
 .end method

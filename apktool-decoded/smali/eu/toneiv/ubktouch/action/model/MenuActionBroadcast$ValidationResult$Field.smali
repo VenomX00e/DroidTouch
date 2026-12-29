@@ -1,0 +1,307 @@
+.class public final enum Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+.super Ljava/lang/Enum;
+.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x4019
+    name = "Field"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field private static final synthetic $VALUES:[Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+.field public static final enum ACTION:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+.field public static final enum EXTRAS:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+.field public static final enum EXTRA_KEY:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+.field public static final enum EXTRA_VALUE:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+.field public static final enum NAME:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+.field public static final enum NONE:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+.field public static final enum PACKAGE:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+
+# direct methods
+.method private static synthetic $values()[Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+    .locals 7
+
+    .line 1
+    sget-object v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->NONE:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 2
+    .line 3
+    sget-object v1, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->NAME:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 4
+    .line 5
+    sget-object v2, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->ACTION:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 6
+    .line 7
+    sget-object v3, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->PACKAGE:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 8
+    .line 9
+    sget-object v4, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->EXTRA_KEY:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 10
+    .line 11
+    sget-object v5, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->EXTRA_VALUE:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 12
+    .line 13
+    sget-object v6, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->EXTRAS:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 14
+    .line 15
+    filled-new-array/range {v0 .. v6}, [Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v0
+
+    .line 19
+    return-object v0
+.end method
+
+.method static constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    new-instance v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 2
+    .line 3
+    const-string v1, "NONE"
+
+    .line 4
+    .line 5
+    const/4 v2, 0x0
+
+    .line 6
+    invoke-direct {v0, v1, v2}, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;-><init>(Ljava/lang/String;I)V
+
+    .line 7
+    .line 8
+    .line 9
+    sput-object v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->NONE:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 10
+    .line 11
+    new-instance v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 12
+    .line 13
+    const-string v1, "NAME"
+
+    .line 14
+    .line 15
+    const/4 v2, 0x1
+
+    .line 16
+    invoke-direct {v0, v1, v2}, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;-><init>(Ljava/lang/String;I)V
+
+    .line 17
+    .line 18
+    .line 19
+    sput-object v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->NAME:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 20
+    .line 21
+    new-instance v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 22
+    .line 23
+    const-string v1, "ACTION"
+
+    .line 24
+    .line 25
+    const/4 v2, 0x2
+
+    .line 26
+    invoke-direct {v0, v1, v2}, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;-><init>(Ljava/lang/String;I)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->ACTION:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 30
+    .line 31
+    new-instance v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 32
+    .line 33
+    const-string v1, "PACKAGE"
+
+    .line 34
+    .line 35
+    const/4 v2, 0x3
+
+    .line 36
+    invoke-direct {v0, v1, v2}, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;-><init>(Ljava/lang/String;I)V
+
+    .line 37
+    .line 38
+    .line 39
+    sput-object v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->PACKAGE:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 40
+    .line 41
+    new-instance v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 42
+    .line 43
+    const-string v1, "EXTRA_KEY"
+
+    .line 44
+    .line 45
+    const/4 v2, 0x4
+
+    .line 46
+    invoke-direct {v0, v1, v2}, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;-><init>(Ljava/lang/String;I)V
+
+    .line 47
+    .line 48
+    .line 49
+    sput-object v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->EXTRA_KEY:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 50
+    .line 51
+    new-instance v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 52
+    .line 53
+    const-string v1, "EXTRA_VALUE"
+
+    .line 54
+    .line 55
+    const/4 v2, 0x5
+
+    .line 56
+    invoke-direct {v0, v1, v2}, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;-><init>(Ljava/lang/String;I)V
+
+    .line 57
+    .line 58
+    .line 59
+    sput-object v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->EXTRA_VALUE:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 60
+    .line 61
+    new-instance v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 62
+    .line 63
+    const-string v1, "EXTRAS"
+
+    .line 64
+    .line 65
+    const/4 v2, 0x6
+
+    .line 66
+    invoke-direct {v0, v1, v2}, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;-><init>(Ljava/lang/String;I)V
+
+    .line 67
+    .line 68
+    .line 69
+    sput-object v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->EXTRAS:Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 70
+    .line 71
+    invoke-static {}, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->$values()[Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-object v0
+
+    .line 75
+    sput-object v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->$VALUES:[Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 76
+    .line 77
+    return-void
+.end method
+
+.method private constructor <init>(Ljava/lang/String;I)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+    .locals 1
+
+    .line 1
+    const-class v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+    .locals 1
+
+    .line 1
+    sget-object v0, Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->$VALUES:[Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Leu/toneiv/ubktouch/action/model/MenuActionBroadcast$ValidationResult$Field;
+
+    .line 8
+    .line 9
+    return-object v0
+.end method

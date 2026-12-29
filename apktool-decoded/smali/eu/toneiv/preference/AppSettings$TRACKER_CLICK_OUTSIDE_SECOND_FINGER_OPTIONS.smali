@@ -1,0 +1,36 @@
+.class public Leu/toneiv/preference/AppSettings$TRACKER_CLICK_OUTSIDE_SECOND_FINGER_OPTIONS;
+.super Ljava/lang/Object;
+.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Leu/toneiv/preference/AppSettings;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "TRACKER_CLICK_OUTSIDE_SECOND_FINGER_OPTIONS"
+.end annotation
+
+
+# static fields
+.field public static final CLOSE:I = 0x1
+
+.field public static final MENU:I = 0x2
+
+.field private static final NONE:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method

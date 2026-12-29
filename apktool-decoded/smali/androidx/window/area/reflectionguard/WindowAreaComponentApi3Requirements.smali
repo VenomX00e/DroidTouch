@@ -1,9 +1,6 @@
 .class public interface abstract Landroidx/window/area/reflectionguard/WindowAreaComponentApi3Requirements;
 .super Ljava/lang/Object;
-.source "SourceFile"
-
-# interfaces
-.implements Landroidx/window/area/reflectionguard/WindowAreaComponentApi2Requirements;
+.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
 
 
 # virtual methods
@@ -18,7 +15,21 @@
     .end annotation
 .end method
 
+.method public abstract addRearDisplayStatusListener(Landroidx/window/extensions/core/util/function/Consumer;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroidx/window/extensions/core/util/function/Consumer<",
+            "Ljava/lang/Integer;",
+            ">;)V"
+        }
+    .end annotation
+.end method
+
 .method public abstract endRearDisplayPresentationSession()V
+.end method
+
+.method public abstract endRearDisplaySession()V
 .end method
 
 .method public abstract getRearDisplayMetrics()Landroid/util/DisplayMetrics;
@@ -38,7 +49,30 @@
     .end annotation
 .end method
 
+.method public abstract removeRearDisplayStatusListener(Landroidx/window/extensions/core/util/function/Consumer;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroidx/window/extensions/core/util/function/Consumer<",
+            "Ljava/lang/Integer;",
+            ">;)V"
+        }
+    .end annotation
+.end method
+
 .method public abstract startRearDisplayPresentationSession(Landroid/app/Activity;Landroidx/window/extensions/core/util/function/Consumer;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/app/Activity;",
+            "Landroidx/window/extensions/core/util/function/Consumer<",
+            "Ljava/lang/Integer;",
+            ">;)V"
+        }
+    .end annotation
+.end method
+
+.method public abstract startRearDisplaySession(Landroid/app/Activity;Landroidx/window/extensions/core/util/function/Consumer;)V
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",

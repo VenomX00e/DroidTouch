@@ -1,0 +1,279 @@
+.class public final Lit2;
+.super Ljava/lang/Object;
+.source "r8-map-id-7f5632f617ee549479519d65d4188d2c339f2dca314c864ea84d0d226d63c2cf"
+
+
+# instance fields
+.field public a:J
+
+.field public b:J
+
+.field public bgdu:J
+
+.field public c:Lzg;
+
+.field public cjea:F
+
+.field public mpow:F
+
+.field public final nvkl:Lgo0;
+
+.field public final rqym:Lc12;
+
+.field public final tfhs:J
+
+.field public final xwzp:Lc12;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    .line 5
+    .line 6
+    invoke-static {v0}, Lul2;->c(Ljava/lang/Object;)Lc12;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v1
+
+    .line 10
+    iput-object v1, p0, Lit2;->xwzp:Lc12;
+
+    .line 11
+    .line 12
+    invoke-static {v0}, Lul2;->c(Ljava/lang/Object;)Lc12;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    iput-object v0, p0, Lit2;->rqym:Lc12;
+
+    .line 17
+    .line 18
+    new-instance v0, Lgo0;
+
+    .line 19
+    .line 20
+    const/4 v1, 0x3
+
+    .line 21
+    invoke-direct {v0, v1}, Lgo0;-><init>(I)V
+
+    .line 22
+    .line 23
+    .line 24
+    iput-object v0, p0, Lit2;->nvkl:Lgo0;
+
+    .line 25
+    .line 26
+    invoke-static {}, Llp1;->xwzp()J
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-wide v0
+
+    .line 30
+    iput-wide v0, p0, Lit2;->tfhs:J
+
+    .line 31
+    .line 32
+    sget-wide v0, Lxy;->cjea:J
+
+    .line 33
+    .line 34
+    iput-wide v0, p0, Lit2;->bgdu:J
+
+    .line 35
+    .line 36
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    .line 37
+    .line 38
+    iput v0, p0, Lit2;->cjea:F
+
+    .line 39
+    .line 40
+    iput v0, p0, Lit2;->mpow:F
+
+    .line 41
+    .line 42
+    sget-wide v0, Ld73;->rqym:J
+
+    .line 43
+    .line 44
+    iput-wide v0, p0, Lit2;->a:J
+
+    .line 45
+    .line 46
+    const-wide/16 v0, 0x0
+
+    .line 47
+    .line 48
+    iput-wide v0, p0, Lit2;->b:J
+
+    .line 49
+    .line 50
+    return-void
+.end method
+
+
+# virtual methods
+.method public final nvkl(Z)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lit2;->xwzp:Lc12;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lc12;->getValue()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v1
+
+    .line 7
+    check-cast v1, Ljava/lang/Boolean;
+
+    .line 8
+    .line 9
+    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v1
+
+    .line 13
+    iget-object p0, p0, Lit2;->rqym:Lc12;
+
+    .line 14
+    .line 15
+    if-eqz v1, :cond_0
+
+    .line 16
+    .line 17
+    if-nez p1, :cond_0
+
+    .line 18
+    .line 19
+    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 20
+    .line 21
+    invoke-virtual {p0, v1}, Lc12;->setValue(Ljava/lang/Object;)V
+
+    .line 22
+    .line 23
+    .line 24
+    goto :goto_0
+
+    .line 25
+    :cond_0
+    if-eqz p1, :cond_1
+
+    .line 26
+    .line 27
+    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    .line 28
+    .line 29
+    invoke-virtual {p0, v1}, Lc12;->setValue(Ljava/lang/Object;)V
+
+    .line 30
+    .line 31
+    .line 32
+    :cond_1
+    :goto_0
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object p0
+
+    .line 36
+    invoke-virtual {v0, p0}, Lc12;->setValue(Ljava/lang/Object;)V
+
+    .line 37
+    .line 38
+    .line 39
+    return-void
+.end method
+
+.method public final rqym()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lit2;->xwzp:Lc12;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lc12;->getValue()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Ljava/lang/Boolean;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p0
+
+    .line 13
+    return p0
+.end method
+
+.method public final xwzp()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lit2;->rqym:Lc12;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lc12;->getValue()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Ljava/lang/Boolean;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p0
+
+    .line 13
+    return p0
+.end method
