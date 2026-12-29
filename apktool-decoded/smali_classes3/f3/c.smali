@@ -609,6 +609,118 @@
 
     move-result v4
 
+    if-nez v4, :cond_exp_false
+
+    const-string v4, "feature_standby"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_exp_false
+
+    const-string v4, "feature_touchpad"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_exp_false
+
+    const-string v4, "feature_taptic_feel"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_exp_false
+
+    const-string v4, "feature_outdoor_mode"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_exp_false
+
+    const-string v4, "feature_multi_finger_swipe"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_exp_false
+
+    const-string v4, "feature_snaptext"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_exp_false
+
+    const-string v4, "feature_pocket_shield"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_exp_false
+
+    const-string v4, "feature_pocket_wake"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_exp_false
+
+    const-string v4, "feature_camera_toolkit"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_exp_false
+
+    const-string v4, "feature_kinetic_glass"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_exp_false
+
+    const-string v4, "snaptext_floating_button"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_exp_false
+
+    const-string v4, "outdoor_mode_floating_button"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_exp_false
+
+    const-string v4, "touchpad_floating_button"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_exp_false
+
+    const-string v4, "multi_finger_swipe_floating_button"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
     if-eqz v4, :cond_put_bool
 
     :cond_exp_false

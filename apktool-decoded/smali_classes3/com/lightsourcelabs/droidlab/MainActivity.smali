@@ -9711,6 +9711,12 @@
     goto/16 :goto_dc
 
     :cond_155
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    invoke-virtual {v9, v0}, LY2/l;->d(Ljava/lang/Object;)V
+
+    goto/16 :goto_db
+
     :try_start_28
     new-instance v0, Landroid/content/Intent;
 
@@ -10895,6 +10901,12 @@
     goto/16 :goto_dc
 
     :cond_189
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    invoke-virtual {v9, v0}, LY2/l;->d(Ljava/lang/Object;)V
+
+    goto/16 :goto_db
+
     invoke-static {v14}, LI2/a;->b(Landroid/content/Context;)Z
 
     move-result v0
@@ -15929,6 +15941,8 @@
 
 .method public final onCreate(Landroid/os/Bundle;)V
     .locals 4
+
+    invoke-static {p0}, Lcom/venomx00e/ubikitouch/TopTabWrapper;->disableRemovedFeatures(Landroid/content/Context;)V
 
     const-string v0, "FlutterSharedPreferences"
 

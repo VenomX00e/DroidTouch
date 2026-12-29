@@ -82,6 +82,44 @@ public class TopTabWrapper {
         });
     }
 
+    private static final String[] REMOVED_FEATURES = {
+        "feature_standby",
+        "feature_touchpad",
+        "feature_taptic_feel",
+        "feature_outdoor_mode",
+        "feature_multi_finger_swipe",
+        "feature_snaptext",
+        "feature_pocket_shield",
+        "feature_pocket_wake",
+        "feature_camera_toolkit",
+        "feature_kinetic_glass",
+        "snaptext_floating_button",
+        "outdoor_mode_floating_button",
+        "touchpad_floating_button",
+        "multi_finger_swipe_floating_button"
+    };
+
+    public static void disableRemovedFeatures(Context context) {
+        if (context == null) return;
+        try {
+            android.content.SharedPreferences.Editor fe =
+                context.getSharedPreferences("FlutterSharedPreferences", Context.MODE_PRIVATE).edit();
+            android.content.SharedPreferences.Editor de =
+                context.getSharedPreferences("droidlab_prefs", Context.MODE_PRIVATE).edit();
+            for (String key : REMOVED_FEATURES) {
+                fe.putBoolean("flutter." + key, false);
+                fe.putBoolean(key, false);
+                de.putBoolean(key, false);
+            }
+            fe.putBoolean("flutter.droidlab_has_rated", true);
+            fe.putBoolean("flutter.droidlab_more_apps_shown_premium", true);
+            fe.putLong("flutter.droidlab_open_count", 0L);
+            fe.putLong("flutter.droidlab_more_apps_open_count", 0L);
+            fe.apply();
+            de.apply();
+        } catch (Throwable ignored) {}
+    }
+
     public static void attach(Activity activity) {
         attachInternal(activity, true);
     }

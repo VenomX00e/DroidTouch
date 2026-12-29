@@ -7828,9 +7828,7 @@
 
     move-result v1
 
-    if-eqz v1, :cond_4
-
-    if-eqz p1, :cond_4
+    goto :cond_4
 
     invoke-virtual {v0}, LD2/W;->f()V
 
@@ -8155,8 +8153,6 @@
     invoke-interface {v2, v9, v8}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
 
     move-result v9
-
-    if-nez v9, :cond_a
 
     goto :goto_5
 
