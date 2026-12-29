@@ -58,7 +58,7 @@
 
     const v3, 0x7f080089
 
-    const/high16 v4, 0x7f08003f
+    const v4, 0x7f08003f
 
     const v5, 0x7f08008b
 
