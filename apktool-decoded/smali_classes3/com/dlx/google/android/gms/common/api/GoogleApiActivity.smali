@@ -365,7 +365,7 @@
 
     sget-object v0, Lh2/d;->c:Lh2/d;
 
-    invoke-virtual {v0, p0, p1, p0}, Lh2/d;->c(Lcom/dlx/google/android/gms/common/api/GoogleApiActivity;ILcom/google/android/gms/common/api/GoogleApiActivity;)V
+    invoke-virtual {v0, p0, p1, p0}, Lh2/d;->c(Lcom/dlx/google/android/gms/common/api/GoogleApiActivity;ILcom/dlx/google/android/gms/common/api/GoogleApiActivity;)V
 
     iput v1, v4, Lcom/dlx/google/android/gms/common/api/GoogleApiActivity;->i:I
 

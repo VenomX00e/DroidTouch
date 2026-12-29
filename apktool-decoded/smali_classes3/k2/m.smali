@@ -40,7 +40,7 @@
     return-void
 .end method
 
-.method public constructor <init>(ILandroid/accounts/Account;ILcom/google/android/gms/auth/api/signin/GoogleSignInAccount;)V
+.method public constructor <init>(ILandroid/accounts/Account;ILcom/dlx/google/android/gms/auth/api/signin/GoogleSignInAccount;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V

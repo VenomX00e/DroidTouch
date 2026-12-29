@@ -7,6 +7,7 @@ import android.graphics.Color;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
 import android.os.Build;
+import android.os.Process;
 import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
@@ -14,6 +15,10 @@ import android.view.WindowInsets;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
+import java.io.FileOutputStream;
+import java.io.PrintWriter;
+import java.io.StringWriter;
+import java.nio.charset.StandardCharsets;
 
 /**
  * Attaches the DroidLab | UbikiTouch top tab switcher bar to BOTH original activities:
@@ -33,6 +38,49 @@ public class TopTabWrapper {
     private static final int ACCENT_DROID = Color.rgb(56, 189, 248);
     private static final int ACCENT_UBIKI = Color.rgb(46, 230, 197);
     private static final int TEXT_MUTED = Color.rgb(142, 146, 153);
+
+    private static volatile boolean sCrashHandlerInstalled = false;
+
+    public static void installCrashHandler(final Context context) {
+        if (sCrashHandlerInstalled || context == null) return;
+        sCrashHandlerInstalled = true;
+        final Context appCtx = context.getApplicationContext() != null ? context.getApplicationContext() : context;
+        final Thread.UncaughtExceptionHandler prev = Thread.getDefaultUncaughtExceptionHandler();
+        Thread.setDefaultUncaughtExceptionHandler(new Thread.UncaughtExceptionHandler() {
+            @Override
+            public void uncaughtException(Thread t, Throwable e) {
+                try {
+                    StringWriter sw = new StringWriter();
+                    PrintWriter pw = new PrintWriter(sw);
+                    pw.println("DroidTouch Crash (" + appCtx.getPackageName() + ")");
+                    pw.println("Android SDK: " + Build.VERSION.SDK_INT + " (" + Build.MANUFACTURER + " " + Build.MODEL + ")");
+                    pw.println("Thread: " + (t != null ? t.getName() : "unknown"));
+                    pw.println();
+                    e.printStackTrace(pw);
+                    pw.flush();
+                    String trace = sw.toString();
+                    if (trace.length() > 16000) {
+                        trace = trace.substring(0, 16000) + "\n...[truncated]";
+                    }
+                    try {
+                        FileOutputStream fos = new FileOutputStream(appCtx.getFilesDir() + "/last_crash.txt");
+                        fos.write(trace.getBytes(StandardCharsets.UTF_8));
+                        fos.close();
+                    } catch (Throwable ignored) {}
+                    Intent intent = new Intent(appCtx, CrashActivity.class);
+                    intent.putExtra(CrashActivity.EXTRA_TRACE, trace);
+                    intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+                    appCtx.startActivity(intent);
+                    Process.killProcess(Process.myPid());
+                    System.exit(10);
+                    return;
+                } catch (Throwable ignored) {}
+                if (prev != null) {
+                    prev.uncaughtException(t, e);
+                }
+            }
+        });
+    }
 
     public static void attach(Activity activity) {
         attachInternal(activity, true);

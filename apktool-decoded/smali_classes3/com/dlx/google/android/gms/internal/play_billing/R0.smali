@@ -22,7 +22,7 @@
 .method public abstract f(Lcom/dlx/google/android/gms/internal/play_billing/h0;)I
 .end method
 
-.method public abstract g(Ljava/lang/Object;[BIILcom/google/android/gms/internal/play_billing/k0;)V
+.method public abstract g(Ljava/lang/Object;[BIILcom/dlx/google/android/gms/internal/play_billing/k0;)V
 .end method
 
 .method public abstract h(Ljava/lang/Object;)Z

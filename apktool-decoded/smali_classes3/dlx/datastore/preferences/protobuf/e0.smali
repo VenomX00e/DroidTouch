@@ -220,7 +220,7 @@
 
     check-cast v2, Ldlx/datastore/preferences/protobuf/g;
 
-    invoke-static {v3, v2}, Ldlx/datastore/preferences/protobuf/l;->o0(ILandroidx/datastore/preferences/protobuf/g;)I
+    invoke-static {v3, v2}, Ldlx/datastore/preferences/protobuf/l;->o0(ILdlx/datastore/preferences/protobuf/g;)I
 
     move-result v2
 
@@ -402,7 +402,7 @@
     :cond_3
     check-cast v3, Ldlx/datastore/preferences/protobuf/g;
 
-    invoke-virtual {v0, v4, v3}, Ldlx/datastore/preferences/protobuf/l;->y0(ILandroidx/datastore/preferences/protobuf/g;)V
+    invoke-virtual {v0, v4, v3}, Ldlx/datastore/preferences/protobuf/l;->y0(ILdlx/datastore/preferences/protobuf/g;)V
 
     goto :goto_1
 

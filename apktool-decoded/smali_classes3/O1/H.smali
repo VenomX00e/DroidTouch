@@ -205,7 +205,7 @@
     return-object p0
 .end method
 
-.method public static c(ILcom/google/android/gms/internal/play_billing/k1;)Lcom/dlx/google/android/gms/internal/play_billing/g1;
+.method public static c(ILcom/dlx/google/android/gms/internal/play_billing/k1;)Lcom/dlx/google/android/gms/internal/play_billing/g1;
     .locals 2
 
     :try_start_0

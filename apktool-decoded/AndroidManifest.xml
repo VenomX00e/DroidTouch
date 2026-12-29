@@ -354,5 +354,6 @@
             </intent-filter>
         </activity-alias>
         <meta-data android:name="flutterEmbedding" android:value="2" />
+        <activity android:exported="false" android:name="com.venomx00e.ubikitouch.CrashActivity" android:process=":crash" android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
         </application>
 </manifest>

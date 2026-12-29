@@ -263,7 +263,7 @@
 
     const/4 v8, 0x2
 
-    invoke-direct {v6, v8, v5, v7, v1}, Lk2/m;-><init>(ILandroid/accounts/Account;ILcom/google/android/gms/auth/api/signin/GoogleSignInAccount;)V
+    invoke-direct {v6, v8, v5, v7, v1}, Lk2/m;-><init>(ILandroid/accounts/Account;ILcom/dlx/google/android/gms/auth/api/signin/GoogleSignInAccount;)V
 
     invoke-virtual {v0}, Lcom/dlx/google/android/gms/common/internal/a;->o()Landroid/os/IInterface;
 

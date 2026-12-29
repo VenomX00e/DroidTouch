@@ -1345,7 +1345,7 @@
 
     new-instance v1, Lk2/m;
 
-    invoke-direct {v1, v5, v3, v6, v4}, Lk2/m;-><init>(ILandroid/accounts/Account;ILcom/google/android/gms/auth/api/signin/GoogleSignInAccount;)V
+    invoke-direct {v1, v5, v3, v6, v4}, Lk2/m;-><init>(ILandroid/accounts/Account;ILcom/dlx/google/android/gms/auth/api/signin/GoogleSignInAccount;)V
 
     return-object v1
 

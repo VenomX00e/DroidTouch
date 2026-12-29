@@ -37,7 +37,7 @@ jobs:
           BUILD_TOOLS=$(ls -1d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)
           echo "Compiling ubikitouch-module against $PLATFORM_JAR"
           javac --release 17 -cp "$PLATFORM_JAR" -d /tmp/ut-classes ubikitouch-module/src/com/venomx00e/ubikitouch/*.java
-          "$BUILD_TOOLS/d8" --lib "$PLATFORM_JAR" --min-api 24 --output /tmp/ut-dex /tmp/ut-classes/com/venomx00e/ubikitouch/*.class
+          "$BUILD_TOOLS/d8" --lib "$PLATFORM_JAR" --min-api 26 --output /tmp/ut-dex /tmp/ut-classes/com/venomx00e/ubikitouch/*.class
           mv /tmp/ut-dex/classes.dex /tmp/ut-dex/classes4.dex
 
       - name: Install Android framework & Rebuild APK

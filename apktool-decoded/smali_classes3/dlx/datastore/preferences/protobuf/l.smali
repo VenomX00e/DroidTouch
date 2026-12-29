@@ -77,7 +77,7 @@
     throw p1
 .end method
 
-.method public static o0(ILandroidx/datastore/preferences/protobuf/g;)I
+.method public static o0(ILdlx/datastore/preferences/protobuf/g;)I
     .locals 1
 
     invoke-static {p0}, Ldlx/datastore/preferences/protobuf/l;->q0(I)I
@@ -274,7 +274,7 @@
     return-void
 .end method
 
-.method public final G0(ILandroidx/datastore/preferences/protobuf/a;Ldlx/datastore/preferences/protobuf/X;)V
+.method public final G0(ILdlx/datastore/preferences/protobuf/a;Ldlx/datastore/preferences/protobuf/X;)V
     .locals 1
 
     const/4 v0, 0x2
@@ -1100,7 +1100,7 @@
     return-void
 .end method
 
-.method public final y0(ILandroidx/datastore/preferences/protobuf/g;)V
+.method public final y0(ILdlx/datastore/preferences/protobuf/g;)V
     .locals 1
 
     const/4 v0, 0x2

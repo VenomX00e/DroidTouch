@@ -213,7 +213,7 @@
 
 
 # virtual methods
-.method public final c(Lcom/dlx/google/android/gms/common/api/GoogleApiActivity;ILcom/google/android/gms/common/api/GoogleApiActivity;)V
+.method public final c(Lcom/dlx/google/android/gms/common/api/GoogleApiActivity;ILcom/dlx/google/android/gms/common/api/GoogleApiActivity;)V
     .locals 3
 
     const-string v0, "d"

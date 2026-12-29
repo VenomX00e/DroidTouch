@@ -210,7 +210,7 @@
 
     add-int/2addr v2, v5
 
-    invoke-static {v3, v4}, Ldlx/datastore/preferences/protobuf/l;->o0(ILandroidx/datastore/preferences/protobuf/g;)I
+    invoke-static {v3, v4}, Ldlx/datastore/preferences/protobuf/l;->o0(ILdlx/datastore/preferences/protobuf/g;)I
 
     move-result v3
 

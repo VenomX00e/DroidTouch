@@ -37,7 +37,7 @@
 
     move v4, v11
 
-    invoke-direct/range {v0 .. v5}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v0 .. v5}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     new-instance v2, Ldlx/datastore/preferences/protobuf/r;
 
@@ -53,7 +53,7 @@
 
     move-object/from16 v12, v17
 
-    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v18, v7
 
@@ -71,7 +71,7 @@
 
     move-object/from16 v12, v24
 
-    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v25, v7
 
@@ -85,7 +85,7 @@
 
     move-object v7, v4
 
-    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v26, v7
 
@@ -103,7 +103,7 @@
 
     move-object/from16 v12, v32
 
-    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v33, v7
 
@@ -117,7 +117,7 @@
 
     move-object/from16 v12, v24
 
-    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v34, v7
 
@@ -131,7 +131,7 @@
 
     move-object/from16 v12, v32
 
-    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v35, v7
 
@@ -147,7 +147,7 @@
 
     move-object/from16 v12, v41
 
-    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v42, v7
 
@@ -163,7 +163,7 @@
 
     move-object/from16 v12, v48
 
-    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v49, v7
 
@@ -179,7 +179,7 @@
 
     move-object/from16 v12, v55
 
-    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v56, v7
 
@@ -193,7 +193,7 @@
 
     const/16 v10, 0xa
 
-    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v63, v7
 
@@ -209,7 +209,7 @@
 
     move-object/from16 v12, v32
 
-    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v64, v7
 
@@ -225,7 +225,7 @@
 
     move-object/from16 v12, v70
 
-    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v71, v7
 
@@ -239,7 +239,7 @@
 
     move-object/from16 v12, v32
 
-    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v72, v7
 
@@ -253,7 +253,7 @@
 
     move-object/from16 v12, v24
 
-    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v73, v7
 
@@ -269,7 +269,7 @@
 
     move-object/from16 v12, v32
 
-    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v74, v7
 
@@ -283,7 +283,7 @@
 
     move-object/from16 v12, v24
 
-    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v75, v7
 
@@ -297,7 +297,7 @@
 
     move-object/from16 v12, v55
 
-    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v7 .. v12}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     new-instance v1, Ldlx/datastore/preferences/protobuf/r;
 
@@ -311,7 +311,7 @@
 
     move/from16 v5, v23
 
-    invoke-direct/range {v1 .. v6}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v1 .. v6}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object v8, v1
 
@@ -327,7 +327,7 @@
 
     move/from16 v16, v23
 
-    invoke-direct/range {v12 .. v17}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v12 .. v17}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object v9, v12
 
@@ -339,7 +339,7 @@
 
     const-string v20, "INT64_LIST"
 
-    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v10, v19
 
@@ -351,7 +351,7 @@
 
     const-string v20, "UINT64_LIST"
 
-    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v11, v19
 
@@ -365,7 +365,7 @@
 
     move/from16 v31, v23
 
-    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v76, v27
 
@@ -377,7 +377,7 @@
 
     const-string v20, "FIXED64_LIST"
 
-    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v77, v19
 
@@ -389,7 +389,7 @@
 
     const-string v28, "FIXED32_LIST"
 
-    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v78, v25
 
@@ -405,7 +405,7 @@
 
     move/from16 v40, v23
 
-    invoke-direct/range {v36 .. v41}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v36 .. v41}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v79, v26
 
@@ -421,7 +421,7 @@
 
     move/from16 v47, v23
 
-    invoke-direct/range {v43 .. v48}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v43 .. v48}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     new-instance v50, Ldlx/datastore/preferences/protobuf/r;
 
@@ -433,7 +433,7 @@
 
     move/from16 v54, v23
 
-    invoke-direct/range {v50 .. v55}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v50 .. v55}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v44, v50
 
@@ -447,7 +447,7 @@
 
     move/from16 v61, v23
 
-    invoke-direct/range {v57 .. v62}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v57 .. v62}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     new-instance v27, Ldlx/datastore/preferences/protobuf/r;
 
@@ -457,7 +457,7 @@
 
     const-string v28, "UINT32_LIST"
 
-    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v45, v27
 
@@ -471,7 +471,7 @@
 
     move/from16 v69, v23
 
-    invoke-direct/range {v65 .. v70}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v65 .. v70}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v46, v65
 
@@ -483,7 +483,7 @@
 
     const-string v28, "SFIXED32_LIST"
 
-    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v47, v27
 
@@ -495,7 +495,7 @@
 
     const-string v20, "SFIXED64_LIST"
 
-    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v48, v33
 
@@ -509,7 +509,7 @@
 
     const-string v28, "SINT32_LIST"
 
-    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v58, v34
 
@@ -523,7 +523,7 @@
 
     const-string v20, "SINT64_LIST"
 
-    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v59, v18
 
@@ -545,7 +545,7 @@
 
     move/from16 v5, v23
 
-    invoke-direct/range {v1 .. v6}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v1 .. v6}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     sput-object v1, Ldlx/datastore/preferences/protobuf/r;->j:Ldlx/datastore/preferences/protobuf/r;
 
@@ -561,7 +561,7 @@
 
     move-object/from16 v12, v37
 
-    invoke-direct/range {v12 .. v17}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v12 .. v17}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     new-instance v19, Ldlx/datastore/preferences/protobuf/r;
 
@@ -571,7 +571,7 @@
 
     const-string v20, "INT64_LIST_PACKED"
 
-    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v2, v19
 
@@ -583,7 +583,7 @@
 
     const-string v20, "UINT64_LIST_PACKED"
 
-    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v3, v19
 
@@ -599,7 +599,7 @@
 
     move-object/from16 v27, v40
 
-    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v4, v27
 
@@ -611,7 +611,7 @@
 
     const-string v20, "FIXED64_LIST_PACKED"
 
-    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v5, v19
 
@@ -623,7 +623,7 @@
 
     const-string v28, "FIXED32_LIST_PACKED"
 
-    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object v6, v8
 
@@ -641,7 +641,7 @@
 
     move/from16 v40, v23
 
-    invoke-direct/range {v36 .. v41}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v36 .. v41}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     new-instance v27, Ldlx/datastore/preferences/protobuf/r;
 
@@ -651,7 +651,7 @@
 
     const-string v28, "UINT32_LIST_PACKED"
 
-    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v13, v44
 
@@ -667,7 +667,7 @@
 
     move/from16 v69, v23
 
-    invoke-direct/range {v65 .. v70}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v65 .. v70}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     new-instance v27, Ldlx/datastore/preferences/protobuf/r;
 
@@ -677,7 +677,7 @@
 
     const-string v28, "SFIXED32_LIST_PACKED"
 
-    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v14, v46
 
@@ -691,7 +691,7 @@
 
     const-string v20, "SFIXED64_LIST_PACKED"
 
-    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v15, v47
 
@@ -705,7 +705,7 @@
 
     const-string v28, "SINT32_LIST_PACKED"
 
-    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v27 .. v32}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     new-instance v19, Ldlx/datastore/preferences/protobuf/r;
 
@@ -715,7 +715,7 @@
 
     const-string v20, "SINT64_LIST_PACKED"
 
-    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v19 .. v24}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     sput-object v19, Ldlx/datastore/preferences/protobuf/r;->k:Ldlx/datastore/preferences/protobuf/r;
 
@@ -727,7 +727,7 @@
 
     const-string v51, "GROUP_LIST"
 
-    invoke-direct/range {v50 .. v55}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v50 .. v55}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     new-instance v80, Ldlx/datastore/preferences/protobuf/r;
 
@@ -741,7 +741,7 @@
 
     const/16 v83, 0x32
 
-    invoke-direct/range {v80 .. v85}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+    invoke-direct/range {v80 .. v85}, Ldlx/datastore/preferences/protobuf/r;-><init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
 
     move-object/from16 v38, v2
 
@@ -858,7 +858,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;IIILandroidx/datastore/preferences/protobuf/A;)V
+.method public constructor <init>(Ljava/lang/String;IIILdlx/datastore/preferences/protobuf/A;)V
     .locals 0
 
     invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V

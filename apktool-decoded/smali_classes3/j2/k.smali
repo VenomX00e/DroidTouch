@@ -646,7 +646,7 @@
 
     invoke-direct {v4, v6, p1, v2, v2}, Lcom/dlx/google/android/gms/common/api/Status;-><init>(ILjava/lang/String;Landroid/app/PendingIntent;Lh2/a;)V
 
-    invoke-virtual {v5, v3, v4}, LZ2/a;->I(ZLcom/google/android/gms/common/api/Status;)V
+    invoke-virtual {v5, v3, v4}, LZ2/a;->I(ZLcom/dlx/google/android/gms/common/api/Status;)V
 
     const/16 p1, 0x9
 
@@ -1733,7 +1733,7 @@
 
     const/4 v2, 0x0
 
-    invoke-virtual {v1, v2, v0}, LZ2/a;->I(ZLcom/google/android/gms/common/api/Status;)V
+    invoke-virtual {v1, v2, v0}, LZ2/a;->I(ZLcom/dlx/google/android/gms/common/api/Status;)V
 
     iget-object v0, p0, Lj2/k;->f:Ljava/util/HashMap;
 
