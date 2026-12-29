@@ -1576,7 +1576,7 @@
 .method public final onAccessibilityEvent(Landroid/view/accessibility/AccessibilityEvent;)V
     .locals 30
 
-    invoke-static {p1}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->onHostEvent(Landroid/view/accessibility/AccessibilityEvent;)V
+    invoke-static/range {p1 .. p1}, Lcom/venomx00e/ubikitouch/UnifiedAccessibilityBridge;->onHostEvent(Landroid/view/accessibility/AccessibilityEvent;)V
 
     .line 1
     move-object/from16 v1, p0
