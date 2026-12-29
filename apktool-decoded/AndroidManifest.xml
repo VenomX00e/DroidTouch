@@ -46,6 +46,8 @@
         </intent>
     </queries>
     <queries>
+        <package android:name="eu.toneiv.ubktouch.rea"/>
+        <package android:name="eu.toneiv.ubktouch"/>
         <package android:name="com.lightsourcelabs.calmscreen"/>
         <package android:name="com.lightsourcelabs.calmscreen.debug"/>
         <package android:name="com.lightsourcelabs.drift"/>

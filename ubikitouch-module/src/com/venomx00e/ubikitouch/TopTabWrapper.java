@@ -2,6 +2,8 @@ package com.venomx00e.ubikitouch;
 
 import android.app.Activity;
 import android.content.Context;
+import android.content.Intent;
+import android.content.pm.PackageManager;
 import android.graphics.Color;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
@@ -11,12 +13,13 @@ import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
+import android.widget.Toast;
 
 /**
- * Wraps DroidLab's original FlutterActivity content view with a sleek top tab bar
- * allowing instant switching between:
+ * Wraps DroidLab's original FlutterActivity content view with a top tab bar
+ * allowing switching between:
  *   1) DroidLab (100% original DroidLab Flutter UI + all features)
- *   2) UbikiTouch (authentic UbikiTouch AMOLED preference UI + features, excluding sliders)
+ *   2) UbikiTouch (launches the exact original UbikiTouch-REA app UI & features)
  */
 public class TopTabWrapper {
 
@@ -25,6 +28,11 @@ public class TopTabWrapper {
     private static final int ACCENT_DROID = Color.rgb(56, 189, 248);
     private static final int ACCENT_UBIKI = Color.rgb(46, 230, 197);
     private static final int TEXT_MUTED = Color.rgb(142, 146, 153);
+
+    private static final String[] UBIKI_PACKAGES = {
+        "eu.toneiv.ubktouch.rea",
+        "eu.toneiv.ubktouch"
+    };
 
     public static void attach(Activity activity) {
         try {
@@ -62,24 +70,13 @@ public class TopTabWrapper {
             host.addView(existingFlutterRoot, new FrameLayout.LayoutParams(
                 FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
 
-            View ubikiPanel = UbikiTouchUi.build(activity);
-            ubikiPanel.setVisibility(View.GONE);
-            host.addView(ubikiPanel, new FrameLayout.LayoutParams(
-                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
-
             tabDroidLab.setOnClickListener(v -> {
                 existingFlutterRoot.setVisibility(View.VISIBLE);
-                ubikiPanel.setVisibility(View.GONE);
                 styleTabPill(tabDroidLab, true, ACCENT_DROID, density);
                 styleTabPill(tabUbiki, false, ACCENT_UBIKI, density);
             });
 
-            tabUbiki.setOnClickListener(v -> {
-                existingFlutterRoot.setVisibility(View.GONE);
-                ubikiPanel.setVisibility(View.VISIBLE);
-                styleTabPill(tabDroidLab, false, ACCENT_DROID, density);
-                styleTabPill(tabUbiki, true, ACCENT_UBIKI, density);
-            });
+            tabUbiki.setOnClickListener(v -> launchExactUbikiTouch(activity));
 
             wrapper.addView(topBar, new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
@@ -89,6 +86,23 @@ public class TopTabWrapper {
             content.addView(wrapper, new FrameLayout.LayoutParams(
                 FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
         } catch (Throwable ignored) {}
+    }
+
+    private static void launchExactUbikiTouch(Activity activity) {
+        PackageManager pm = activity.getPackageManager();
+        for (String pkg : UBIKI_PACKAGES) {
+            Intent launch = pm.getLaunchIntentForPackage(pkg);
+            if (launch != null) {
+                launch.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                activity.startActivity(launch);
+                return;
+            }
+        }
+        Toast.makeText(
+            activity,
+            "Install UbikiTouch-REA APK to open the exact UbikiTouch UI",
+            Toast.LENGTH_LONG
+        ).show();
     }
 
     private static int getStatusBarHeight(Context ctx) {

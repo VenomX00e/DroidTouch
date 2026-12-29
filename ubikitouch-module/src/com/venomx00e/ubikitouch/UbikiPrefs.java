@@ -17,7 +17,7 @@ public class UbikiPrefs {
         this.prefs = context.getApplicationContext().getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE);
     }
 
-    public boolean isEnabled() { return prefs.getBoolean("enabled", true); }
+    public boolean isEnabled() { return prefs.getBoolean("enabled", false); }
     public void setEnabled(boolean v) { prefs.edit().putBoolean("enabled", v).apply(); }
 
     public boolean isLeftEnabled() { return prefs.getBoolean("left_enabled", true); }
