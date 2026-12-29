@@ -127,7 +127,6 @@
         <activity android:excludeFromRecents="true" android:name="eu.toneiv.ubktouch.ui.settings.ActivitySettingsChooseAppsBlackList" android:theme="@style/AppTheme" />
         <activity android:excludeFromRecents="true" android:name="eu.toneiv.ubktouch.ui.settings.ActivitySettingsChooseFavoriteAppsList" android:theme="@style/AppTheme" />
         <activity android:excludeFromRecents="true" android:name="eu.toneiv.ubktouch.ui.settings.custom_actions.ActivitySettingsManageCustomActions" android:theme="@style/AppTheme" />
-        <activity android:excludeFromRecents="true" android:name="eu.toneiv.ubktouch.ui.support.ActivitySupportProgram" android:theme="@style/AppTheme" />
         <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|orientation|screenSize" android:excludeFromRecents="true" android:exported="true" android:name="eu.toneiv.ubktouch.service.LauncherShortcuts" android:noHistory="true" android:theme="@style/AppTheme">
             <intent-filter>
                 <action android:name="android.intent.action.CREATE_SHORTCUT" />

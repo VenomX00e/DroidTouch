@@ -111,32 +111,6 @@
 
     .line 35
     :pswitch_0
-    new-instance v0, Landroid/content/Intent;
-
-    .line 36
-    .line 37
-    invoke-virtual {p0}, Landroidx/fragment/app/e;->getContext()Landroid/content/Context;
-
-    .line 38
-    .line 39
-    .line 40
-    move-result-object v1
-
-    .line 41
-    const-class v2, Leu/toneiv/ubktouch/ui/support/ActivitySupportProgram;
-
-    .line 42
-    .line 43
-    invoke-direct {v0, v1, v2}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
-
-    .line 44
-    .line 45
-    .line 46
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/e;->startActivity(Landroid/content/Intent;)V
-
-    .line 47
-    .line 48
-    .line 49
     return-void
 
     .line 50

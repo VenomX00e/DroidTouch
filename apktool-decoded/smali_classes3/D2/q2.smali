@@ -11608,10 +11608,6 @@
 
     invoke-virtual {p1, p2}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    const-string p2, "open_billing"
-
-    invoke-virtual {p1, p2, v4}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
-
     goto :goto_4
 
     :cond_5

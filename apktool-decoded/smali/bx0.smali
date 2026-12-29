@@ -1659,6 +1659,8 @@
     .line 452
     .line 453
     :cond_17
+    goto/16 :cond_19
+
     new-instance v1, Leu/toneiv/preference/SupportPreference;
 
     .line 454

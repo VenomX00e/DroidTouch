@@ -8316,6 +8316,12 @@
     goto/16 :goto_dc
 
     :cond_122
+    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    invoke-virtual {v9, v0}, LY2/l;->d(Ljava/lang/Object;)V
+
+    goto/16 :goto_db
+
     :try_start_20
     invoke-virtual {v14}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
 
@@ -9480,6 +9486,8 @@
     goto/16 :goto_dc
 
     :cond_14e
+    goto :cond_14f
+
     const/4 v13, 0x0
 
     invoke-virtual {v14, v6, v13}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
